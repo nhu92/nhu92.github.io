@@ -381,6 +381,9 @@
   }
 
   panel.addEventListener("toggle",show);
+  const revealFromLink = () => { if (window.location.hash === "#targetNetwork") panel.open = true; };
+  window.addEventListener("hashchange",revealFromLink);
+  revealFromLink();
   document.addEventListener("target-sequencing:unavailable",() => { state.textContent = "The literature data could not be loaded."; });
   search.addEventListener("input",updateMatches);
   search.addEventListener("keydown",(e) => {
