@@ -62,7 +62,10 @@
         url: publicUrl(row.url) || doiUrl,
         status: stringValue(row.status),
         summary: stringValue(row.summary),
-        tags: Array.isArray(row.tags) ? row.tags.map(stringValue).filter(Boolean) : []
+        tags: Array.isArray(row.tags) ? row.tags.map(stringValue).filter(Boolean) : [],
+        contributors: Array.isArray(row.contributors) ? row.contributors : [],
+        contributorCoverage: stringValue(row.contributorCoverage),
+        contributorSource: publicUrl(row.contributorSource)
       };
       if (!entry.title || !entry.authors || !entry.group || !entry.url ||
           !allowedTypes.has(entry.status) || !entry.summary) throw Error("Incomplete entry");
@@ -125,6 +128,7 @@
           (!yearSelect.value || entry.year === yearSelect.value) &&
           (!typeSelect.value || entry.status === typeSelect.value));
         list.replaceChildren(...selected.map(render));
+        document.dispatchEvent(new CustomEvent("target-sequencing:papers", { detail: { entries, selected } }));
         count.textContent = selected.length
           ? selected.length + (selected.length === 1 ? " paper" : " papers")
           : entries.length ? "No papers match these filters." : "No papers are listed yet.";
@@ -137,6 +141,7 @@
       update();
     } catch (error) {
       count.textContent = "The reading list could not load. Please refresh and try again.";
+      document.dispatchEvent(new CustomEvent("target-sequencing:unavailable"));
       console.warn(error);
     } finally {
       loading.remove();
