@@ -791,7 +791,7 @@
           "name": "Bhely Angoboy Ilondea",
           "affiliations": [
             {
-              "name": "Institut National pour l'Etude et la Recherche Agronomiques 13 Avenue des Cliniques BP 2037 Kinshasa/Gombe Democratic Republic of the Congo"
+              "name": "Institut National pour l’Étude et la Recherche Agronomiques"
             },
             {
               "name": "Université Pédagogique Nationale",
@@ -862,7 +862,8 @@
           "name": "Janvier Lisingo",
           "affiliations": [
             {
-              "name": "Laboratoire d'écologie et aménagement forestier, Faculté des sciences, University of Kisangani Democratic Republic of the Congo"
+              "name": "University of Kisangani",
+              "lab": "Laboratoire d’écologie et aménagement forestier, Faculté des sciences"
             }
           ]
         },
@@ -1026,7 +1027,7 @@
             {
               "name": "Texas Tech University",
               "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences, Lubbock"
+              "lab": "Department of Biological Sciences"
             }
           ]
         },
@@ -1045,7 +1046,7 @@
             {
               "name": "Texas Tech University",
               "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences, Lubbock"
+              "lab": "Department of Biological Sciences"
             }
           ]
         },
@@ -1064,7 +1065,7 @@
             {
               "name": "Texas Tech University",
               "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences, Lubbock"
+              "lab": "Department of Biological Sciences"
             }
           ]
         },
@@ -1074,7 +1075,7 @@
             {
               "name": "University of Notre Dame",
               "ror": "https://ror.org/00mkhxb43",
-              "lab": "Department of Biological Sciences, Notre Dame, Indiana"
+              "lab": "Department of Biological Sciences"
             }
           ]
         },
@@ -1094,7 +1095,7 @@
             {
               "name": "Texas Tech University",
               "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences, Lubbock"
+              "lab": "Department of Biological Sciences"
             }
           ]
         }
@@ -1732,7 +1733,8 @@
           "orcid": "0000-0001-7793-5259",
           "affiliations": [
             {
-              "name": "Department of Agricultural and Environmental Sciences, High Polytechnic School of Huesca, University of Zaragoza, Cta. Cuarte km 1"
+              "name": "University of Zaragoza",
+              "lab": "Department of Agricultural and Environmental Sciences, High Polytechnic School of Huesca"
             }
           ]
         },
@@ -1943,7 +1945,8 @@
               "ror": "https://ror.org/01n3rg866"
             },
             {
-              "name": "State Key Laboratory of Reproductive Regulation & Breeding of Grassland Livestock, Key Laboratory of Herbage & Endemic Crop Biology of Ministry of Education, Inner Mongolia University, Hohhot"
+              "name": "Inner Mongolia University",
+              "lab": "State Key Laboratory of Reproductive Regulation & Breeding of Grassland Livestock"
             }
           ]
         },
@@ -2139,7 +2142,8 @@
           "orcid": "0000-0003-0058-1792",
           "affiliations": [
             {
-              "name": "Department of Agricultural and Environmental Sciences, High Polytechnic School of Huesca, University of Zaragoza, Cta. Cuarte km 1"
+              "name": "University of Zaragoza",
+              "lab": "Department of Agricultural and Environmental Sciences, High Polytechnic School of Huesca"
             }
           ]
         },
@@ -3511,7 +3515,8 @@
           "name": "Ian D. Cowie",
           "affiliations": [
             {
-              "name": "Northern Territory Herbarium Department of Environment Parks & Water Security, Northern Territory Government, Palmerston, Northern Territory, Australia"
+              "name": "Northern Territory Herbarium",
+              "lab": "Department of Environment, Parks and Water Security"
             }
           ]
         },
@@ -4823,7 +4828,8 @@
           "orcid": "0000-0003-3734-052X",
           "affiliations": [
             {
-              "name": "School of Science Technology and Engineering, Center for Bioinnovation, University Sunshine Coast, Sippy Downs, Queensland, Australia"
+              "name": "University of the Sunshine Coast",
+              "lab": "Center for Bioinnovation, School of Science, Technology and Engineering"
             }
           ]
         },
