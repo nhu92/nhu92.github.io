@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "title": "A novel target capture probe set reveals widespread unknown hybridization in North American pondweeds (Potamogetonaceae)",
+      "authors": "Zacc T. Ramm & Laura A. Frost",
+      "group": "Department of Plant and Microbial Biology, University of Minnesota Twin Cities; Department of Biology, University of South Alabama",
+      "date": "2026-11-13",
+      "doi": "10.1002/aps3.70091",
+      "url": "https://doi.org/10.1002/aps3.70091",
+      "status": "Journal article",
+      "summary": "Pondweeds350 incorporates 205 Angiosperms353 targets. A survey of 285 North American pondweed accessions found evidence for 16 previously unrecognized Potamogeton hybrid combinations.",
+      "tags": [
+        "Angiosperms353",
+        "Probe design",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "Phylogenomics reveal incomplete lineage sorting as the primary source of phylogenetic discordance in East African Zanthoxylum L. and Vepris Comm. ex A. Juss. (Rutaceae)",
+      "authors": "Elizabeth Syowai Mutinda, Wyclif Ochieng Odago, Elijah Mbandi Mkala, Emmanuel Nyongesa Waswa, Jacinta Katunge Kawenze, Moses Kirega Gichua, Cai-Fei Zhang, Guang-Wan Hu & Qing-Feng Wang",
+      "group": "Wuhan Botanical Garden and Sino-Africa Joint Research Center, Chinese Academy of Sciences, with Kenyan collaborators",
+      "date": "2026-10-26",
+      "doi": "10.1111/jse.70110",
+      "url": "https://doi.org/10.1111/jse.70110",
+      "status": "Journal article",
+      "summary": "An Angiosperms353 analysis of 187 individuals supports the two genera but finds extensive disagreement among gene trees within them. Concordance patterns point to incomplete lineage sorting as the main explanation.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics"
+      ]
+    },
+    {
       "title": "Phylogenomics of the holoparasitic plant genus Hydnora (Hydnoraceae)",
       "authors": "Sebastian A. Hatt, Alice Merrall, Jay F. Bolin, Lytton J. Musselman, Duncan D. Cameron, Chris J. Thorogood, Alexandre R. Zuntini & Olwen M. Grace",
       "group": "Royal Botanic Gardens, Kew; University of Manchester; Catawba College; Old Dominion University; University of Oxford and collaborators",
@@ -173,6 +202,21 @@
       "tags": [
         "Probe design",
         "Methods"
+      ]
+    },
+    {
+      "title": "Toward a phylogenomic classification of magnoliids",
+      "authors": "Andrew J. Helmstetter, Zacky Ezedin, Elton John de Lírio et al.",
+      "group": "ISEM / University of Montpellier; National Herbarium of New South Wales; Royal Botanic Gardens, Kew and collaborators",
+      "date": "2025-01-14",
+      "doi": "10.1002/ajb2.16451",
+      "url": "https://doi.org/10.1002/ajb2.16451",
+      "status": "Journal article",
+      "summary": "Uses Angiosperms353 data from 235 species to reassess magnoliid classification. The nuclear data clarify several family relationships and support an updated classification while leaving some conflict unresolved.",
+      "tags": [
+        "Angiosperms353",
+        "Reference datasets",
+        "Phylogenomics"
       ]
     },
     {
