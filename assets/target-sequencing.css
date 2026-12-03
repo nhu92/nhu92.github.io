@@ -1,0 +1,14 @@
+.target-list .target-title,
+.target-list .target-summary {
+  margin: 0;
+}
+
+.target-list .target-title {
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.target-list .publication-title,
+.target-list .publication-links {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Target Sequencing Literature | Nan Hu, Ph.D.</title>
+  <meta name="description" content="A curated reading list in plant target sequencing, including Angiosperms353, comparative marker design, and empirical target-capture studies." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nhu92.github.io/target-sequencing.html" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/target-sequencing.css" />
+  <script defer src="/assets/scripts.js"></script>
+  <script defer src="/assets/target-sequencing.js"></script>
+</head>
+<body data-page="target-sequencing">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="/">Nan Hu</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="menu" class="menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/publications.html">Publications</a></li>
+        <li><a href="/projects.html">Projects</a></li>
+        <li><a href="/target-sequencing.html" aria-current="page">Target Sequencing</a></li>
+        <li><a href="/cv.html">CV</a></li>
+        <li><button id="themeToggle" class="theme-toggle" aria-label="Toggle color theme"></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container page-layout">
+    <section class="page-heading">
+      <p class="section-kicker">Research literature</p>
+      <h1>Plant target sequencing</h1>
+      <p>A curated reading list covering Angiosperms353 and related hybrid-capture methods for plant systematics, evolution, and identification. It includes papers that develop these methods or use them to answer a biological question.</p>
+      <p><strong>Three years in brief:</strong> In 2024, shared markers enabled flowering-plant, grass, and orchid trees at large scales. The 2025 papers show how probe and sampling choices affect resolution in individual lineages. The 2026 selection highlights uses for off-target plastid reads and botanical identification, alongside tests of workflow and library-prep costs.</p>
+      <p>Journal articles and preprints are labeled separately. Research groups and institutions are based on reported author affiliations. The archive is selective, not a systematic review.</p>
+    </section>
+
+    <section class="filters" aria-label="Literature filters">
+      <label>
+        <span>Search</span>
+        <input id="targetSearch" type="search" placeholder="Title, author, group, keyword, DOI" disabled />
+      </label>
+      <label>
+        <span>Year</span>
+        <select id="targetYear" disabled>
+          <option value="">All years</option>
+        </select>
+      </label>
+      <label>
+        <span>Publication type</span>
+        <select id="targetType" disabled>
+          <option value="">All types</option>
+        </select>
+      </label>
+    </section>
+
+    <p class="result-count" id="targetCount" role="status"></p>
+    <p id="targetLoading" hidden>Loading the reading list…</p>
+    <ol class="pub-list target-list" id="targetList"></ol>
+    <noscript><p>Enable JavaScript to search and filter, or <a href="/data/target-sequencing.json">open the raw literature data</a>.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>&copy; <span id="year"></span> Nan Hu</small>
+      <small><a href="https://github.com/nhu92/nhu92.github.io">Source on GitHub</a></small>
+    </div>
+  </footer>
+</body>
+</html>
+
