@@ -3,16 +3,16 @@
     "name": "Nan Hu",
     "displayName": "Nan Hu, Ph.D.",
     "title": "Postdoctoral Research Associate",
-    "affiliation": "JIFSAN / University of Maryland",
+    "affiliation": "University of Maryland (JIFSAN)",
     "location": "College Park, Maryland",
     "email": "nhu@umd.edu",
-    "summary": "I am a UMD/JIFSAN postdoctoral research associate developing genomic and computational approaches for understanding plant diversity, from willow sex chromosome evolution to mixed-sample plant DNA identification.",
+    "summary": "I am a postdoctoral research associate at the University of Maryland's Joint Institute for Food Safety and Applied Nutrition (JIFSAN). I use plant genomics, phylogenomics, and computational methods to study willow sex chromosome evolution and identify plants in complex DNA mixtures.",
     "researchStatement": "My research connects evolutionary genomics with applied bioinformatics. I use target sequencing, population genomics, phylogenetic inference, and reproducible pipelines to study how plant genomes change and how genome-scale data can improve species identification, biodiversity monitoring, and botanical research.",
-    "cvIntro": "Postdoctoral Research Associate at JIFSAN / University of Maryland, working on plant genomics, mixed plant DNA identification, and computational tools for biodiversity research.",
+    "cvIntro": "Postdoctoral Research Associate at the University of Maryland (JIFSAN), working on plant genomics, mixed plant DNA identification, and computational tools for biodiversity research.",
     "stats": [
       {
         "label": "Current Role",
-        "value": "Nan Hu, Postdoctoral Research Associate, UMD/JIFSAN"
+        "value": "Nan Hu, Postdoctoral Research Associate, University of Maryland (JIFSAN)"
       },
       {
         "label": "Research Core",
@@ -25,8 +25,12 @@
     ],
     "links": [
       {
+        "label": "UMD Profile",
+        "url": "https://agnr.umd.edu/about/directory/nan-hu"
+      },
+      {
         "label": "Google Scholar",
-        "url": "https://scholar.google.com/citations?user=kI2ire8AAAAJ&hl=en&authuser=1"
+        "url": "https://scholar.google.com/citations?user=kI2ire8AAAAJ&hl=en"
       },
       {
         "label": "ORCID",
