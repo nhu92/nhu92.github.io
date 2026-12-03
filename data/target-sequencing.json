@@ -51,7 +51,7 @@
       "doi": "10.1111/1755-0998.70202",
       "url": "https://doi.org/10.1111/1755-0998.70202",
       "status": "Journal article",
-      "summary": "Builds regional nuclear and plastid species trees from one Angiosperms353 dataset by recovering plastid sequence from off-target reads.",
+      "summary": "Combines Angiosperms353 nuclear loci with plastid sequences recovered from off-target reads to build phylogenies covering 92% of the native flora of the Geneva canton.",
       "tags": [
         "Angiosperms353",
         "Plastid DNA",
@@ -193,7 +193,7 @@
     {
       "title": "Maximising informativeness for target capture-based phylogenomics in Erica (Ericaceae)",
       "authors": "Seth D. Musker, Nicolai M. Nürk & Michael D. Pirie",
-      "group": "University of Cape Town; Plant Systematics / BayCEER, University of Bayreuth",
+      "group": "University of Cape Town; Plant Systematics / BayCEER, University of Bayreuth; University Museum, University of Bergen",
       "date": "2025-01-16",
       "doi": "10.3897/phytokeys.251.136373",
       "url": "https://doi.org/10.3897/phytokeys.251.136373",
@@ -242,7 +242,7 @@
       "doi": "10.1002/aps3.11624",
       "url": "https://doi.org/10.1002/aps3.11624",
       "status": "Journal article",
-      "summary": "Angiosperms353 SNPs recovered expected relatedness in several non-model trees. In Cordia africana, kinship estimates agreed closely with those from genome-wide DArTseq.",
+      "summary": "Identifies enough Angiosperms353-derived SNPs for relatedness analysis across 11 non-model tree species. In Cordia africana, kinship estimates closely tracked those from genome-wide DArTseq.",
       "tags": [
         "Angiosperms353",
         "Population genomics"
