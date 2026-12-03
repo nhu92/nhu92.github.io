@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="/assets/styles.css" />
   <link rel="stylesheet" href="/assets/target-sequencing.css" />
   <script defer src="/assets/scripts.js"></script>
+  <script defer src="/assets/target-network.js"></script>
   <script defer src="/assets/target-sequencing.js"></script>
 </head>
 <body data-page="target-sequencing">
@@ -59,6 +60,46 @@
         </select>
       </label>
     </section>
+
+    <details class="network-panel" id="targetNetwork">
+      <summary><span>Collaboration network</span><small>Explore authors, research affiliations, and papers</small></summary>
+      <div class="network-body">
+        <p>Choose an author, research group, or paper to see its direct connections. The graph uses the same literature filters above. Affiliations describe the paper, not necessarily a person’s current position.</p>
+        <div class="network-search">
+          <label for="targetNetworkSearch">Find an author, group, or paper</label>
+          <input type="search" id="targetNetworkSearch" placeholder="For example, Nan Hu or Angiosperms353" autocomplete="off" disabled />
+          <div id="targetNetworkMatches" class="network-matches"></div>
+        </div>
+        <p id="targetNetworkState" class="network-meta" role="status"></p>
+        <ul class="network-legend" aria-label="Connection types">
+          <li><span class="network-swatch network-coauthor" aria-hidden="true"></span> Coauthor</li>
+          <li><span class="network-swatch network-affiliation" aria-hidden="true"></span> Reported affiliation</li>
+          <li><span class="network-swatch network-paper" aria-hidden="true"></span> Authorship / paper evidence</li>
+          <li><span class="network-swatch network-listed" aria-hidden="true"></span> Group listed for the paper</li>
+        </ul>
+        <div class="network-layout">
+          <div class="network-map">
+            <div class="network-map-controls" aria-label="Network view controls" hidden>
+              <button type="button" id="targetNetworkOut" aria-label="Zoom out">−</button>
+              <button type="button" id="targetNetworkIn" aria-label="Zoom in">+</button>
+              <button type="button" id="targetNetworkReset">Reset view</button>
+            </div>
+            <svg id="targetNetworkCanvas" role="group" aria-labelledby="targetNetworkTitle" aria-describedby="targetNetworkCaption">
+              <title id="targetNetworkTitle">Interactive collaboration network</title>
+              <g id="targetNetworkLayer"></g>
+            </svg>
+            <p id="targetNetworkCaption" class="network-meta">Select a node to recenter. Drag the background to pan, or use the connection list.</p>
+          </div>
+          <section id="targetNetworkDetail" class="network-detail" aria-label="Selected network entity and evidence"></section>
+        </div>
+        <details class="network-method">
+          <summary>How to read this network</summary>
+          <p>Coauthors share a paper; this does not imply a supervisory relationship. Affiliation lines require a named author’s published affiliation. A group listed only at the paper level is connected to the paper, not attributed to an individual. An absent line does not imply that an affiliation or collaboration does not exist.</p>
+          <p>Authors are matched first by ORCID. Otherwise, identical full names are grouped only when reported affiliations or multiple coauthors also match. Initials alone are not sufficient to combine people, and unresolved names remain separate.</p>
+        </details>
+        <noscript><p>Enable JavaScript to explore the collaboration network.</p></noscript>
+      </div>
+    </details>
 
     <p class="result-count" id="targetCount" role="status"></p>
     <p id="targetLoading" hidden>Loading the reading list…</p>
