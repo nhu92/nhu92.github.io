@@ -116,7 +116,7 @@
     if (!list || !count || !loading || controls.some((control) => !control)) return;
     loading.hidden = false;
     try {
-      const response = await fetch("/data/target-sequencing.json");
+      const response = await fetch("/data/target-sequencing.json", { cache: "no-cache" });
       if (!response.ok) throw Error("Literature data could not be loaded");
       const entries = normalize(await response.json());
       options(yearSelect, [...new Set(entries.map((entry) => entry.year))]);
