@@ -1,0 +1,265 @@
+{
+  "entries": [
+    {
+      "title": "Phylogenomics of the holoparasitic plant genus Hydnora (Hydnoraceae)",
+      "authors": "Sebastian A. Hatt, Alice Merrall, Jay F. Bolin, Lytton J. Musselman, Duncan D. Cameron, Chris J. Thorogood, Alexandre R. Zuntini & Olwen M. Grace",
+      "group": "Royal Botanic Gardens, Kew; University of Manchester; Catawba College; Old Dominion University; University of Oxford and collaborators",
+      "date": "2026-10-09",
+      "doi": "10.1007/s00606-026-02027-7",
+      "url": "https://doi.org/10.1007/s00606-026-02027-7",
+      "status": "Journal article",
+      "summary": "Uses 34 nuclear loci recovered with Angiosperms353 to resolve relationships among holoparasitic Hydnora. The tree supports the four proposed subgenera and clarifies some of the diversity within the H. abyssinica complex.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "Simultaneous Inference of Flora-Wide Nuclear and Plastid Phylogenies Using Angiosperms353 Sequence Capture Data",
+      "authors": "Sébastien Miche, Charles Pouchon, Camille Christe, Anna Marcionetti, Maya Wells, Yamama Naciri, Nicolas Wyler & Mathieu Perret",
+      "group": "University of Geneva; Jardin Botanique de Genève; University of Lausanne",
+      "date": "2026-09-28",
+      "doi": "10.1111/1755-0998.70202",
+      "url": "https://doi.org/10.1111/1755-0998.70202",
+      "status": "Journal article",
+      "summary": "Builds regional nuclear and plastid species trees from one Angiosperms353 dataset by recovering plastid sequence from off-target reads.",
+      "tags": [
+        "Angiosperms353",
+        "Plastid DNA",
+        "Reference datasets"
+      ]
+    },
+    {
+      "title": "Enrichment Probe Sets Combining Universal and Lineage-Specific Targets Help Resolve Recalcitrant Lineages",
+      "authors": "Irene Villa-Machío, Irene Masa-Iranzo, Nicolai M. Nürk, Lisa Pokorny & Andrea S. Meseguer",
+      "group": "Real Jardín Botánico (RJB-CSIC); Plant Systematics / BayCEER, University of Bayreuth",
+      "date": "2026-07-28",
+      "doi": "10.1111/1755-0998.70173",
+      "url": "https://doi.org/10.1111/1755-0998.70173",
+      "status": "Journal article",
+      "summary": "The Clusioids626 panel adds 273 lineage-specific orthologs to Angiosperms353. It improves nuclear resolution across clusioid families and reveals disagreement between plastid and nuclear trees.",
+      "tags": [
+        "Angiosperms353",
+        "Probe design",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "Fun-sized library prep: Miniaturization is a valid method for per-sample cost reduction in targeted sequencing of angiosperm DNA",
+      "authors": "Madison R. Bullock, Mohamed Fokar, Rylee D. Creek, Eliot A. Stevens & Matthew G. Johnson",
+      "group": "Department of Biological Sciences and Center for Biotechnology and Genomics, Texas Tech University",
+      "date": "2026-07-23",
+      "doi": "10.1002/aps3.70070",
+      "url": "https://doi.org/10.1002/aps3.70070",
+      "status": "Journal article",
+      "summary": "In a 768-sample comparison, one-tenth-volume libraries generally retained performance relative to half-volume workflows, with some tradeoffs in library and locus recovery.",
+      "tags": [
+        "Angiosperms353",
+        "Methods",
+        "Benchmark"
+      ]
+    },
+    {
+      "title": "A Novel Phylogenomics Pipeline Reveals Extensive Topological Conflict in the Evolution of the Angiosperm Order Cucurbitales",
+      "authors": "Edgardo M. Ortiz, Alina Höwener, Gentaro Shigita, Mustafa Raza, Olivier Maurin, Alexandre R. Zuntini, Félix Forest, William J. Baker & Hanno Schaefer",
+      "group": "Plant Biodiversity, Technical University of Munich; Royal Botanic Gardens, Kew and collaborators",
+      "date": "2026-07-08",
+      "doi": "10.1093/sysbio/syag046",
+      "url": "https://doi.org/10.1093/sysbio/syag046",
+      "status": "Journal article",
+      "summary": "Introduces Captus and benchmarks locus recovery against HybPiper. It integrates capture, skimming, transcriptome and genome data to characterize gene-tree conflict in Cucurbitales.",
+      "tags": [
+        "Angiosperms353",
+        "Methods",
+        "Benchmark"
+      ]
+    },
+    {
+      "title": "Leveraging target enrichment and genome skimming (Hyb-Seq) of herbarium collections to unlock timber DNA barcoding",
+      "authors": "Sidonie Bellot, Dyana Ndiade Bourobou, Camila Quintero-Berns et al.",
+      "group": "Royal Botanic Gardens, Kew; Meise Botanic Garden; and collaborators",
+      "date": "2026-06-12",
+      "doi": "10.1002/aps3.70063",
+      "url": "https://doi.org/10.1002/aps3.70063",
+      "status": "Journal article",
+      "summary": "Repurposes nuclear and plastid sequences from mahogany-family herbarium specimens to screen short DNA markers that can be recovered and tested in timber samples.",
+      "tags": [
+        "Species identification",
+        "Herbarium",
+        "Plastid DNA"
+      ]
+    },
+    {
+      "title": "HybSuite: An integrated pipeline for hybrid capture phylogenomics from reads to trees",
+      "authors": "Yu-Xuan Liu, Zi-Jia Lu, Wyckliffe Omondi Omollo, Meng-Meng Wang, Li-Guo Zhang, Tao Xiong, Xue-Qin Wang, Yi-Ying Wang & Miao Sun",
+      "group": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops, Huazhong Agricultural University",
+      "date": "2026-05-31",
+      "doi": "10.1002/aps3.70059",
+      "url": "https://doi.org/10.1002/aps3.70059",
+      "status": "Journal article",
+      "summary": "Provides a modular workflow from read preparation and assembly to paralog filtering and species-tree inference. Its authors demonstrate it on two capture target sets in Elaeagnaceae.",
+      "tags": [
+        "Methods",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification with Angiosperms353",
+      "authors": "Nan Hu, Madison Bullock, Chris Jackson, Courtney Miller, Elizabeth Sage Hunter, Charles Huff, Yanni Chen, Sara M. Handy & Matthew G. Johnson",
+      "group": "UMD/JIFSAN; Texas Tech University; Royal Botanic Gardens Victoria; U.S. FDA; University of Notre Dame",
+      "date": "2026-02-23",
+      "doi": "10.64898/2026.02.20.707031",
+      "url": "https://doi.org/10.64898/2026.02.20.707031",
+      "status": "Preprint",
+      "summary": "Uses phylogenetic signals across Angiosperms353 loci to identify plant taxa in simulated and laboratory mixtures.",
+      "tags": [
+        "Angiosperms353",
+        "Species identification",
+        "Methods"
+      ]
+    },
+    {
+      "title": "Improving plant DNA metabarcoding accuracy with ecological filters and Angiosperms353: Field and pollen microscopy validation",
+      "authors": "Reed Clark Benkendorf, Emily J. Woodworth, Paul J. CaraDonna, Jane E. Ogilvie, Sophie Taddeo & Jeremie B. Fant",
+      "group": "Chicago Botanic Garden; Plant Biology and Conservation, Northwestern University; Rocky Mountain Biological Laboratory",
+      "date": "2025-10-21",
+      "doi": "10.1002/aps3.70026",
+      "url": "https://doi.org/10.1002/aps3.70026",
+      "status": "Journal article",
+      "summary": "Filters candidate plants using local distributions and flowering dates. Comparisons with field observations and microscopy supported more accurate assignments for bumble bee pollen loads.",
+      "tags": [
+        "Angiosperms353",
+        "Species identification"
+      ]
+    },
+    {
+      "title": "Target sequence capture informs generic delimitation and hybridization in the tribe Lasiopetaleae (Malvaceae)",
+      "authors": "Benjamin M. Anderson, Todd G. B. McLay, Carolyn F. Wilkins & Kelly A. Shepherd",
+      "group": "Western Australian Herbarium and Genomics for Australian Plants collaborators",
+      "date": "2025-08-22",
+      "doi": "10.1016/j.ympev.2025.108445",
+      "url": "https://doi.org/10.1016/j.ympev.2025.108445",
+      "status": "Journal article",
+      "summary": "Compares Angiosperms353 and OzBaits across 144 samples. Nuclear relationships challenge existing generic boundaries, and phased sequence analyses flag putative hybrids.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics",
+        "Probe design"
+      ]
+    },
+    {
+      "title": "An updated phylogeny of Boraginales based on the Angiosperms353 probe set: a roadmap for understanding morphological evolution",
+      "authors": "Maria-Anna Vasile, Tim Böhnert, Julius Jeiter, Domingos Cardoso, Peter W. Moonlight & Maximilian Weigend",
+      "group": "Bonn Institute of Organismic Biology, University of Bonn, and collaborators",
+      "date": "2025-04-10",
+      "doi": "10.1093/aob/mcaf061",
+      "url": "https://doi.org/10.1093/aob/mcaf061",
+      "status": "Journal article",
+      "summary": "Adds 162 capture-sequenced samples and combines the resulting family-scale tree with ovary and fruit morphology to revise the classification of Boraginales.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "Maximising informativeness for target capture-based phylogenomics in Erica (Ericaceae)",
+      "authors": "Seth D. Musker, Nicolai M. Nürk & Michael D. Pirie",
+      "group": "University of Cape Town; Plant Systematics / BayCEER, University of Bayreuth",
+      "date": "2025-01-16",
+      "doi": "10.3897/phytokeys.251.136373",
+      "url": "https://doi.org/10.3897/phytokeys.251.136373",
+      "status": "Journal article",
+      "summary": "Uses genomes and previously collected reads to refine a lineage-specific capture panel for Erica. The accompanying TargetVet toolkit helps choose informative loci with lower risk of paralogy.",
+      "tags": [
+        "Probe design",
+        "Methods"
+      ]
+    },
+    {
+      "title": "A nuclear phylogenomic tree of grasses (Poaceae) recovers current classification despite gene tree incongruence",
+      "authors": "Grass Phylogeny Working Group III",
+      "group": "Grass Phylogeny Working Group III consortium",
+      "date": "2024-11-20",
+      "doi": "10.1111/nph.20263",
+      "url": "https://doi.org/10.1111/nph.20263",
+      "status": "Journal article",
+      "summary": "Combines Angiosperms353 captures and other sequence data to reconstruct relationships among more than 1,100 grass species. Most accepted tribes are recovered despite substantial disagreement among loci.",
+      "tags": [
+        "Angiosperms353",
+        "Reference datasets",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "From phylogenomics to breeding: Can universal target capture probes be used in the development of SNP markers for kinship analysis?",
+      "authors": "Kedra M. Ousmael & Ole K. Hansen",
+      "group": "Department of Geosciences and Natural Resource Management, University of Copenhagen",
+      "date": "2024-11-12",
+      "doi": "10.1002/aps3.11624",
+      "url": "https://doi.org/10.1002/aps3.11624",
+      "status": "Journal article",
+      "summary": "Angiosperms353 SNPs recovered expected relatedness in several non-model trees. In Cordia africana, kinship estimates agreed closely with those from genome-wide DArTseq.",
+      "tags": [
+        "Angiosperms353",
+        "Population genomics"
+      ]
+    },
+    {
+      "title": "Truly the best of both worlds: Merging lineage-specific and universal probe kits to maximize phylogenomic inference",
+      "authors": "Luiz Henrique M. Fonseca, Pieter Asselman, Katherine R. Goodrich, Francis J. Nge, Vincent Soulé, Kathryn Mercier, Thomas L. P. Couvreur & Lars W. Chatrou",
+      "group": "Systematic and Evolutionary Botany Laboratory, Ghent University; IRD / Université de Montpellier and collaborators",
+      "date": "2024-09-25",
+      "doi": "10.1002/aps3.11615",
+      "url": "https://doi.org/10.1002/aps3.11615",
+      "status": "Journal article",
+      "summary": "Combines reworked Angiosperms353 targets with family-specific loci in a 799-gene Annonaceae panel. The universal-derived targets provided substantial variation at shallow phylogenetic scales.",
+      "tags": [
+        "Angiosperms353",
+        "Probe design"
+      ]
+    },
+    {
+      "title": "Phylogenomics and the rise of the angiosperms",
+      "authors": "Alexandre R. Zuntini, Tom Carruthers, Olivier Maurin et al.",
+      "group": "Royal Botanic Gardens, Kew-led Plant and Fungal Trees of Life collaboration",
+      "date": "2024-04-24",
+      "doi": "10.1038/s41586-024-07324-0",
+      "url": "https://doi.org/10.1038/s41586-024-07324-0",
+      "status": "Journal article",
+      "summary": "Combines thousands of new Angiosperms353 accessions with public data to build a flowering-plant tree. The resulting relationships and gene-tree conflict inform analyses of early angiosperm diversification.",
+      "tags": [
+        "Angiosperms353",
+        "Reference datasets",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "The origin and speciation of orchids",
+      "authors": "Oscar A. Pérez-Escobar, Diego Bogarín, Natalia A. S. Przelomska et al.",
+      "group": "Royal Botanic Gardens, Kew; Lankester Botanical Garden, University of Costa Rica; Naturalis Biodiversity Center and collaborators",
+      "date": "2024-02-21",
+      "doi": "10.1111/nph.19580",
+      "url": "https://doi.org/10.1111/nph.19580",
+      "status": "Journal article",
+      "summary": "Combines Angiosperms353 and other sequence data to reconstruct a global orchid radiation, trace its geographic history and identify regions of elevated speciation.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "Resolving the phylogeny of Thladiantha (Cucurbitaceae) with three different target capture pipelines",
+      "authors": "Mustafa Raza, Edgardo M. Ortiz, Lea Schwung, Gentaro Shigita & Hanno Schaefer",
+      "group": "Plant Biodiversity Research, Technical University of Munich",
+      "date": "2023-12-12",
+      "doi": "10.1186/s12862-023-02185-z",
+      "url": "https://doi.org/10.1186/s12862-023-02185-z",
+      "status": "Journal article",
+      "summary": "Benchmarks Captus, HybPiper and SECAPR with Thladiantha data and simulated Arabidopsis reads. For these data Captus was faster and recovered more loci; the nuclear and plastid data disagreed on the deepest split.",
+      "tags": [
+        "Methods",
+        "Benchmark"
+      ]
+    }
+  ]
+}
