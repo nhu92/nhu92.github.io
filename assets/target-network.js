@@ -45,12 +45,14 @@
     return a;
   }
 
-  function affiliationsOf(raw) {
+  function affiliationsOf(raw,affiliationIds) {
     if (!Array.isArray(raw)) return [];
     return raw.flatMap((item) => {
       if (!item || typeof item !== "object") return [];
-      const name = trim(item.name), lab = trim(item.lab), ror = validRor(item.ror);
+      const name = trim(item.name), lab = trim(item.lab);
       if (!name) return [];
+      const knownIds = affiliationIds.get(norm(name));
+      const ror = validRor(item.ror) || (knownIds?.size === 1 ? knownIds.values().next().value : "");
       return [{ key: "affiliation:" + (ror ? "ror:" + ror : norm(name)) + (lab ? "/lab:" + norm(lab) : ""),
         label: lab && norm(name) !== norm(lab) ? lab + ", " + name : name }];
     });
@@ -64,6 +66,16 @@
 
   function build(entries) {
     const entities = new Map(), papers = new Map(), buckets = new Map(), orcids = new Map();
+    const affiliationIds = new Map();
+    entries.forEach((entry) => entry.contributors.forEach((contributor) => {
+      if (!Array.isArray(contributor?.affiliations)) return;
+      contributor.affiliations.forEach((item) => {
+        const key = norm(item?.name), ror = validRor(item?.ror);
+        if (!key || !ror) return;
+        if (!affiliationIds.has(key)) affiliationIds.set(key,new Set());
+        affiliationIds.get(key).add(ror);
+      });
+    }));
     let authorN = 0;
     const ensure = (key,kind,label) => {
       if (!entities.has(key)) entities.set(key,{ key,kind,label,papers:new Set() });
@@ -77,7 +89,7 @@
       p.groups = [];
       papers.set(entry,p);
       const structural = entry.contributors
-        .map((c) => c && ({ name:trim(c.name), orcid:validOrcid(c.orcid), affs:affiliationsOf(c.affiliations) }))
+        .map((c) => c && ({ name:trim(c.name), orcid:validOrcid(c.orcid), affs:affiliationsOf(c.affiliations,affiliationIds) }))
         .filter((c) => c && person(c.name));
       const seen = new Set(structural.map((c) => norm(c.name)));
       const raw = structural.concat(entry.contributorCoverage === "complete" && structural.length
