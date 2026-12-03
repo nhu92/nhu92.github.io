@@ -13,7 +13,32 @@
         "Angiosperms353",
         "Probe design",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Zacc T. Ramm",
+          "orcid": "0009-0007-3318-8256",
+          "affiliations": [
+            {
+              "name": "University of Minnesota Twin Cities",
+              "ror": "https://ror.org/017zqws13",
+              "lab": "Department of Plant and Microbial Biology"
+            }
+          ]
+        },
+        {
+          "name": "Laura A. Frost",
+          "affiliations": [
+            {
+              "name": "University of South Alabama",
+              "ror": "https://ror.org/01s7b5y08",
+              "lab": "Department of Biology"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761154/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Phylogenomics reveal incomplete lineage sorting as the primary source of phylogenetic discordance in East African Zanthoxylum L. and Vepris Comm. ex A. Juss. (Rutaceae)",
@@ -27,7 +52,174 @@
       "tags": [
         "Angiosperms353",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Elizabeth Syowai Mutinda",
+          "orcid": "0000-0002-7120-6976",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        },
+        {
+          "name": "Wyclif Ochieng Odago",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        },
+        {
+          "name": "Elijah Mbandi Mkala",
+          "orcid": "0000-0003-2426-1507",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        },
+        {
+          "name": "Emmanuel Nyongesa Waswa",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        },
+        {
+          "name": "Jacinta Katunge Kawenze",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        },
+        {
+          "name": "Moses Kirega Gichua",
+          "affiliations": [
+            {
+              "name": "Jomo Kenyatta University of Agriculture and Technology",
+              "ror": "https://ror.org/015h5sy57"
+            }
+          ]
+        },
+        {
+          "name": "Cai-Fei Zhang",
+          "orcid": "0000-0002-2818-5751",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        },
+        {
+          "name": "Guang-Wan Hu",
+          "orcid": "0000-0001-7728-7976",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            },
+            {
+              "name": "Hubei Jiangxia Laboratory Wuhan 430200 China"
+            },
+            {
+              "name": "State Key Laboratory for Quality Ensurance and Sustainable Use of Dao-di Herbs Beijing 100700 China"
+            }
+          ]
+        },
+        {
+          "name": "Qing-Feng Wang",
+          "affiliations": [
+            {
+              "name": "Wuhan Botanical Garden",
+              "ror": "https://ror.org/02j0gyf89",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops"
+            },
+            {
+              "name": "Sino-Africa Joint Research Center",
+              "ror": "https://ror.org/02t7c3b83"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1111/jse.70110",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Phylogenomics of the holoparasitic plant genus Hydnora (Hydnoraceae)",
@@ -41,7 +233,96 @@
       "tags": [
         "Angiosperms353",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Sebastian A. Hatt",
+          "orcid": "0000-0003-4887-3508",
+          "affiliations": [
+            {
+              "name": "University of Manchester",
+              "ror": "https://ror.org/027m9bs27"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Alice Merrall",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Jay F. Bolin",
+          "affiliations": [
+            {
+              "name": "Catawba College",
+              "ror": "https://ror.org/01hrt5088",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Lytton J. Musselman",
+          "affiliations": [
+            {
+              "name": "Old Dominion University",
+              "ror": "https://ror.org/04zjtrb98",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Duncan D. Cameron",
+          "affiliations": [
+            {
+              "name": "University of Manchester",
+              "ror": "https://ror.org/027m9bs27"
+            }
+          ]
+        },
+        {
+          "name": "Chris J. Thorogood",
+          "affiliations": [
+            {
+              "name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre R. Zuntini",
+          "orcid": "0000-0003-0705-8902",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Olwen M. Grace",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Garden Edinburgh",
+              "ror": "https://ror.org/0349vqz63"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://link.springer.com/article/10.1007/s00606-026-02027-7",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Simultaneous Inference of Flora-Wide Nuclear and Plastid Phylogenies Using Angiosperms353 Sequence Capture Data",
@@ -56,7 +337,117 @@
         "Angiosperms353",
         "Plastid DNA",
         "Reference datasets"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Sébastien Miche",
+          "orcid": "0009-0008-9285-2505",
+          "affiliations": [
+            {
+              "name": "University of Geneva",
+              "ror": "https://ror.org/01swzsf04",
+              "lab": "Department of Plant Sciences"
+            },
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Charles Pouchon",
+          "orcid": "0000-0001-7766-3732",
+          "affiliations": [
+            {
+              "name": "University of Geneva",
+              "ror": "https://ror.org/01swzsf04",
+              "lab": "Department of Plant Sciences"
+            },
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Camille Christe",
+          "orcid": "0000-0003-0517-4731",
+          "affiliations": [
+            {
+              "name": "University of Geneva",
+              "ror": "https://ror.org/01swzsf04",
+              "lab": "Department of Plant Sciences"
+            },
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Anna Marcionetti",
+          "orcid": "0000-0002-2450-2879",
+          "affiliations": [
+            {
+              "name": "University of Lausanne",
+              "ror": "https://ror.org/019whta54",
+              "lab": "Department of Computational Biology"
+            }
+          ]
+        },
+        {
+          "name": "Maya Wells",
+          "orcid": "0009-0008-7144-5134",
+          "affiliations": [
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Yamama Naciri",
+          "orcid": "0000-0001-6784-8565",
+          "affiliations": [
+            {
+              "name": "University of Geneva",
+              "ror": "https://ror.org/01swzsf04",
+              "lab": "Department of Plant Sciences"
+            },
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Nicolas Wyler",
+          "orcid": "0000-0001-7269-4281",
+          "affiliations": [
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Mathieu Perret",
+          "orcid": "0000-0003-2021-114X",
+          "affiliations": [
+            {
+              "name": "University of Geneva",
+              "ror": "https://ror.org/01swzsf04",
+              "lab": "Department of Plant Sciences"
+            },
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13618893/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Enrichment Probe Sets Combining Universal and Lineage-Specific Targets Help Resolve Recalcitrant Lineages",
@@ -71,7 +462,59 @@
         "Angiosperms353",
         "Probe design",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Irene Villa-Machío",
+          "orcid": "0000-0002-4281-5975",
+          "affiliations": [
+            {
+              "name": "Real Jardín Botánico",
+              "ror": "https://ror.org/03ezemd27"
+            }
+          ]
+        },
+        {
+          "name": "Irene Masa-Iranzo",
+          "affiliations": [
+            {
+              "name": "Real Jardín Botánico",
+              "ror": "https://ror.org/03ezemd27"
+            }
+          ]
+        },
+        {
+          "name": "Nicolai M. Nürk",
+          "orcid": "0000-0002-0471-644X",
+          "affiliations": [
+            {
+              "name": "University of Bayreuth",
+              "ror": "https://ror.org/0234wmv40",
+              "lab": "Plant Systematics, Bayreuth Centre of Ecology and Environmental Research (BayCEER)"
+            }
+          ]
+        },
+        {
+          "name": "Lisa Pokorny",
+          "affiliations": [
+            {
+              "name": "Real Jardín Botánico",
+              "ror": "https://ror.org/03ezemd27"
+            }
+          ]
+        },
+        {
+          "name": "Andrea S. Meseguer",
+          "affiliations": [
+            {
+              "name": "Real Jardín Botánico",
+              "ror": "https://ror.org/03ezemd27"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13409693/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Fun-sized library prep: Miniaturization is a valid method for per-sample cost reduction in targeted sequencing of angiosperm DNA",
@@ -86,7 +529,63 @@
         "Angiosperms353",
         "Methods",
         "Benchmark"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Madison R. Bullock",
+          "orcid": "0000-0001-9511-0170",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Mohamed Fokar",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Center for Biotechnology and Genomics"
+            }
+          ]
+        },
+        {
+          "name": "Rylee D. Creek",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Eliot A. Stevens",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Matthew G. Johnson",
+          "orcid": "0000-0002-1958-6334",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1002/aps3.70070",
+      "contributorCoverage": "complete"
     },
     {
       "title": "A Novel Phylogenomics Pipeline Reveals Extensive Topological Conflict in the Evolution of the Angiosperm Order Cucurbitales",
@@ -101,7 +600,118 @@
         "Angiosperms353",
         "Methods",
         "Benchmark"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Edgardo M. Ortiz",
+          "orcid": "0000-0001-8052-1671",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Alina Höwener",
+          "orcid": "0009-0001-6938-9312",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Gentaro Shigita",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            },
+            {
+              "name": "University of Tsukuba",
+              "ror": "https://ror.org/02956yf07",
+              "lab": "Faculty of Life and Environmental Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Mustafa Raza",
+          "orcid": "0000-0001-5724-3036",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre Zuntini",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "William J. Baker",
+          "orcid": "0000-0001-6727-1831",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Hanno Schaefer",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://academic.oup.com/sysbio/advance-article/doi/10.1093/sysbio/syag046/8728356",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Leveraging target enrichment and genome skimming (Hyb-Seq) of herbarium collections to unlock timber DNA barcoding",
@@ -116,7 +726,162 @@
         "Species identification",
         "Herbarium",
         "Plastid DNA"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Sidonie Bellot",
+          "orcid": "0000-0001-6355-237X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Dyana Ndiade Bourobou",
+          "affiliations": [
+            {
+              "name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73"
+            }
+          ]
+        },
+        {
+          "name": "Camila Quintero-Berns",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Laszlo Csiba",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Peter Gasson",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Barrett McBride",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of Reading",
+              "ror": "https://ror.org/05v62cm79"
+            }
+          ]
+        },
+        {
+          "name": "Bhely Angoboy Ilondea",
+          "affiliations": [
+            {
+              "name": "Institut National pour l'Etude et la Recherche Agronomiques 13 Avenue des Cliniques BP 2037 Kinshasa/Gombe Democratic Republic of the Congo"
+            },
+            {
+              "name": "Université Pédagogique Nationale",
+              "ror": "https://ror.org/0432yv872"
+            }
+          ]
+        },
+        {
+          "name": "Gaël U. D. Bouka",
+          "affiliations": [
+            {
+              "name": "Marien Ngouabi University",
+              "ror": "https://ror.org/00tt5kf04",
+              "lab": "Biodiversity Laboratory, Ecosystems and Environment Management, Faculties of Science and Technology"
+            }
+          ]
+        },
+        {
+          "name": "Emmanuel Ebanyenle",
+          "affiliations": [
+            {
+              "name": "Forestry Research Institute of Ghana",
+              "ror": "https://ror.org/027786x52"
+            }
+          ]
+        },
+        {
+          "name": "Cynel Gwenael Moundounga",
+          "affiliations": [
+            {
+              "name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73"
+            }
+          ]
+        },
+        {
+          "name": "Martin Ricker",
+          "affiliations": [
+            {
+              "name": "Universidad Nacional Autónoma de México",
+              "ror": "https://ror.org/01tmp8f25",
+              "lab": "Departamento de Botánica, Instituto de Biología"
+            }
+          ]
+        },
+        {
+          "name": "Philomena Yarwoah",
+          "affiliations": [
+            {
+              "name": "National Herbarium of Liberia Forestry Training Institute Tubmanburg Liberia"
+            }
+          ]
+        },
+        {
+          "name": "Guy Herman Zanguim Tchoutezou",
+          "affiliations": [
+            {
+              "name": "University of Ottawa",
+              "ror": "https://ror.org/03c4mmv16",
+              "lab": "Department of Geography, Environment and Geomatics"
+            },
+            {
+              "name": "Department of Forestry University of Dschang BP 96 Dschang Cameroon"
+            }
+          ]
+        },
+        {
+          "name": "Janvier Lisingo",
+          "affiliations": [
+            {
+              "name": "Laboratoire d'écologie et aménagement forestier, Faculté des sciences, University of Kisangani Democratic Republic of the Congo"
+            }
+          ]
+        },
+        {
+          "name": "Victor Deklerck",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1002/aps3.70063",
+      "contributorCoverage": "complete"
     },
     {
       "title": "HybSuite: An integrated pipeline for hybrid capture phylogenomics from reads to trees",
@@ -130,7 +895,103 @@
       "tags": [
         "Methods",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Yu-Xuan Liu",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Zi-Jia Lu",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Wyckliffe Omondi Omollo",
+          "orcid": "0000-0001-9091-0742",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Meng-Meng Wang",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Li-Guo Zhang",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Tao Xiong",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Xue-Qin Wang",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Yi-Ying Wang",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        },
+        {
+          "name": "Miao Sun",
+          "orcid": "0000-0001-5701-0478",
+          "affiliations": [
+            {
+              "name": "Huazhong Agricultural University",
+              "ror": "https://ror.org/023b72294",
+              "lab": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1002/aps3.70059",
+      "contributorCoverage": "complete"
     },
     {
       "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification with Angiosperms353",
@@ -145,7 +1006,101 @@
         "Angiosperms353",
         "Species identification",
         "Methods"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Nan Hu",
+          "orcid": "0000-0002-7032-0558",
+          "affiliations": [
+            {
+              "name": "University of Maryland, College Park",
+              "ror": "https://ror.org/047s2c258",
+              "lab": "Joint Institute for Food Safety and Applied Nutrition (JIFSAN)"
+            }
+          ]
+        },
+        {
+          "name": "Madison Bullock",
+          "orcid": "0000-0001-9511-0170",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences, Lubbock"
+            }
+          ]
+        },
+        {
+          "name": "Chris Jackson",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Courtney Miller",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences, Lubbock"
+            }
+          ]
+        },
+        {
+          "name": "Elizabeth Sage Hunter",
+          "affiliations": [
+            {
+              "name": "U.S. Food and Drug Administration",
+              "lab": "Division of Food Safety Genomics"
+            }
+          ]
+        },
+        {
+          "name": "Charles Huff",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences, Lubbock"
+            }
+          ]
+        },
+        {
+          "name": "Yanni Chen",
+          "affiliations": [
+            {
+              "name": "University of Notre Dame",
+              "ror": "https://ror.org/00mkhxb43",
+              "lab": "Department of Biological Sciences, Notre Dame, Indiana"
+            }
+          ]
+        },
+        {
+          "name": "Sara M. Handy",
+          "affiliations": [
+            {
+              "name": "U.S. Food and Drug Administration",
+              "lab": "Division of Food Safety Genomics"
+            }
+          ]
+        },
+        {
+          "name": "Matthew G. Johnson",
+          "orcid": "0000-0002-1958-6334",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences, Lubbock"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://www.researchgate.net/publication/401112106_SPrOUT_A_computational_and_targeted_sequencing_approach_for_mixed_plant_DNA_identification_with_Angiosperms353",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Improving plant DNA metabarcoding accuracy with ecological filters and Angiosperms353: Field and pollen microscopy validation",
@@ -159,7 +1114,104 @@
       "tags": [
         "Angiosperms353",
         "Species identification"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Reed Clark Benkendorf",
+          "orcid": "0000-0003-3110-6687",
+          "affiliations": [
+            {
+              "name": "Chicago Botanic Garden",
+              "ror": "https://ror.org/03js09m24"
+            },
+            {
+              "name": "Northwestern University",
+              "ror": "https://ror.org/000e0be47",
+              "lab": "Plant Biology and Conservation"
+            }
+          ]
+        },
+        {
+          "name": "Emily J. Woodworth",
+          "affiliations": [
+            {
+              "name": "Chicago Botanic Garden",
+              "ror": "https://ror.org/03js09m24"
+            },
+            {
+              "name": "Northwestern University",
+              "ror": "https://ror.org/000e0be47",
+              "lab": "Plant Biology and Conservation"
+            }
+          ]
+        },
+        {
+          "name": "Paul J. CaraDonna",
+          "orcid": "0000-0003-3517-9090",
+          "affiliations": [
+            {
+              "name": "Chicago Botanic Garden",
+              "ror": "https://ror.org/03js09m24"
+            },
+            {
+              "name": "Northwestern University",
+              "ror": "https://ror.org/000e0be47",
+              "lab": "Plant Biology and Conservation"
+            },
+            {
+              "name": "Rocky Mountain Biological Laboratory",
+              "ror": "https://ror.org/030tcms06"
+            }
+          ]
+        },
+        {
+          "name": "Jane E. Ogilvie",
+          "orcid": "0000-0001-8546-0417",
+          "affiliations": [
+            {
+              "name": "Rocky Mountain Biological Laboratory",
+              "ror": "https://ror.org/030tcms06"
+            }
+          ]
+        },
+        {
+          "name": "Sophie Taddeo",
+          "orcid": "0000-0002-7789-1417",
+          "affiliations": [
+            {
+              "name": "Chicago Botanic Garden",
+              "ror": "https://ror.org/03js09m24"
+            },
+            {
+              "name": "Northwestern University",
+              "ror": "https://ror.org/000e0be47",
+              "lab": "Plant Biology and Conservation"
+            },
+            {
+              "name": "University of San Diego",
+              "ror": "https://ror.org/03jbbze48",
+              "lab": "Department of Environmental and Ocean Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Jeremie B. Fant",
+          "orcid": "0000-0001-9276-1111",
+          "affiliations": [
+            {
+              "name": "Chicago Botanic Garden",
+              "ror": "https://ror.org/03js09m24"
+            },
+            {
+              "name": "Northwestern University",
+              "ror": "https://ror.org/000e0be47",
+              "lab": "Plant Biology and Conservation"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1002/aps3.70026",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Target sequence capture informs generic delimitation and hybridization in the tribe Lasiopetaleae (Malvaceae)",
@@ -174,7 +1226,57 @@
         "Angiosperms353",
         "Phylogenomics",
         "Probe design"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Benjamin M. Anderson",
+          "orcid": "0000-0001-9755-4365",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "Todd G.B. McLay",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            },
+            {
+              "name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "lab": "School of BioSciences"
+            },
+            {
+              "name": "CSIRO",
+              "lab": "National Biodiversity DNA Library"
+            }
+          ]
+        },
+        {
+          "name": "Carolyn F. Wilkins",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "Kelly A. Shepherd",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/40850586/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "An updated phylogeny of Boraginales based on the Angiosperms353 probe set: a roadmap for understanding morphological evolution",
@@ -188,7 +1290,74 @@
       "tags": [
         "Angiosperms353",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Maria-Anna Vasile",
+          "orcid": "0000-0002-6247-7010",
+          "affiliations": [
+            {
+              "name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "lab": "Bonn Institute of Organismic Biology"
+            }
+          ]
+        },
+        {
+          "name": "Tim Böhnert",
+          "affiliations": [
+            {
+              "name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "lab": "Bonn Institute of Organismic Biology"
+            }
+          ]
+        },
+        {
+          "name": "Julius Jeiter",
+          "affiliations": [
+            {
+              "name": "Chair of Botany, Faculty of Biology, TUD Dresden University of Technology, Dresden, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Domingos Cardoso",
+          "affiliations": [
+            {
+              "name": "Instituto de Pesquisas Jardim Botânico do Rio de Janeiro",
+              "ror": "https://ror.org/033xtdz52"
+            },
+            {
+              "name": "Universidade Federal da Bahia",
+              "ror": "https://ror.org/03k3p7647",
+              "lab": "Instituto de Biologia"
+            }
+          ]
+        },
+        {
+          "name": "Peter W. Moonlight",
+          "affiliations": [
+            {
+              "name": "Trinity College Dublin",
+              "ror": "https://ror.org/02tyrky19",
+              "lab": "Botany, School of Natural Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Maximilian Weigend",
+          "affiliations": [
+            {
+              "name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "lab": "Bonn Institute of Organismic Biology"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12401892/pdf/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Maximising informativeness for target capture-based phylogenomics in Erica (Ericaceae)",
@@ -202,7 +1371,48 @@
       "tags": [
         "Probe design",
         "Methods"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Seth D. Musker",
+          "orcid": "0000-0002-1456-1373",
+          "affiliations": [
+            {
+              "name": "University of Cape Town",
+              "ror": "https://ror.org/03p74gp79",
+              "lab": "Department of Biological Sciences"
+            },
+            {
+              "name": "University of Bayreuth",
+              "ror": "https://ror.org/0234wmv40",
+              "lab": "Department of Plant Systematics, Bayreuth Centre of Ecology and Environmental Research (BayCEER)"
+            }
+          ]
+        },
+        {
+          "name": "Nicolai M. Nürk",
+          "orcid": "0000-0002-0471-644X",
+          "affiliations": [
+            {
+              "name": "University of Bayreuth",
+              "ror": "https://ror.org/0234wmv40",
+              "lab": "Department of Plant Systematics, Bayreuth Centre of Ecology and Environmental Research (BayCEER)"
+            }
+          ]
+        },
+        {
+          "name": "Michael D. Pirie",
+          "orcid": "0000-0003-0403-4470",
+          "affiliations": [
+            {
+              "name": "University of Bergen",
+              "lab": "University Museum"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758362/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Toward a phylogenomic classification of magnoliids",
@@ -217,7 +1427,190 @@
         "Angiosperms353",
         "Reference datasets",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Andrew J. Helmstetter",
+          "affiliations": [
+            {
+              "name": "Institut Bouisson Bertrand",
+              "ror": "https://ror.org/05qgvn881"
+            },
+            {
+              "name": "Université de Montpellier",
+              "ror": "https://ror.org/051escj72"
+            }
+          ]
+        },
+        {
+          "name": "Zacky Ezedin",
+          "affiliations": [
+            {
+              "name": "University of Minnesota Twin Cities",
+              "ror": "https://ror.org/017zqws13",
+              "lab": "Department of Plant and Microbial Biology"
+            },
+            {
+              "name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52"
+            }
+          ]
+        },
+        {
+          "name": "Elton John de Lírio",
+          "affiliations": [
+            {
+              "name": "Universidade de São Paulo",
+              "ror": "https://ror.org/036rp1748",
+              "lab": "Departamento de Botânica"
+            },
+            {
+              "name": "Instituto Tecnológico Vale, Rua Boaventura da Silva"
+            }
+          ]
+        },
+        {
+          "name": "Sylvia M. de Oliveira",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Lars W. Chatrou",
+          "affiliations": [
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Systematic and Evolutionary Botany Laboratory"
+            }
+          ]
+        },
+        {
+          "name": "Roy H. J. Erkens",
+          "affiliations": [
+            {
+              "name": "Maastricht University",
+              "ror": "https://ror.org/02jz4aj89"
+            },
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Isabel Larridon",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Systematic and Evolutionary Botany Laboratory"
+            }
+          ]
+        },
+        {
+          "name": "Kevin Leempoel",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Shyamali Roy",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre R. Zuntini",
+          "orcid": "0000-0003-0705-8902",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "William J. Baker",
+          "orcid": "0000-0001-6727-1831",
+          "affiliations": [
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Thomas L. P. Couvreur",
+          "affiliations": [
+            {
+              "name": "Université de Montpellier",
+              "ror": "https://ror.org/051escj72"
+            },
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Hervé Sauquet",
+          "affiliations": [
+            {
+              "name": "University of New South Wales",
+              "lab": "Evolution and Ecology Research Centre, School of Biological, Earth and Environmental Sciences"
+            },
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://openalex.org/W4406419130",
+      "contributorCoverage": "complete"
     },
     {
       "title": "A nuclear phylogenomic tree of grasses (Poaceae) recovers current classification despite gene tree incongruence",
@@ -232,7 +1625,790 @@
         "Angiosperms353",
         "Reference datasets",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Grass Phylogeny Working Group III",
+          "affiliations": []
+        },
+        {
+          "name": "Watchara Arthan",
+          "orcid": "0000-0002-6941-2199",
+          "affiliations": [
+            {
+              "name": "Mahidol University",
+              "ror": "https://ror.org/01znkr924",
+              "lab": "Department of Pharmaceutical Botany, Faculty of Pharmacy"
+            }
+          ]
+        },
+        {
+          "name": "William J. Baker",
+          "orcid": "0000-0001-6727-1831",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Matthew D. Barrett",
+          "orcid": "0000-0002-2926-4291",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Russell L. Barrett",
+          "orcid": "0000-0003-0360-8321",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            },
+            {
+              "name": "University of New South Wales",
+              "lab": "Evolution and Ecology Research Centre, School of Biological, Earth, and Environmental Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Jeffrey L. Bennetzen",
+          "orcid": "0000-0003-1762-8307",
+          "affiliations": [
+            {
+              "name": "University of Georgia",
+              "ror": "https://ror.org/00te3t702",
+              "lab": "Department of Genetics"
+            }
+          ]
+        },
+        {
+          "name": "Guillaume Besnard",
+          "orcid": "0000-0003-2275-6012",
+          "affiliations": [
+            {
+              "name": "Centre de Recherche sur la Biodiversité et l'Environnement",
+              "ror": "https://ror.org/03v2c3v44"
+            }
+          ]
+        },
+        {
+          "name": "Matheus E. Bianconi",
+          "orcid": "0000-0002-1585-5947",
+          "affiliations": [
+            {
+              "name": "University of Sheffield",
+              "ror": "https://ror.org/05krs5044",
+              "lab": "Ecology and Evolutionary Biology, School of Biosciences"
+            },
+            {
+              "name": "Laboratoire de Recherche en Sciences Végétales",
+              "ror": "https://ror.org/047z5as19"
+            }
+          ]
+        },
+        {
+          "name": "Joanne L. Birch",
+          "orcid": "0000-0002-8226-6085",
+          "affiliations": [
+            {
+              "name": "University of Melbourne",
+              "lab": "School of BioSciences"
+            }
+          ]
+        },
+        {
+          "name": "Pilar Catalán",
+          "orcid": "0000-0001-7793-5259",
+          "affiliations": [
+            {
+              "name": "Department of Agricultural and Environmental Sciences, High Polytechnic School of Huesca, University of Zaragoza, Cta. Cuarte km 1"
+            }
+          ]
+        },
+        {
+          "name": "Wenli Chen",
+          "orcid": "0000-0002-5519-811X",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "State Key Laboratory of Plant Diversity and Specialty Crops, Institute of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Maarten Christenhusz",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Pascal-Antoine Christin",
+          "orcid": "0000-0001-6292-8734",
+          "affiliations": [
+            {
+              "name": "University of Sheffield",
+              "ror": "https://ror.org/05krs5044",
+              "lab": "Ecology and Evolutionary Biology, School of Biosciences"
+            }
+          ]
+        },
+        {
+          "name": "Lynn G. Clark",
+          "orcid": "0000-0001-5564-4688",
+          "affiliations": [
+            {
+              "name": "Iowa State University",
+              "ror": "https://ror.org/04rswrd78",
+              "lab": "Department of Ecology, Evolution and Organismal Biology"
+            }
+          ]
+        },
+        {
+          "name": "J. Travis Columbus",
+          "orcid": "0000-0001-6949-0245",
+          "affiliations": [
+            {
+              "name": "California Botanic Garden"
+            },
+            {
+              "name": "Claremont Graduate University",
+              "ror": "https://ror.org/0157pnt69"
+            }
+          ]
+        },
+        {
+          "name": "Charlotte A. Couch",
+          "orcid": "0000-0002-5707-9253",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Darren M. Crayn",
+          "orcid": "0000-0001-6614-4216",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Gerrit Davidse",
+          "affiliations": [
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        },
+        {
+          "name": "Soejatmi Dransfield",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Luke T. Dunning",
+          "orcid": "0000-0002-4776-9568",
+          "affiliations": [
+            {
+              "name": "University of Sheffield",
+              "ror": "https://ror.org/05krs5044",
+              "lab": "Ecology and Evolutionary Biology, School of Biosciences"
+            }
+          ]
+        },
+        {
+          "name": "Melvin R. Duvall",
+          "orcid": "0000-0001-8143-9442",
+          "affiliations": [
+            {
+              "name": "Northern Illinois University",
+              "ror": "https://ror.org/012wxa772"
+            }
+          ]
+        },
+        {
+          "name": "Sarah Z. Ficinski",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Amanda E. Fisher",
+          "orcid": "0000-0002-9928-9558",
+          "affiliations": [
+            {
+              "name": "California State University, Long Beach",
+              "ror": "https://ror.org/0080fxk18",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Siri Fjellheim",
+          "orcid": "0000-0003-1282-2733",
+          "affiliations": [
+            {
+              "name": "Norwegian University of Life Sciences",
+              "ror": "https://ror.org/04a1mvv97",
+              "lab": "Department of Plant Science, Faculty of Biosciences"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Lynn J. Gillespie",
+          "orcid": "0000-0003-3129-434X",
+          "affiliations": [
+            {
+              "name": "Canadian Museum of Nature",
+              "ror": "https://ror.org/029ws6035"
+            }
+          ]
+        },
+        {
+          "name": "Jan Hackel",
+          "orcid": "0000-0002-9657-5372",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Department of Biology, Philipps-Universität Marburg, Karl-von-Frisch-Straße 8"
+            }
+          ]
+        },
+        {
+          "name": "Thomas Haevermans",
+          "orcid": "0000-0001-8934-4544",
+          "affiliations": [
+            {
+              "name": "Institut de Systématique, Évolution, Biodiversité",
+              "ror": "https://ror.org/01dadvw90"
+            }
+          ]
+        },
+        {
+          "name": "Trevor R. Hodkinson",
+          "orcid": "0000-0003-1384-7270",
+          "affiliations": [
+            {
+              "name": "Trinity College Dublin",
+              "ror": "https://ror.org/02tyrky19",
+              "lab": "Botany, School of Natural Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Chien-Hsun Huang",
+          "affiliations": [
+            {
+              "name": "State Key Laboratory of Genetic Engineering",
+              "ror": "https://ror.org/01n3rg866"
+            },
+            {
+              "name": "State Key Laboratory of Reproductive Regulation & Breeding of Grassland Livestock, Key Laboratory of Herbage & Endemic Crop Biology of Ministry of Education, Inner Mongolia University, Hohhot"
+            }
+          ]
+        },
+        {
+          "name": "Weichen Huang",
+          "affiliations": [
+            {
+              "name": "Pennsylvania State University",
+              "ror": "https://ror.org/04p491231",
+              "lab": "Department of Biology, 510 Mueller Laboratory, The Huck Institutes of the Life Sciences, The"
+            }
+          ]
+        },
+        {
+          "name": "Aelys M. Humphreys",
+          "orcid": "0000-0002-2515-6509",
+          "affiliations": [
+            {
+              "name": "Stockholm University",
+              "ror": "https://ror.org/05f0yaq80",
+              "lab": "Department of Ecology, Environment and Plant Sciences"
+            },
+            {
+              "name": "Bolin Centre for Climate Research",
+              "ror": "https://ror.org/058zxsr17"
+            }
+          ]
+        },
+        {
+          "name": "Richard W. Jobson",
+          "orcid": "0000-0002-1822-9634",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Canisius J. Kayombo",
+          "affiliations": [
+            {
+              "name": "Tengeru Institute of Community Development",
+              "ror": "https://ror.org/048qpr105"
+            }
+          ]
+        },
+        {
+          "name": "Elizabeth A. Kellogg",
+          "orcid": "0000-0003-1671-7447",
+          "affiliations": [
+            {
+              "name": "Donald Danforth Plant Science Center",
+              "ror": "https://ror.org/000cyem11"
+            },
+            {
+              "name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52"
+            }
+          ]
+        },
+        {
+          "name": "John M. Kimeu",
+          "orcid": "0000-0002-8641-7039",
+          "affiliations": [
+            {
+              "name": "National Museums of Kenya",
+              "ror": "https://ror.org/04sjpp691",
+              "lab": "East Africa Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Isabel Larridon",
+          "orcid": "0000-0003-0285-722X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Rokiman Letsara",
+          "affiliations": [
+            {
+              "name": "Parc Botanique et Zoologique de Tsimbazaza",
+              "ror": "https://ror.org/05fd4d895"
+            }
+          ]
+        },
+        {
+          "name": "De-Zhu Li",
+          "orcid": "0000-0002-4990-724X",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "Germplasm Bank of Wild Species, Kunming Institute of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Jing-Xia Liu",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "Germplasm Bank of Wild Species, Kunming Institute of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Ximena Londoño",
+          "affiliations": [
+            {
+              "name": "Sociedad Colombiana del Bambú, Quindió, Colombia"
+            }
+          ]
+        },
+        {
+          "name": "Quentin W. R. Luke",
+          "affiliations": [
+            {
+              "name": "National Museums of Kenya",
+              "ror": "https://ror.org/04sjpp691",
+              "lab": "East Africa Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Hong Ma",
+          "orcid": "0000-0001-8717-4422",
+          "affiliations": [
+            {
+              "name": "Pennsylvania State University",
+              "ror": "https://ror.org/04p491231",
+              "lab": "Department of Biology, 510 Mueller Laboratory, The Huck Institutes of the Life Sciences, The"
+            }
+          ]
+        },
+        {
+          "name": "Terry D. Macfarlane",
+          "orcid": "0000-0002-7023-9231",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Michael R. McKain",
+          "orcid": "0000-0002-9091-306X",
+          "affiliations": [
+            {
+              "name": "University of Alabama",
+              "ror": "https://ror.org/03xrrjk67",
+              "lab": "Department of Biological Sciences, The"
+            }
+          ]
+        },
+        {
+          "name": "Todd G. B. McLay",
+          "affiliations": [
+            {
+              "name": "CSIRO",
+              "lab": "National Biodiversity DNA Library"
+            },
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            },
+            {
+              "name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "lab": "School of BioSciences"
+            }
+          ]
+        },
+        {
+          "name": "Maria Fernanda Moreno-Aguilar",
+          "orcid": "0000-0003-0058-1792",
+          "affiliations": [
+            {
+              "name": "Department of Agricultural and Environmental Sciences, High Polytechnic School of Huesca, University of Zaragoza, Cta. Cuarte km 1"
+            }
+          ]
+        },
+        {
+          "name": "Daniel J. Murphy",
+          "orcid": "0000-0002-8358-363X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Olinirina P. Nanjarisoa",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Guy E. Onjalalaina",
+          "orcid": "0000-0001-6614-2309",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "Key Laboratory of Plant Germplasm Enhancement and Specialty Agriculture, Wuhan Botanical Garden"
+            }
+          ]
+        },
+        {
+          "name": "Paul M. Peterson",
+          "orcid": "0000-0001-9405-5528",
+          "affiliations": [
+            {
+              "name": "National Museum of Natural History, Smithsonian Institution",
+              "lab": "Department of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Rivontsoa A. Rakotonasolo",
+          "affiliations": [
+            {
+              "name": "Parc Botanique et Zoologique de Tsimbazaza",
+              "ror": "https://ror.org/05fd4d895"
+            }
+          ]
+        },
+        {
+          "name": "Jacqueline Razanatsoa",
+          "affiliations": [
+            {
+              "name": "Parc Botanique et Zoologique de Tsimbazaza",
+              "ror": "https://ror.org/05fd4d895"
+            }
+          ]
+        },
+        {
+          "name": "Jeffery M. Saarela",
+          "orcid": "0000-0003-1790-4332",
+          "affiliations": [
+            {
+              "name": "Canadian Museum of Nature",
+              "ror": "https://ror.org/029ws6035"
+            }
+          ]
+        },
+        {
+          "name": "Lalita Simpson",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Neil W. Snow",
+          "orcid": "0000-0001-8824-7259",
+          "affiliations": [
+            {
+              "name": "Pittsburg State University",
+              "ror": "https://ror.org/04hteea03",
+              "lab": "T.M. Sperry Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Robert J. Soreng",
+          "orcid": "0000-0002-8358-4915",
+          "affiliations": [
+            {
+              "name": "National Museum of Natural History, Smithsonian Institution",
+              "lab": "Department of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Marc S. M. Sosef",
+          "orcid": "0000-0002-6997-5813",
+          "affiliations": [
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            }
+          ]
+        },
+        {
+          "name": "E. John Thompson",
+          "orcid": "0000-0001-9298-4534",
+          "affiliations": [
+            {
+              "name": "Queensland Herbarium",
+              "ror": "https://ror.org/01p6hrg67"
+            }
+          ]
+        },
+        {
+          "name": "Paweena Traiperm",
+          "affiliations": [
+            {
+              "name": "Mahidol University",
+              "ror": "https://ror.org/01znkr924",
+              "lab": "Department of Pharmaceutical Botany, Faculty of Pharmacy"
+            }
+          ]
+        },
+        {
+          "name": "G. Anthony Verboom",
+          "orcid": "0000-0002-1363-9781",
+          "affiliations": [
+            {
+              "name": "University of Gothenburg",
+              "ror": "https://ror.org/01tm6cn81",
+              "lab": "Department of Biological & Environmental Sciences"
+            },
+            {
+              "name": "Gothenburg Botanical Garden"
+            }
+          ]
+        },
+        {
+          "name": "Maria S. Vorontsova",
+          "orcid": "0000-0003-0899-1120",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Neville G. Walsh",
+          "orcid": "0000-0003-4671-1425",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Jacob D. Washburn",
+          "orcid": "0000-0003-0185-7105",
+          "affiliations": [
+            {
+              "name": "University of Missouri",
+              "ror": "https://ror.org/02ymw8z06"
+            }
+          ]
+        },
+        {
+          "name": "Teera Watcharamongkol",
+          "orcid": "0000-0002-3065-8597",
+          "affiliations": [
+            {
+              "name": "Kanchanaburi Rajabhat University",
+              "ror": "https://ror.org/03r1pm171",
+              "lab": "Faculty of Science and Technology"
+            }
+          ]
+        },
+        {
+          "name": "Michelle Waycott",
+          "orcid": "0000-0002-0822-0564",
+          "affiliations": [
+            {
+              "name": "School of Biological Sciences, University of Adelaide and Botanic Gardens and State Herbarium, Adelaide, SA"
+            }
+          ]
+        },
+        {
+          "name": "Cassiano A. D. Welker",
+          "orcid": "0000-0001-6347-341X",
+          "affiliations": [
+            {
+              "name": "Universidade Federal de Uberlândia",
+              "ror": "https://ror.org/04x3wvr31",
+              "lab": "Instituto de Biologia, Uberlândia, Minas Gerais, Brazil"
+            }
+          ]
+        },
+        {
+          "name": "Martin D. Xanthos",
+          "orcid": "0000-0002-5378-8757",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Nianhe Xia",
+          "orcid": "0000-0001-9852-7393",
+          "affiliations": [
+            {
+              "name": "South China Botanical Garden",
+              "ror": "https://ror.org/01xqdxh54",
+              "lab": "Key Laboratory of Plant Resources Conservation and Sustainable Utilisation"
+            }
+          ]
+        },
+        {
+          "name": "Lin Zhang",
+          "orcid": "0000-0001-6476-4526",
+          "affiliations": [
+            {
+              "name": "Southwest University",
+              "ror": "https://ror.org/01kj4z117",
+              "lab": "Chongqing Key Laboratory of Plant Resource Conservation and Germplasm Innovation, School of Life Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Alexander Zizka",
+          "orcid": "0000-0002-1680-9192",
+          "affiliations": [
+            {
+              "name": "Department of Biology, Philipps-Universität Marburg, Karl-von-Frisch-Straße 8"
+            }
+          ]
+        },
+        {
+          "name": "Fernando O. Zuloaga",
+          "affiliations": [
+            {
+              "name": "Instituto de Botanica Darwinion",
+              "ror": "https://ror.org/0594de127"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre R. Zuntini",
+          "orcid": "0000-0003-0705-8902",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.20263",
+      "contributorCoverage": "complete"
     },
     {
       "title": "From phylogenomics to breeding: Can universal target capture probes be used in the development of SNP markers for kinship analysis?",
@@ -246,7 +2422,32 @@
       "tags": [
         "Angiosperms353",
         "Population genomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Kedra M. Ousmael",
+          "orcid": "0000-0002-7071-6560",
+          "affiliations": [
+            {
+              "name": "University of Copenhagen",
+              "ror": "https://ror.org/035b05819",
+              "lab": "Department of Geosciences and Natural Resource Management"
+            }
+          ]
+        },
+        {
+          "name": "Ole K. Hansen",
+          "affiliations": [
+            {
+              "name": "University of Copenhagen",
+              "ror": "https://ror.org/035b05819",
+              "lab": "Department of Geosciences and Natural Resource Management"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1002/aps3.11624",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Truly the best of both worlds: Merging lineage-specific and universal probe kits to maximize phylogenomic inference",
@@ -260,7 +2461,100 @@
       "tags": [
         "Angiosperms353",
         "Probe design"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Luiz Henrique M. Fonseca",
+          "orcid": "0000-0002-8140-3244",
+          "affiliations": [
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Systematic and Evolutionary Botany Laboratory"
+            }
+          ]
+        },
+        {
+          "name": "Pieter Asselman",
+          "affiliations": [
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Systematic and Evolutionary Botany Laboratory"
+            }
+          ]
+        },
+        {
+          "name": "Katherine R. Goodrich",
+          "orcid": "0000-0002-3014-0683",
+          "affiliations": [
+            {
+              "name": "Widener University",
+              "ror": "https://ror.org/00nsyd297",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Francis J. Nge",
+          "orcid": "0000-0002-0361-8709",
+          "affiliations": [
+            {
+              "name": "Institut de Recherche pour le Développement",
+              "ror": "https://ror.org/05q3vnk25"
+            }
+          ]
+        },
+        {
+          "name": "Vincent Soulé",
+          "orcid": "0009-0001-3910-2317",
+          "affiliations": [
+            {
+              "name": "Institut de Recherche pour le Développement",
+              "ror": "https://ror.org/05q3vnk25"
+            }
+          ]
+        },
+        {
+          "name": "Kathryn Mercier",
+          "orcid": "0000-0001-7898-1353",
+          "affiliations": [
+            {
+              "name": "City College of New York",
+              "ror": "https://ror.org/00wmhkr98",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "City University of New York",
+              "ror": "https://ror.org/00453a208",
+              "lab": "The Graduate Center of the"
+            }
+          ]
+        },
+        {
+          "name": "Thomas L. P. Couvreur",
+          "orcid": "0000-0002-8509-6587",
+          "affiliations": [
+            {
+              "name": "Institut de Recherche pour le Développement",
+              "ror": "https://ror.org/05q3vnk25"
+            }
+          ]
+        },
+        {
+          "name": "Lars W. Chatrou",
+          "orcid": "0000-0003-0131-0302",
+          "affiliations": [
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Systematic and Evolutionary Botany Laboratory"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11610415/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Phylogenomics and the rise of the angiosperms",
@@ -275,7 +2569,2869 @@
         "Angiosperms353",
         "Reference datasets",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Alexandre R. Zuntini",
+          "orcid": "0000-0003-0705-8902",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Tom Carruthers",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Paul C. Bailey",
+          "orcid": "0000-0002-4650-9668",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Kevin Leempoel",
+          "orcid": "0000-0001-7335-7930",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Grace E. Brewer",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Niroshini Epitawalage",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Elaine Françoso",
+          "orcid": "0000-0002-6464-1240",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Royal Holloway University of London",
+              "ror": "https://ror.org/04g2vpn86",
+              "lab": "Centre for Ecology, Evolution and Behaviour, Department of Biological Sciences, School of Life Sciences and the Environment"
+            }
+          ]
+        },
+        {
+          "name": "Berta Gallego-Paramo",
+          "orcid": "0000-0002-2016-7161",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Catherine McGinnie",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Raquel Negrão",
+          "orcid": "0000-0002-4758-8038",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Shyamali R. Roy",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Lalita Simpson",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Eduardo Toledo Romero",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Vanessa M. A. Barber",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Laura Botigué",
+          "orcid": "0000-0001-7114-5168",
+          "affiliations": [
+            {
+              "name": "Centre for Research in Agricultural Genomics (CRAG), CSIC-IRTA-UAB-UB, Campus UAB, Barcelona, Spain"
+            }
+          ]
+        },
+        {
+          "name": "James J. Clarkson",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Robyn S. Cowan",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Steven Dodsworth",
+          "orcid": "0000-0001-6531-3540",
+          "affiliations": [
+            {
+              "name": "University of Portsmouth",
+              "ror": "https://ror.org/03ykbk197",
+              "lab": "School of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Matthew G. Johnson",
+          "orcid": "0000-0002-1958-6334",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93"
+            }
+          ]
+        },
+        {
+          "name": "Jan T. Kim",
+          "affiliations": [
+            {
+              "name": "University of Hertfordshire",
+              "ror": "https://ror.org/0267vjk41",
+              "lab": "School of Physics, Engineering and Computer Science"
+            }
+          ]
+        },
+        {
+          "name": "Lisa Pokorny",
+          "orcid": "0000-0002-2478-8555",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Real Jardín Botánico",
+              "ror": "https://ror.org/03ezemd27",
+              "lab": "Department of Biodiversity and Conservation"
+            }
+          ]
+        },
+        {
+          "name": "Norman J. Wickett",
+          "orcid": "0000-0003-0944-1956",
+          "affiliations": [
+            {
+              "name": "Clemson University",
+              "ror": "https://ror.org/037s24f05",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Guilherme M. Antar",
+          "orcid": "0000-0001-8109-4544",
+          "affiliations": [
+            {
+              "name": "Universidade de São Paulo",
+              "ror": "https://ror.org/036rp1748",
+              "lab": "Departamento de Botânica, Instituto de Biociências"
+            },
+            {
+              "name": "Universidade Federal do Espírito Santo",
+              "ror": "https://ror.org/05sxf4h28",
+              "lab": "Departamento de Ciências Agrárias e Biológicas, Centro Universitário Norte do Espírito Santo"
+            }
+          ]
+        },
+        {
+          "name": "Lucinda DeBolt",
+          "affiliations": [
+            {
+              "name": "Smith College",
+              "ror": "https://ror.org/0497crr92"
+            }
+          ]
+        },
+        {
+          "name": "Karime Gutierrez",
+          "affiliations": [
+            {
+              "name": "Smith College",
+              "ror": "https://ror.org/0497crr92"
+            }
+          ]
+        },
+        {
+          "name": "Kasper P. Hendriks",
+          "orcid": "0000-0003-0245-8368",
+          "affiliations": [
+            {
+              "name": "Department of Biology, University of Osnabrück, Osnabrück, Germany"
+            },
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Alina Hoewener",
+          "orcid": "0009-0001-6938-9312",
+          "affiliations": [
+            {
+              "name": "Plant Biodiversity, Technical University Munich, Freising, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Ai-Qun Hu",
+          "orcid": "0000-0001-9564-878X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Elizabeth M. Joyce",
+          "orcid": "0000-0001-8291-8058",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            },
+            {
+              "name": "Systematic, Biodiversity and Evolution of Plants, Ludwig Maximilian University of Munich, Munich, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Izai A. B. S. Kikuchi",
+          "orcid": "0000-0002-0258-1537",
+          "affiliations": [
+            {
+              "name": "University of British Columbia",
+              "ror": "https://ror.org/03rmrcq20",
+              "lab": "Department of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Isabel Larridon",
+          "orcid": "0000-0003-0285-722X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Drew A. Larson",
+          "orcid": "0000-0002-7557-9999",
+          "affiliations": [
+            {
+              "name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "lab": "Department of Ecology & Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "Elton John de Lírio",
+          "orcid": "0000-0002-9986-9640",
+          "affiliations": [
+            {
+              "name": "Universidade de São Paulo",
+              "ror": "https://ror.org/036rp1748",
+              "lab": "Departamento de Botânica, Instituto de Biociências"
+            }
+          ]
+        },
+        {
+          "name": "Jing-Xia Liu",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "Germplasm Bank of Wild Species, Kunming Institute of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Panagiota Malakasi",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Natalia A. S. Przelomska",
+          "orcid": "0000-0001-9207-4565",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of Portsmouth",
+              "ror": "https://ror.org/03ykbk197",
+              "lab": "School of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Toral Shah",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Juan Viruel",
+          "orcid": "0000-0001-5658-8411",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Theodore R. Allnutt",
+          "orcid": "0000-0002-8258-0058",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Gabriel K. Ameka",
+          "orcid": "0000-0001-6659-9982",
+          "affiliations": [
+            {
+              "name": "University of Ghana",
+              "ror": "https://ror.org/01r22mr83",
+              "lab": "Department of Plant and Environmental Biology"
+            }
+          ]
+        },
+        {
+          "name": "Rose L. Andrew",
+          "orcid": "0000-0003-0099-8336",
+          "affiliations": [
+            {
+              "name": "University of New England",
+              "ror": "https://ror.org/04r659a56",
+              "lab": "Botany and N.C.W. Beadle Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Marc S. Appelhans",
+          "affiliations": [
+            {
+              "name": "University of Göttingen",
+              "ror": "https://ror.org/01y9bpm73",
+              "lab": "Department of Systematics, Biodiversity and Evolution of Plants, Albrecht-von-Haller Institute of Plant Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Montserrat Arista",
+          "orcid": "0000-0003-0914-9525",
+          "affiliations": [
+            {
+              "name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "lab": "Departamento de Biología Vegetal y Ecología, Facultad de Biología"
+            }
+          ]
+        },
+        {
+          "name": "María Jesús Ariza",
+          "affiliations": [
+            {
+              "name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24"
+            }
+          ]
+        },
+        {
+          "name": "Juan Arroyo",
+          "affiliations": [
+            {
+              "name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "lab": "Departamento de Biología Vegetal y Ecología, Facultad de Biología"
+            }
+          ]
+        },
+        {
+          "name": "Watchara Arthan",
+          "orcid": "0000-0002-6941-2199",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Julien B. Bachelier",
+          "affiliations": [
+            {
+              "name": "Freie Universität Berlin",
+              "ror": "https://ror.org/046ak2485",
+              "lab": "Institute of Biology"
+            }
+          ]
+        },
+        {
+          "name": "C. Donovan Bailey",
+          "affiliations": [
+            {
+              "name": "New Mexico State University",
+              "ror": "https://ror.org/00hpz7z43",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Helen F. Barnes",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Matthew D. Barrett",
+          "orcid": "0000-0002-2926-4291",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Russell L. Barrett",
+          "orcid": "0000-0003-0360-8321",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Randall J. Bayer",
+          "orcid": "0000-0002-7827-5886",
+          "affiliations": [
+            {
+              "name": "University of Memphis",
+              "ror": "https://ror.org/01cq23130",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Michael J. Bayly",
+          "orcid": "0000-0001-6836-5493",
+          "affiliations": [
+            {
+              "name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "lab": "School of BioSciences"
+            }
+          ]
+        },
+        {
+          "name": "Ed Biffin",
+          "orcid": "0000-0002-6582-716X",
+          "affiliations": [
+            {
+              "name": "State Herbarium of South Australia",
+              "ror": "https://ror.org/01s8j4r12"
+            }
+          ]
+        },
+        {
+          "name": "Nicky Biggs",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Joanne L. Birch",
+          "orcid": "0000-0002-8226-6085",
+          "affiliations": [
+            {
+              "name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "lab": "School of BioSciences"
+            }
+          ]
+        },
+        {
+          "name": "Diego Bogarín",
+          "orcid": "0000-0002-8408-8841",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            },
+            {
+              "name": "Universidad de Costa Rica",
+              "ror": "https://ror.org/02yzgww51"
+            }
+          ]
+        },
+        {
+          "name": "Renata Borosova",
+          "orcid": "0000-0002-3691-5005",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Alexander M. C. Bowles",
+          "orcid": "0000-0002-7487-3811",
+          "affiliations": [
+            {
+              "name": "University of Bristol",
+              "ror": "https://ror.org/0524sp257",
+              "lab": "School of Geographical Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Peter C. Boyce",
+          "affiliations": [
+            {
+              "name": "University of Florence",
+              "ror": "https://ror.org/04jr1s763"
+            }
+          ]
+        },
+        {
+          "name": "Gemma L. C. Bramley",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Marie Briggs",
+          "orcid": "0000-0003-2988-0032",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Linda Broadhurst",
+          "orcid": "0000-0002-9853-3328",
+          "affiliations": [
+            {
+              "name": "Centre for Australian National Biodiversity Research",
+              "ror": "https://ror.org/00n82gt57"
+            }
+          ]
+        },
+        {
+          "name": "Gillian K. Brown",
+          "affiliations": [
+            {
+              "name": "Queensland Herbarium",
+              "ror": "https://ror.org/01p6hrg67"
+            }
+          ]
+        },
+        {
+          "name": "Jeremy J. Bruhl",
+          "affiliations": [
+            {
+              "name": "University of New England",
+              "ror": "https://ror.org/04r659a56",
+              "lab": "Botany and N.C.W. Beadle Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Anne Bruneau",
+          "orcid": "0000-0001-5547-0796",
+          "affiliations": [
+            {
+              "name": "Institut de recherche en biologie végétale",
+              "ror": "https://ror.org/03d3j8725"
+            }
+          ]
+        },
+        {
+          "name": "Sven Buerki",
+          "orcid": "0000-0002-8299-6539",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Edie Burns",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Margaret Byrne",
+          "orcid": "0000-0002-7197-5409",
+          "affiliations": [
+            {
+              "name": "Department of Biodiversity, Conservation and Attractions",
+              "ror": "https://ror.org/04abk6t05"
+            }
+          ]
+        },
+        {
+          "name": "Stuart Cable",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Ainsley Calladine",
+          "orcid": "0000-0003-4724-8110",
+          "affiliations": [
+            {
+              "name": "State Herbarium of South Australia",
+              "ror": "https://ror.org/01s8j4r12"
+            }
+          ]
+        },
+        {
+          "name": "Martin W. Callmander",
+          "orcid": "0000-0003-3641-112X",
+          "affiliations": [
+            {
+              "name": "Conservatoire et Jardin Botaniques de Genève, Chambésy, Switzerland"
+            }
+          ]
+        },
+        {
+          "name": "Ángela Cano",
+          "orcid": "0000-0002-5090-7730",
+          "affiliations": [
+            {
+              "name": "Cambridge University Botanic Garden, Cambridge, UK"
+            }
+          ]
+        },
+        {
+          "name": "David J. Cantrill",
+          "orcid": "0000-0002-1185-4015",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Warren M. Cardinal-McTeague",
+          "orcid": "0000-0003-3558-9794",
+          "affiliations": [
+            {
+              "name": "University of British Columbia",
+              "ror": "https://ror.org/03rmrcq20",
+              "lab": "Department of Forest and Conservation Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Mónica M. Carlsen",
+          "orcid": "0000-0002-1663-0475",
+          "affiliations": [
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        },
+        {
+          "name": "Abigail J. A. Carruthers",
+          "orcid": "0000-0003-2586-9733",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Alejandra de Castro Mateo",
+          "affiliations": [
+            {
+              "name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "lab": "Departamento de Biología Vegetal y Ecología, Facultad de Biología"
+            }
+          ]
+        },
+        {
+          "name": "Mark W. Chase",
+          "orcid": "0000-0002-9927-4938",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Curtin University",
+              "ror": "https://ror.org/02n415q13",
+              "lab": "Department of Environment and Agriculture"
+            }
+          ]
+        },
+        {
+          "name": "Lars W. Chatrou",
+          "orcid": "0000-0003-0131-0302",
+          "affiliations": [
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Martin Cheek",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Shilin Chen",
+          "orcid": "0000-0002-0449-236X",
+          "affiliations": [
+            {
+              "name": "Chengdu University of Traditional Chinese Medicine",
+              "ror": "https://ror.org/00pcrz470",
+              "lab": "Institute of Herbgenomics"
+            },
+            {
+              "name": "Institute of Medicinal Plant Development",
+              "ror": "https://ror.org/052nj8f19"
+            }
+          ]
+        },
+        {
+          "name": "Maarten J. M. Christenhusz",
+          "orcid": "0000-0003-1398-8743",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Curtin University",
+              "ror": "https://ror.org/02n415q13",
+              "lab": "Department of Environment and Agriculture"
+            },
+            {
+              "name": "Plant Gateway, Den Haag, The Netherlands"
+            }
+          ]
+        },
+        {
+          "name": "Pascal-Antoine Christin",
+          "orcid": "0000-0001-6292-8734",
+          "affiliations": [
+            {
+              "name": "University of Sheffield",
+              "ror": "https://ror.org/05krs5044",
+              "lab": "Ecology and Evolutionary Biology, School of Biosciences"
+            }
+          ]
+        },
+        {
+          "name": "Mark A. Clements",
+          "affiliations": [
+            {
+              "name": "Centre for Australian National Biodiversity Research",
+              "ror": "https://ror.org/00n82gt57"
+            }
+          ]
+        },
+        {
+          "name": "Skye C. Coffey",
+          "orcid": "0000-0001-8211-5546",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "John G. Conran",
+          "orcid": "0000-0003-2268-2703",
+          "affiliations": [
+            {
+              "name": "The University of Adelaide",
+              "ror": "https://ror.org/00892tw58",
+              "lab": "School of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Xavier Cornejo",
+          "affiliations": [
+            {
+              "name": "Herbario GUAY, Facultad de Ciencias Naturales, Universidad de Guayaquil, Guayaquil, Ecuador"
+            }
+          ]
+        },
+        {
+          "name": "Thomas L. P. Couvreur",
+          "orcid": "0000-0002-8509-6587",
+          "affiliations": [
+            {
+              "name": "Institut de Recherche pour le Développement",
+              "ror": "https://ror.org/05q3vnk25"
+            }
+          ]
+        },
+        {
+          "name": "Ian D. Cowie",
+          "affiliations": [
+            {
+              "name": "Northern Territory Herbarium Department of Environment Parks & Water Security, Northern Territory Government, Palmerston, Northern Territory, Australia"
+            }
+          ]
+        },
+        {
+          "name": "Laszlo Csiba",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Iain Darbyshire",
+          "orcid": "0000-0002-5514-9561",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Gerrit Davidse",
+          "affiliations": [
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        },
+        {
+          "name": "Nina M. J. Davies",
+          "orcid": "0009-0007-0395-6250",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Aaron P. Davis",
+          "orcid": "0000-0001-9213-4353",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Kor-jent van Dijk",
+          "orcid": "0000-0002-6521-2843",
+          "affiliations": [
+            {
+              "name": "The University of Adelaide",
+              "ror": "https://ror.org/00892tw58"
+            }
+          ]
+        },
+        {
+          "name": "Stephen R. Downie",
+          "orcid": "0000-0002-4772-0625",
+          "affiliations": [
+            {
+              "name": "Department of Plant Biology, University of Illinois at Urbana-Champaign, Urbana, IL, USA"
+            }
+          ]
+        },
+        {
+          "name": "Marco F. Duretto",
+          "orcid": "0000-0003-1013-4291",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Melvin R. Duvall",
+          "affiliations": [
+            {
+              "name": "Northern Illinois University",
+              "ror": "https://ror.org/012wxa772",
+              "lab": "Department of Biological Sciences and Institute for the Study of the Environment, Sustainability and Energy"
+            }
+          ]
+        },
+        {
+          "name": "Sara L. Edwards",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Urs Eggli",
+          "orcid": "0000-0002-8842-8188",
+          "affiliations": [
+            {
+              "name": "Sukkulenten-Sammlung Zürich",
+              "ror": "https://ror.org/0313mbq66"
+            }
+          ]
+        },
+        {
+          "name": "Roy H. J. Erkens",
+          "orcid": "0000-0002-1093-0370",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            },
+            {
+              "name": "Maastricht University",
+              "ror": "https://ror.org/02jz4aj89"
+            }
+          ]
+        },
+        {
+          "name": "Marcial Escudero",
+          "orcid": "0000-0002-2541-5427",
+          "affiliations": [
+            {
+              "name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "lab": "Departamento de Biología Vegetal y Ecología, Facultad de Biología"
+            }
+          ]
+        },
+        {
+          "name": "Manuel de la Estrella",
+          "orcid": "0000-0002-4484-3566",
+          "affiliations": [
+            {
+              "name": "Departamento de Botánica, Ecología y Fisiología Vegetal, Facultad de Ciencias, Universidad de Córdoba, Córdoba, Spain"
+            }
+          ]
+        },
+        {
+          "name": "Federico Fabriani",
+          "orcid": "0000-0002-5844-7484",
+          "affiliations": [
+            {
+              "name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Michael F. Fay",
+          "orcid": "0000-0003-3491-9093",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Paola de L. Ferreira",
+          "affiliations": [
+            {
+              "name": "Universidade de São Paulo",
+              "ror": "https://ror.org/036rp1748",
+              "lab": "Departamento de Biologia, Faculdade de Ciências e Letras de Ribeirão Preto"
+            },
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Sarah Z. Ficinski",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Rachael M. Fowler",
+          "orcid": "0000-0002-8953-7036",
+          "affiliations": [
+            {
+              "name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "lab": "School of BioSciences"
+            }
+          ]
+        },
+        {
+          "name": "Sue Frisby",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Lin Fu",
+          "orcid": "0000-0003-4933-221X",
+          "affiliations": [
+            {
+              "name": "South China Botanical Garden",
+              "ror": "https://ror.org/01xqdxh54"
+            }
+          ]
+        },
+        {
+          "name": "Tim Fulcher",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Mercè Galbany-Casals",
+          "orcid": "0000-0002-7267-3330",
+          "affiliations": [
+            {
+              "name": "Universitat Autònoma de Barcelona",
+              "ror": "https://ror.org/052g8jq94"
+            }
+          ]
+        },
+        {
+          "name": "Elliot M. Gardner",
+          "orcid": "0000-0003-1133-5167",
+          "affiliations": [
+            {
+              "name": "Case Western Reserve University",
+              "ror": "https://ror.org/051fd9666",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Dmitry A. German",
+          "orcid": "0000-0001-7951-1644",
+          "affiliations": [
+            {
+              "name": "Altai State University",
+              "ror": "https://ror.org/04m4wwh75"
+            }
+          ]
+        },
+        {
+          "name": "Augusto Giaretta",
+          "affiliations": [
+            {
+              "name": "Universidade Federal da Grande Dourados",
+              "ror": "https://ror.org/0310smc09"
+            }
+          ]
+        },
+        {
+          "name": "Marc Gibernau",
+          "orcid": "0000-0003-3866-3099",
+          "affiliations": [
+            {
+              "name": "Sciences pour l'Environnement",
+              "ror": "https://ror.org/016nwev19",
+              "lab": "Laboratoire"
+            }
+          ]
+        },
+        {
+          "name": "Lynn J. Gillespie",
+          "orcid": "0000-0003-3129-434X",
+          "affiliations": [
+            {
+              "name": "Canadian Museum of Nature",
+              "ror": "https://ror.org/029ws6035"
+            }
+          ]
+        },
+        {
+          "name": "Cynthia C. González",
+          "orcid": "0009-0003-3797-1249",
+          "affiliations": [
+            {
+              "name": "Herbario Trelew, Universidad Nacional de la Patagonia San Juan Bosco, Trelew, Argentina"
+            }
+          ]
+        },
+        {
+          "name": "David J. Goyder",
+          "orcid": "0000-0002-3449-7313",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Sean W. Graham",
+          "orcid": "0000-0001-8209-5231",
+          "affiliations": [
+            {
+              "name": "University of British Columbia",
+              "ror": "https://ror.org/03rmrcq20",
+              "lab": "Department of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Aurélie Grall",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Laura Green",
+          "orcid": "0000-0003-0774-9498",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Bee F. Gunn",
+          "orcid": "0000-0002-9591-3085",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Diego G. Gutiérrez",
+          "affiliations": [
+            {
+              "name": "Museo Argentino de Ciencias Naturales (MACN-CONICET), Buenos Aires, Argentina"
+            }
+          ]
+        },
+        {
+          "name": "Jan Hackel",
+          "orcid": "0000-0002-9657-5372",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Department of Biology, Universität Marburg, Marburg, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Thomas Haevermans",
+          "orcid": "0000-0001-8934-4544",
+          "affiliations": [
+            {
+              "name": "Institut de Systématique, Évolution, Biodiversité",
+              "ror": "https://ror.org/01dadvw90"
+            }
+          ]
+        },
+        {
+          "name": "Anna Haigh",
+          "orcid": "0000-0003-3435-3501",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Jocelyn C. Hall",
+          "orcid": "0000-0002-5279-4346",
+          "affiliations": [
+            {
+              "name": "University of Alberta",
+              "ror": "https://ror.org/0160cpw27",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Tony Hall",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Melissa J. Harrison",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Sebastian A. Hatt",
+          "orcid": "0000-0003-4887-3508",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Oriane Hidalgo",
+          "orcid": "0000-0002-1547-8627",
+          "affiliations": [
+            {
+              "name": "Institut Botànic de Barcelona",
+              "ror": "https://ror.org/00wq3fc38"
+            }
+          ]
+        },
+        {
+          "name": "Trevor R. Hodkinson",
+          "orcid": "0000-0003-1384-7270",
+          "affiliations": [
+            {
+              "name": "Trinity College Dublin",
+              "ror": "https://ror.org/02tyrky19",
+              "lab": "Botany, School of Natural Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Gareth D. Holmes",
+          "orcid": "0000-0003-1120-8731",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Helen C. F. Hopkins",
+          "orcid": "0000-0003-4984-8224",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Christopher J. Jackson",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Shelley A. James",
+          "orcid": "0000-0003-1105-1850",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "Richard W. Jobson",
+          "orcid": "0000-0002-1822-9634",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Gudrun Kadereit",
+          "affiliations": [
+            {
+              "name": "Ludwig-Maximilians-Universität München",
+              "ror": "https://ror.org/05591te55"
+            }
+          ]
+        },
+        {
+          "name": "Imalka M. Kahandawala",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Kent Kainulainen",
+          "orcid": "0000-0003-4271-1778",
+          "affiliations": [
+            {
+              "name": "Gothenburg Botanical Garden, Gothenburg, Sweden"
+            }
+          ]
+        },
+        {
+          "name": "Masahiro Kato",
+          "orcid": "0000-0001-7752-2745",
+          "affiliations": [
+            {
+              "name": "National Museum of Nature and Science",
+              "ror": "https://ror.org/04r8tsy16"
+            }
+          ]
+        },
+        {
+          "name": "Elizabeth A. Kellogg",
+          "orcid": "0000-0003-1671-7447",
+          "affiliations": [
+            {
+              "name": "Donald Danforth Plant Science Center",
+              "ror": "https://ror.org/000cyem11"
+            }
+          ]
+        },
+        {
+          "name": "Graham J. King",
+          "orcid": "0000-0002-5975-6051",
+          "affiliations": [
+            {
+              "name": "Southern Cross University",
+              "ror": "https://ror.org/001xkv632"
+            }
+          ]
+        },
+        {
+          "name": "Beata Klejevskaja",
+          "affiliations": [
+            {
+              "name": "Synergy SRG, Luton, UK"
+            }
+          ]
+        },
+        {
+          "name": "Bente B. Klitgaard",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Ronell R. Klopper",
+          "orcid": "0000-0002-0948-5038",
+          "affiliations": [
+            {
+              "name": "South African National Biodiversity Institute",
+              "ror": "https://ror.org/005r3tp02",
+              "lab": "Foundational Biodiversity Science Division"
+            },
+            {
+              "name": "University of Pretoria",
+              "ror": "https://ror.org/00g0p6g84",
+              "lab": "Department of Plant and Soil Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Sandra Knapp",
+          "orcid": "0000-0001-7698-3945",
+          "affiliations": [
+            {
+              "name": "Natural History Museum",
+              "ror": "https://ror.org/039zvsn29"
+            }
+          ]
+        },
+        {
+          "name": "Marcus A. Koch",
+          "orcid": "0000-0002-1693-6829",
+          "affiliations": [
+            {
+              "name": "Heidelberg University",
+              "ror": "https://ror.org/038t36y30",
+              "lab": "Centre for Organismal Studies, Biodiversity and Plant Systematics"
+            }
+          ]
+        },
+        {
+          "name": "James H. Leebens-Mack",
+          "orcid": "0000-0003-4811-2231",
+          "affiliations": [
+            {
+              "name": "University of Georgia",
+              "ror": "https://ror.org/00te3t702",
+              "lab": "Department of Plant Biology"
+            }
+          ]
+        },
+        {
+          "name": "Frederic Lens",
+          "orcid": "0000-0002-5001-0149",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Christine J. Leon",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Étienne Léveillé-Bourret",
+          "orcid": "0000-0002-0069-0430",
+          "affiliations": [
+            {
+              "name": "Institut de recherche en biologie végétale",
+              "ror": "https://ror.org/03d3j8725"
+            }
+          ]
+        },
+        {
+          "name": "Gwilym P. Lewis",
+          "orcid": "0000-0003-2599-4577",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "De-Zhu Li",
+          "orcid": "0000-0002-4990-724X",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "Germplasm Bank of Wild Species, Kunming Institute of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Lan Li",
+          "affiliations": [
+            {
+              "name": "CSIRO"
+            }
+          ]
+        },
+        {
+          "name": "Sigrid Liede-Schumann",
+          "orcid": "0000-0003-2707-0335",
+          "affiliations": [
+            {
+              "name": "University of Bayreuth",
+              "ror": "https://ror.org/0234wmv40",
+              "lab": "Department of Plant Systematics"
+            }
+          ]
+        },
+        {
+          "name": "Tatyana Livshultz",
+          "orcid": "0009-0000-7244-5955",
+          "affiliations": [
+            {
+              "name": "Drexel University",
+              "ror": "https://ror.org/04bdffz58",
+              "lab": "Department of Biodiversity, Earth and Environmental Sciences"
+            }
+          ]
+        },
+        {
+          "name": "David Lorence",
+          "affiliations": [
+            {
+              "name": "National Tropical Botanical Garden",
+              "ror": "https://ror.org/029h2vx94"
+            }
+          ]
+        },
+        {
+          "name": "Meng Lu",
+          "orcid": "0000-0002-2921-1632",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Patricia Lu-Irving",
+          "orcid": "0000-0003-1116-9402",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Jaquelini Luber",
+          "affiliations": [
+            {
+              "name": "Instituto de Pesquisas Jardim Botânico do Rio de Janeiro",
+              "ror": "https://ror.org/033xtdz52"
+            }
+          ]
+        },
+        {
+          "name": "Eve J. Lucas",
+          "orcid": "0000-0002-7603-435X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Manuel Luján",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Mabel Lum",
+          "orcid": "0000-0002-4712-0603",
+          "affiliations": [
+            {
+              "name": "Bioplatforms Australia",
+              "ror": "https://ror.org/042gz1a70"
+            }
+          ]
+        },
+        {
+          "name": "Terry D. Macfarlane",
+          "orcid": "0000-0002-7023-9231",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "Carlos Magdalena",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Vidal F. Mansano",
+          "affiliations": [
+            {
+              "name": "Instituto de Pesquisas Jardim Botânico do Rio de Janeiro",
+              "ror": "https://ror.org/033xtdz52"
+            }
+          ]
+        },
+        {
+          "name": "Lizo E. Masters",
+          "orcid": "0000-0001-8632-0758",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Simon J. Mayo",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Kristina McColl",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Angela J. McDonnell",
+          "orcid": "0000-0002-2549-9253",
+          "affiliations": [
+            {
+              "name": "Department of Biological Sciences, Saint Cloud State University, Saint Cloud, MN, USA"
+            }
+          ]
+        },
+        {
+          "name": "Andrew E. McDougall",
+          "orcid": "0000-0001-7713-2800",
+          "affiliations": [
+            {
+              "name": "The University of Adelaide",
+              "ror": "https://ror.org/00892tw58"
+            }
+          ]
+        },
+        {
+          "name": "Todd G. B. McLay",
+          "orcid": "0000-0001-6405-8007",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Hannah McPherson",
+          "orcid": "0000-0003-0254-4573",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Rosa I. Meneses",
+          "orcid": "0000-0001-8779-2757",
+          "affiliations": [
+            {
+              "name": "Universidad Católica del Norte",
+              "ror": "https://ror.org/02akpm128",
+              "lab": "Instituto de Arqueología y Antropología"
+            }
+          ]
+        },
+        {
+          "name": "Vincent S. F. T. Merckx",
+          "orcid": "0000-0002-3959-8623",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Fabián A. Michelangeli",
+          "orcid": "0000-0001-7348-143X",
+          "affiliations": [
+            {
+              "name": "New York Botanical Garden",
+              "ror": "https://ror.org/03tv88982"
+            }
+          ]
+        },
+        {
+          "name": "John D. Mitchell",
+          "affiliations": [
+            {
+              "name": "New York Botanical Garden",
+              "ror": "https://ror.org/03tv88982"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre K. Monro",
+          "orcid": "0000-0003-4013-3804",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Michael J. Moore",
+          "orcid": "0000-0003-2222-8332",
+          "affiliations": [
+            {
+              "name": "Oberlin College",
+              "ror": "https://ror.org/05ac26z88",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Taryn L. Mueller",
+          "orcid": "0000-0003-3148-4776",
+          "affiliations": [
+            {
+              "name": "University of Minnesota Twin Cities",
+              "ror": "https://ror.org/017zqws13",
+              "lab": "Department of Ecology, Evolution & Behavior"
+            }
+          ]
+        },
+        {
+          "name": "Klaus Mummenhoff",
+          "orcid": "0000-0002-8449-1593",
+          "affiliations": [
+            {
+              "name": "Department of Biology, University of Osnabrück, Osnabrück, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Jérôme Munzinger",
+          "orcid": "0000-0001-5300-2702",
+          "affiliations": [
+            {
+              "name": "INRAE"
+            }
+          ]
+        },
+        {
+          "name": "Priscilla Muriel",
+          "orcid": "0000-0002-7874-8057",
+          "affiliations": [
+            {
+              "name": "Pontificia Universidad Católica del Ecuador",
+              "ror": "https://ror.org/02qztda51"
+            }
+          ]
+        },
+        {
+          "name": "Daniel J. Murphy",
+          "orcid": "0000-0002-8358-363X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Katharina Nargar",
+          "orcid": "0000-0002-0459-5991",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            },
+            {
+              "name": "Centre for Australian National Biodiversity Research",
+              "ror": "https://ror.org/00n82gt57"
+            }
+          ]
+        },
+        {
+          "name": "Lars Nauheimer",
+          "orcid": "0000-0002-2847-0966",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Francis J. Nge",
+          "orcid": "0000-0002-0361-8709",
+          "affiliations": [
+            {
+              "name": "State Herbarium of South Australia",
+              "ror": "https://ror.org/01s8j4r12"
+            }
+          ]
+        },
+        {
+          "name": "Reto Nyffeler",
+          "orcid": "0000-0002-9293-5967",
+          "affiliations": [
+            {
+              "name": "University of Zurich",
+              "ror": "https://ror.org/02crff812",
+              "lab": "Department of Systematic and Evolutionary Botany"
+            }
+          ]
+        },
+        {
+          "name": "Andrés Orejuela",
+          "orcid": "0000-0002-3511-1478",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Garden Edinburgh",
+              "ror": "https://ror.org/0349vqz63"
+            },
+            {
+              "name": "Grupo de Investigación en Recursos Naturales Amazónicos, Instituto Tecnológico del Putumayo, Mocoa, Colombia"
+            }
+          ]
+        },
+        {
+          "name": "Edgardo M. Ortiz",
+          "orcid": "0000-0001-8052-1671",
+          "affiliations": [
+            {
+              "name": "Plant Biodiversity, Technical University Munich, Freising, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Luis Palazzesi",
+          "orcid": "0000-0001-8026-4679",
+          "affiliations": [
+            {
+              "name": "Museo Argentino de Ciencias Naturales (MACN-CONICET), Buenos Aires, Argentina"
+            }
+          ]
+        },
+        {
+          "name": "Ariane Luna Peixoto",
+          "affiliations": [
+            {
+              "name": "Instituto de Pesquisas Jardim Botânico do Rio de Janeiro",
+              "ror": "https://ror.org/033xtdz52"
+            }
+          ]
+        },
+        {
+          "name": "Susan K. Pell",
+          "orcid": "0000-0002-7214-3225",
+          "affiliations": [
+            {
+              "name": "US Botanic Garden, Washington, DC, USA"
+            }
+          ]
+        },
+        {
+          "name": "Jaume Pellicer",
+          "orcid": "0000-0001-7632-9775",
+          "affiliations": [
+            {
+              "name": "Institut Botànic de Barcelona",
+              "ror": "https://ror.org/00wq3fc38"
+            }
+          ]
+        },
+        {
+          "name": "Darin S. Penneys",
+          "orcid": "0000-0003-0727-2829",
+          "affiliations": [
+            {
+              "name": "University of North Carolina Wilmington",
+              "ror": "https://ror.org/02t0qr014",
+              "lab": "Department of Biology and Marine Biology"
+            }
+          ]
+        },
+        {
+          "name": "Oscar A. Perez-Escobar",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Claes Persson",
+          "affiliations": [
+            {
+              "name": "University of Gothenburg",
+              "ror": "https://ror.org/01tm6cn81",
+              "lab": "Department of Biological and Environmental Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Marc Pignal",
+          "orcid": "0000-0002-6772-9299",
+          "affiliations": [
+            {
+              "name": "Institut de Systématique, Évolution, Biodiversité",
+              "ror": "https://ror.org/01dadvw90"
+            }
+          ]
+        },
+        {
+          "name": "Yohan Pillon",
+          "orcid": "0000-0003-1760-329X",
+          "affiliations": [
+            {
+              "name": "LSTM Université Montpellier, CIRADIRD, Montpellier, France"
+            }
+          ]
+        },
+        {
+          "name": "José R. Pirani",
+          "orcid": "0000-0001-7984-4457",
+          "affiliations": [
+            {
+              "name": "Universidade de São Paulo",
+              "ror": "https://ror.org/036rp1748",
+              "lab": "Departamento de Botânica, Instituto de Biociências"
+            }
+          ]
+        },
+        {
+          "name": "Gregory M. Plunkett",
+          "orcid": "0000-0002-0751-4309",
+          "affiliations": [
+            {
+              "name": "New York Botanical Garden",
+              "ror": "https://ror.org/03tv88982"
+            }
+          ]
+        },
+        {
+          "name": "Robyn F. Powell",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Ghillean T. Prance",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Carmen Puglisi",
+          "orcid": "0000-0003-0304-1812",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        },
+        {
+          "name": "Ming Qin",
+          "affiliations": [
+            {
+              "name": "South China Botanical Garden",
+              "ror": "https://ror.org/01xqdxh54"
+            }
+          ]
+        },
+        {
+          "name": "Richard K. Rabeler",
+          "orcid": "0000-0002-6765-0353",
+          "affiliations": [
+            {
+              "name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "lab": "Department of Ecology & Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "Paul E. J. Rees",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Matthew Renner",
+          "orcid": "0000-0003-2286-7257",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Eric H. Roalson",
+          "orcid": "0000-0003-1655-3681",
+          "affiliations": [
+            {
+              "name": "Washington State University",
+              "ror": "https://ror.org/05dk0ce17",
+              "lab": "School of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Michele Rodda",
+          "orcid": "0000-0002-4130-6685",
+          "affiliations": [
+            {
+              "name": "National Parks Board",
+              "ror": "https://ror.org/046qg1023"
+            }
+          ]
+        },
+        {
+          "name": "Zachary S. Rogers",
+          "orcid": "0000-0003-1136-0960",
+          "affiliations": [
+            {
+              "name": "New Mexico State University",
+              "ror": "https://ror.org/00hpz7z43"
+            }
+          ]
+        },
+        {
+          "name": "Saba Rokni",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Rolf Rutishauser",
+          "affiliations": [
+            {
+              "name": "University of Zurich",
+              "ror": "https://ror.org/02crff812",
+              "lab": "Department of Systematic and Evolutionary Botany"
+            }
+          ]
+        },
+        {
+          "name": "Miguel F. de Salas",
+          "orcid": "0000-0002-7148-639X",
+          "affiliations": [
+            {
+              "name": "University of Tasmania",
+              "ror": "https://ror.org/01nfmeh72",
+              "lab": "Tasmanian Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Hanno Schaefer",
+          "orcid": "0000-0001-7231-3987",
+          "affiliations": [
+            {
+              "name": "Plant Biodiversity, Technical University Munich, Freising, Germany"
+            }
+          ]
+        },
+        {
+          "name": "Rowan J. Schley",
+          "orcid": "0000-0003-1532-5353",
+          "affiliations": [
+            {
+              "name": "University of Exeter",
+              "ror": "https://ror.org/03yghzc09"
+            }
+          ]
+        },
+        {
+          "name": "Alexander Schmidt-Lebuhn",
+          "orcid": "0000-0002-7402-8941",
+          "affiliations": [
+            {
+              "name": "Centre for Australian National Biodiversity Research",
+              "ror": "https://ror.org/00n82gt57"
+            }
+          ]
+        },
+        {
+          "name": "Alison Shapcott",
+          "orcid": "0000-0003-3734-052X",
+          "affiliations": [
+            {
+              "name": "School of Science Technology and Engineering, Center for Bioinnovation, University Sunshine Coast, Sippy Downs, Queensland, Australia"
+            }
+          ]
+        },
+        {
+          "name": "Ihsan Al-Shehbaz",
+          "affiliations": [
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        },
+        {
+          "name": "Kelly A. Shepherd",
+          "orcid": "0000-0003-1627-7891",
+          "affiliations": [
+            {
+              "name": "Western Australian Herbarium",
+              "lab": "Biodiversity and Conservation Science"
+            }
+          ]
+        },
+        {
+          "name": "Mark P. Simmons",
+          "affiliations": [
+            {
+              "name": "Colorado State University",
+              "ror": "https://ror.org/03k1gpj17",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "André O. Simões",
+          "affiliations": [
+            {
+              "name": "Departamento de Biologia Vegetal, Universidade Estadual de Campinas, Campinas, Brazil"
+            }
+          ]
+        },
+        {
+          "name": "Ana Rita G. Simões",
+          "orcid": "0000-0001-7267-8353",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Michelle Siros",
+          "orcid": "0000-0002-4275-1641",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54"
+            }
+          ]
+        },
+        {
+          "name": "Eric C. Smidt",
+          "orcid": "0000-0002-1177-1682",
+          "affiliations": [
+            {
+              "name": "Universidade Federal do Paraná",
+              "ror": "https://ror.org/05syd6y78",
+              "lab": "Departamento de Botânica"
+            }
+          ]
+        },
+        {
+          "name": "James F. Smith",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Neil Snow",
+          "affiliations": [
+            {
+              "name": "Pittsburg State University",
+              "ror": "https://ror.org/04hteea03"
+            }
+          ]
+        },
+        {
+          "name": "Douglas E. Soltis",
+          "orcid": "0000-0001-8638-4137",
+          "affiliations": [
+            {
+              "name": "Florida Museum of Natural History",
+              "ror": "https://ror.org/02pjdv450"
+            }
+          ]
+        },
+        {
+          "name": "Pamela S. Soltis",
+          "orcid": "0000-0001-9310-8659",
+          "affiliations": [
+            {
+              "name": "Florida Museum of Natural History",
+              "ror": "https://ror.org/02pjdv450"
+            }
+          ]
+        },
+        {
+          "name": "Robert J. Soreng",
+          "orcid": "0000-0002-8358-4915",
+          "affiliations": [
+            {
+              "name": "Smithsonian Institution",
+              "ror": "https://ror.org/01pp8nd67"
+            }
+          ]
+        },
+        {
+          "name": "Cynthia A. Sothers",
+          "orcid": "0000-0002-8052-9590",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Julian R. Starr",
+          "affiliations": [
+            {
+              "name": "University of Ottawa",
+              "ror": "https://ror.org/03c4mmv16",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Peter F. Stevens",
+          "affiliations": [
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        },
+        {
+          "name": "Shannon C. K. Straub",
+          "orcid": "0000-0001-7506-9043",
+          "affiliations": [
+            {
+              "name": "Hobart and William Smith Colleges",
+              "ror": "https://ror.org/004majf41"
+            }
+          ]
+        },
+        {
+          "name": "Lena Struwe",
+          "affiliations": [
+            {
+              "name": "Rutgers University, New Brunswick, NJ, USA"
+            }
+          ]
+        },
+        {
+          "name": "Jennifer M. Taylor",
+          "affiliations": [
+            {
+              "name": "CSIRO"
+            }
+          ]
+        },
+        {
+          "name": "Ian R. H. Telford",
+          "affiliations": [
+            {
+              "name": "University of New England",
+              "ror": "https://ror.org/04r659a56",
+              "lab": "Botany and N.C.W. Beadle Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Andrew H. Thornhill",
+          "orcid": "0000-0002-0325-5725",
+          "affiliations": [
+            {
+              "name": "University of New England",
+              "ror": "https://ror.org/04r659a56",
+              "lab": "Botany and N.C.W. Beadle Herbarium"
+            },
+            {
+              "name": "State Herbarium of South Australia",
+              "ror": "https://ror.org/01s8j4r12"
+            },
+            {
+              "name": "The University of Adelaide",
+              "ror": "https://ror.org/00892tw58",
+              "lab": "School of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Ifeanna Tooth",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Anna Trias-Blasi",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Frank Udovicic",
+          "orcid": "0000-0003-1697-8444",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Timothy M. A. Utteridge",
+          "orcid": "0000-0003-2823-0337",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Jose C. Del Valle",
+          "orcid": "0000-0001-6023-6208",
+          "affiliations": [
+            {
+              "name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "lab": "Departamento de Biología Vegetal y Ecología, Facultad de Biología"
+            }
+          ]
+        },
+        {
+          "name": "G. Anthony Verboom",
+          "affiliations": [
+            {
+              "name": "University of Cape Town",
+              "ror": "https://ror.org/03p74gp79",
+              "lab": "Department of Biological Sciences and Bolus Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Helen P. Vonow",
+          "orcid": "0000-0002-3507-4101",
+          "affiliations": [
+            {
+              "name": "State Herbarium of South Australia",
+              "ror": "https://ror.org/01s8j4r12"
+            }
+          ]
+        },
+        {
+          "name": "Maria S. Vorontsova",
+          "orcid": "0000-0003-0899-1120",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Jurriaan M. de Vos",
+          "orcid": "0000-0001-6428-7774",
+          "affiliations": [
+            {
+              "name": "University of Basel",
+              "ror": "https://ror.org/02s6k3f65",
+              "lab": "Department of Environmental Sciences-Botany"
+            }
+          ]
+        },
+        {
+          "name": "Noor Al-Wattar",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Michelle Waycott",
+          "orcid": "0000-0002-0822-0564",
+          "affiliations": [
+            {
+              "name": "State Herbarium of South Australia",
+              "ror": "https://ror.org/01s8j4r12"
+            },
+            {
+              "name": "The University of Adelaide",
+              "ror": "https://ror.org/00892tw58",
+              "lab": "School of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Cassiano A. D. Welker",
+          "orcid": "0000-0001-6347-341X",
+          "affiliations": [
+            {
+              "name": "Universidade Federal de Uberlândia",
+              "ror": "https://ror.org/04x3wvr31",
+              "lab": "Instituto de Biologia"
+            }
+          ]
+        },
+        {
+          "name": "Adam J. White",
+          "affiliations": [
+            {
+              "name": "Centre for Australian National Biodiversity Research",
+              "ror": "https://ror.org/00n82gt57",
+              "lab": "Australian National Herbarium"
+            }
+          ]
+        },
+        {
+          "name": "Jan J. Wieringa",
+          "orcid": "0000-0003-0566-372X",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Luis T. Williamson",
+          "orcid": "0000-0002-0172-6773",
+          "affiliations": [
+            {
+              "name": "The University of Adelaide",
+              "ror": "https://ror.org/00892tw58"
+            }
+          ]
+        },
+        {
+          "name": "Trevor C. Wilson",
+          "orcid": "0000-0002-9026-0521",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Sin Yeng Wong",
+          "orcid": "0000-0003-4042-9672",
+          "affiliations": [
+            {
+              "name": "Universiti Malaysia Sarawak",
+              "ror": "https://ror.org/05b307002",
+              "lab": "Institute of Biodiversity And Environmental Conservation"
+            }
+          ]
+        },
+        {
+          "name": "Lisa A. Woods",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Roseina Woods",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Stuart Worboys",
+          "orcid": "0000-0001-6706-4509",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Martin Xanthos",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Ya Yang",
+          "orcid": "0000-0001-6221-0984",
+          "affiliations": [
+            {
+              "name": "University of Minnesota Twin Cities",
+              "ror": "https://ror.org/017zqws13"
+            }
+          ]
+        },
+        {
+          "name": "Yu-Xiao Zhang",
+          "affiliations": [
+            {
+              "name": "Southwest Forestry University",
+              "ror": "https://ror.org/03dfa9f06"
+            }
+          ]
+        },
+        {
+          "name": "Meng-Yuan Zhou",
+          "orcid": "0000-0003-1492-8494",
+          "affiliations": [
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "lab": "Germplasm Bank of Wild Species, Kunming Institute of Botany"
+            }
+          ]
+        },
+        {
+          "name": "Sue Zmarzty",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Fernando O. Zuloaga",
+          "affiliations": [
+            {
+              "name": "Instituto de Botanica Darwinion",
+              "ror": "https://ror.org/0594de127"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre Antonelli",
+          "orcid": "0000-0003-1842-9297",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of Gothenburg",
+              "ror": "https://ror.org/01tm6cn81",
+              "lab": "Department of Biological and Environmental Sciences"
+            },
+            {
+              "name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Sidonie Bellot",
+          "orcid": "0000-0001-6355-237X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Darren M. Crayn",
+          "orcid": "0000-0001-6614-4216",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Olwen M. Grace",
+          "orcid": "0000-0003-1431-2761",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Royal Botanic Garden Edinburgh",
+              "ror": "https://ror.org/0349vqz63"
+            }
+          ]
+        },
+        {
+          "name": "Paul J. Kersey",
+          "orcid": "0000-0002-7054-800X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Ilia J. Leitch",
+          "orcid": "0000-0002-3837-8186",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Hervé Sauquet",
+          "orcid": "0000-0001-8305-3236",
+          "affiliations": [
+            {
+              "name": "Botanic Gardens of Sydney",
+              "lab": "National Herbarium of New South Wales"
+            }
+          ]
+        },
+        {
+          "name": "Stephen A. Smith",
+          "orcid": "0000-0003-2035-9531",
+          "affiliations": [
+            {
+              "name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "lab": "Department of Ecology & Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "Wolf L. Eiserhardt",
+          "orcid": "0000-0002-8136-5233",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "William J. Baker",
+          "orcid": "0000-0001-6727-1831",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Aarhus University",
+              "ror": "https://ror.org/01aj84f44",
+              "lab": "Department of Biology"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111409/",
+      "contributorCoverage": "complete"
     },
     {
       "title": "The origin and speciation of orchids",
@@ -289,7 +5445,460 @@
       "tags": [
         "Angiosperms353",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Oscar A. Pérez-Escobar",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Diego Bogarín",
+          "affiliations": [
+            {
+              "name": "University of Costa Rica"
+            },
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Natalia A. S. Przelomska",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of Portsmouth",
+              "ror": "https://ror.org/03ykbk197"
+            }
+          ]
+        },
+        {
+          "name": "James D. Ackerman",
+          "affiliations": [
+            {
+              "name": "University of Puerto Rico – Rio Piedras San Juan PR 00925-2537 USA"
+            }
+          ]
+        },
+        {
+          "name": "Juan A. Balbuena",
+          "affiliations": [
+            {
+              "name": "Universitat de València",
+              "ror": "https://ror.org/043nxc105"
+            }
+          ]
+        },
+        {
+          "name": "Sidonie Bellot",
+          "orcid": "0000-0001-6355-237X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Roland P. Bühlmann",
+          "affiliations": [
+            {
+              "name": "Swiss Orchid Foundation Schönenbuch 4124 Switzerland"
+            }
+          ]
+        },
+        {
+          "name": "Betsaida Cabrera",
+          "affiliations": [
+            {
+              "name": "Jardín Botánico Rafael Maria Moscoso Santo Domingo 21-9 Dominican Republic"
+            }
+          ]
+        },
+        {
+          "name": "Jose Aguilar Cano",
+          "affiliations": [
+            {
+              "name": "Jardín Botánico Jose Celestino Mutis Bogota 111071 Colombia"
+            }
+          ]
+        },
+        {
+          "name": "Martha Charitonidou",
+          "affiliations": [
+            {
+              "name": "University of Ioannina",
+              "ror": "https://ror.org/01qg3j183"
+            }
+          ]
+        },
+        {
+          "name": "Guillaume Chomicki",
+          "affiliations": [
+            {
+              "name": "Durham University",
+              "ror": "https://ror.org/01v29qb04"
+            }
+          ]
+        },
+        {
+          "name": "Mark A. Clements",
+          "affiliations": [
+            {
+              "name": "Centre for Australian National Biodiversity Research",
+              "ror": "https://ror.org/00n82gt57"
+            }
+          ]
+        },
+        {
+          "name": "Phillip Cribb",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Melania Fernández",
+          "affiliations": [
+            {
+              "name": "University of Costa Rica"
+            }
+          ]
+        },
+        {
+          "name": "Nicola S. Flanagan",
+          "affiliations": [
+            {
+              "name": "Universidad Pontificia Javeriana, Seccional Cali, Cali"
+            }
+          ]
+        },
+        {
+          "name": "Barbara Gravendeel",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center",
+              "ror": "https://ror.org/0566bfb96"
+            }
+          ]
+        },
+        {
+          "name": "Eric Hágsater",
+          "affiliations": [
+            {
+              "name": "Herbarium AMO, Mexico City"
+            }
+          ]
+        },
+        {
+          "name": "John M. Halley",
+          "affiliations": [
+            {
+              "name": "University of Ioannina",
+              "ror": "https://ror.org/01qg3j183"
+            }
+          ]
+        },
+        {
+          "name": "Ai-Qun Hu",
+          "affiliations": [
+            {
+              "name": "Singapore Botanic Gardens"
+            }
+          ]
+        },
+        {
+          "name": "Carlos Jaramillo",
+          "affiliations": [
+            {
+              "name": "Smithsonian Tropical Research Institute",
+              "ror": "https://ror.org/035jbxr46"
+            }
+          ]
+        },
+        {
+          "name": "Anna Victoria Mauad",
+          "affiliations": [
+            {
+              "name": "Universidade Federal do Paraná",
+              "ror": "https://ror.org/05syd6y78"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Robert Müntz",
+          "affiliations": [
+            {
+              "name": "Reserva Biológica Guaitil Eisenstadt 7000 Austria"
+            }
+          ]
+        },
+        {
+          "name": "Ilia J. Leitch",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Lan Li",
+          "affiliations": [
+            {
+              "name": "CSIRO"
+            }
+          ]
+        },
+        {
+          "name": "Raquel Negrão",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Lizbeth Oses",
+          "affiliations": [
+            {
+              "name": "University of Costa Rica"
+            }
+          ]
+        },
+        {
+          "name": "Charlotte Phillips",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of Portsmouth",
+              "ror": "https://ror.org/03ykbk197"
+            }
+          ]
+        },
+        {
+          "name": "Milton Rincon",
+          "affiliations": [
+            {
+              "name": "Jardín Botánico Jose Celestino Mutis Bogota 111071 Colombia"
+            }
+          ]
+        },
+        {
+          "name": "Gerardo A. Salazar",
+          "affiliations": [
+            {
+              "name": "Universidad Nacional Autónoma de México",
+              "ror": "https://ror.org/01tmp8f25"
+            }
+          ]
+        },
+        {
+          "name": "Lalita Simpson",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            }
+          ]
+        },
+        {
+          "name": "Eric Smidt",
+          "affiliations": [
+            {
+              "name": "Universidade Federal do Paraná",
+              "ror": "https://ror.org/05syd6y78"
+            }
+          ]
+        },
+        {
+          "name": "Rodolfo Solano-Gomez",
+          "affiliations": [
+            {
+              "name": "Instituto Politécnico Nacional",
+              "ror": "https://ror.org/059sp8j34"
+            }
+          ]
+        },
+        {
+          "name": "Edicson Parra-Sánchez",
+          "affiliations": [
+            {
+              "name": "University of Sheffield",
+              "ror": "https://ror.org/05krs5044"
+            }
+          ]
+        },
+        {
+          "name": "Raymond L. Tremblay",
+          "affiliations": [
+            {
+              "name": "University of Puerto Rico – Rio Piedras San Juan PR 00925-2537 USA"
+            }
+          ]
+        },
+        {
+          "name": "Cassio van den Berg",
+          "affiliations": [
+            {
+              "name": "Universidade Estadual de Feira de Santana",
+              "ror": "https://ror.org/04ygk5j35"
+            }
+          ]
+        },
+        {
+          "name": "Boris Stefan Villanueva Tamayo",
+          "affiliations": [
+            {
+              "name": "Jardín Botánico Jose Celestino Mutis Bogota 111071 Colombia"
+            }
+          ]
+        },
+        {
+          "name": "Alejandro Zuluaga",
+          "affiliations": [
+            {
+              "name": "Universidad del Valle",
+              "ror": "https://ror.org/00jb9vg53"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre R. Zuntini",
+          "orcid": "0000-0003-0705-8902",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Mark W. Chase",
+          "affiliations": [
+            {
+              "name": "Curtin University",
+              "ror": "https://ror.org/02n415q13",
+              "lab": "Department of Environment and Agriculture"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Michael F. Fay",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Fabien L. Condamine",
+          "affiliations": [
+            {
+              "name": "Institut des Sciences de l’Évolution de Montpellier",
+              "ror": "https://ror.org/01cah1n37"
+            }
+          ]
+        },
+        {
+          "name": "Felix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Katharina Nargar",
+          "affiliations": [
+            {
+              "name": "Australian Tropical Herbarium",
+              "ror": "https://ror.org/02bjj9p45"
+            },
+            {
+              "name": "CSIRO"
+            }
+          ]
+        },
+        {
+          "name": "Susanne S. Renner",
+          "affiliations": [
+            {
+              "name": "Washington University in St. Louis",
+              "ror": "https://ror.org/01yc7t268"
+            }
+          ]
+        },
+        {
+          "name": "William J. Baker",
+          "orcid": "0000-0001-6727-1831",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Alexandre Antonelli",
+          "affiliations": [
+            {
+              "name": "Department of Biological and Environmental Sciences, Gothenburg Global Biodiversity Centre, Gothenburg"
+            },
+            {
+              "name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University of Gothenburg",
+              "ror": "https://ror.org/01tm6cn81"
+            },
+            {
+              "name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://openalex.org/W4392775129",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Resolving the phylogeny of Thladiantha (Cucurbitaceae) with three different target capture pipelines",
@@ -303,7 +5912,63 @@
       "tags": [
         "Methods",
         "Benchmark"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "Mustafa Raza",
+          "orcid": "0000-0001-5724-3036",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Edgardo M. Ortiz",
+          "orcid": "0000-0001-8052-1671",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Lea Schwung",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Gentaro Shigita",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        },
+        {
+          "name": "Hanno Schaefer",
+          "affiliations": [
+            {
+              "name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "lab": "Plant Biodiversity, Department of Life Science Systems"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714463/",
+      "contributorCoverage": "complete"
     }
   ]
 }
