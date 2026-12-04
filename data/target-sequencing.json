@@ -1,6 +1,205 @@
 {
   "entries": [
     {
+      "title": "NextPyper: a novel Pipeline for Assembling Target Capture Data in Polyploids",
+      "authors": "Simón Villanueva Corrales, Roswitha E. Schmickl & Yann J. K. Bertrand",
+      "group": "Institute of Botany of the Czech Academy of Sciences",
+      "date": "2026-12-01",
+      "doi": "10.64898/2026.11.30.770170",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770170v1",
+      "status": "Preprint",
+      "summary": "NextPyper uses information across samples to recover homoeologs from target-capture reads in higher-level polyploids. Simulations and an empirical Azorella dataset show where it improves locus separation and supports reconstruction of reticulate histories.",
+      "tags": [
+        "Methods",
+        "Phylogenomics"
+      ],
+      "contributors": [
+        {
+          "name": "Simón Villanueva Corrales",
+          "affiliations": []
+        },
+        {
+          "name": "Roswitha E. Schmickl",
+          "affiliations": []
+        },
+        {
+          "name": "Yann J. K. Bertrand",
+          "affiliations": []
+        }
+      ],
+      "contributorSource": "https://www.biorxiv.org/content/10.64898/2026.11.30.770170v1",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Evolutionary history of Aspalathus (Fabaceae) revisited using phylogenomic data - origin, trait evolution and phylogenetic relationships",
+      "authors": "L. K. Madika et al.",
+      "group": "Bolus Herbarium, University of Cape Town; National Museum, South Africa",
+      "date": "2026-11-30",
+      "doi": "10.1016/j.ympev.2026.108786",
+      "url": "https://doi.org/10.1016/j.ympev.2026.108786",
+      "status": "Journal article",
+      "summary": "Angiosperms353 data for about 72% of recognized Aspalathus species resolve two principal clades and show that several traditional infrageneric groups are not monophyletic. Dating and trait reconstructions support a late-Miocene radiation shaped by repeated ecological shifts rather than a single key innovation.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics"
+      ]
+    },
+    {
+      "title": "Phylogenomics and floral trait evolution in Mexican Lobelia (Campanulaceae)",
+      "authors": "Miguel A. Pérez-Pérez, Andrew A. Crowl, Laymon D. Ball, Arturo Castro-Castro, Richard G. J. Hodel, Laura P. Lagomarsino & Tina J. Ayers",
+      "group": "Northern Arizona University; Florida Museum of Natural History, University of Florida; Louisiana State University; Instituto Politécnico Nacional",
+      "date": "2026-11-27",
+      "doi": "10.1016/j.ympev.2026.108783",
+      "url": "https://doi.org/10.1016/j.ympev.2026.108783",
+      "status": "Journal article",
+      "summary": "A customized Lobelioideae target-enrichment panel provides a densely sampled phylogenomic framework for Mexican Lobelia. Four of five sections are recovered as monophyletic, with localized introgression signals and repeated independent evolution of nectar spurs and reddish corollas.",
+      "tags": [
+        "Phylogenomics",
+        "Probe design"
+      ],
+      "contributors": [
+        {
+          "name": "Miguel A. Pérez-Pérez",
+          "affiliations": []
+        },
+        {
+          "name": "Andrew A. Crowl",
+          "affiliations": []
+        },
+        {
+          "name": "Laymon D. Ball",
+          "affiliations": []
+        },
+        {
+          "name": "Arturo Castro-Castro",
+          "affiliations": []
+        },
+        {
+          "name": "Richard G. J. Hodel",
+          "affiliations": []
+        },
+        {
+          "name": "Laura P. Lagomarsino",
+          "affiliations": []
+        },
+        {
+          "name": "Tina J. Ayers",
+          "affiliations": []
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/43103549/",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Universal Hyb-Seq Kits Perform Well Below the Species Level and Allow Cost-Effective Upscaling in Herbarium Genomics",
+      "authors": "Yannick Woudstra, Anne-Sophie Quatela, Niels C. A. M. Wagemaker, Slavica Ivanovic, Tanja Slotte, Patrick Meirmans, Barbara Gravendeel & Koen J. F. Verhoeven",
+      "group": "Netherlands Institute of Ecology (NIOO-KNAW); Naturalis Biodiversity Center; Stockholm University; Radboud University; University of Amsterdam; Leiden University",
+      "date": "2026-11-27",
+      "doi": "10.1111/1755-0998.70238",
+      "url": "https://doi.org/10.1111/1755-0998.70238",
+      "status": "Journal article",
+      "summary": "A direct comparison in fresh and herbarium dandelion material shows that Angiosperms353 and Compositae universal targets recover less intraspecific variation than custom panels but still distinguish near-identical genotypes. The universal kits substantially reduce bait-design time and per-sample cost, supporting larger herbarium-genomics studies.",
+      "tags": [
+        "Angiosperms353",
+        "Benchmark",
+        "Herbarium",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "Yannick Woudstra",
+          "affiliations": [
+            {
+              "name": "Netherlands Institute of Ecology (NIOO-KNAW)",
+              "lab": "Department of Terrestrial Ecology"
+            },
+            {
+              "name": "Naturalis Biodiversity Center"
+            },
+            {
+              "name": "Stockholm University",
+              "lab": "Department for Ecology, Environment and Plant Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Anne-Sophie Quatela",
+          "affiliations": [
+            {
+              "name": "Stockholm University",
+              "lab": "Department for Ecology, Environment and Plant Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Niels C. A. M. Wagemaker",
+          "affiliations": [
+            {
+              "name": "Radboud University",
+              "lab": "Radboud Institute for Biological and Environmental Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Slavica Ivanovic",
+          "affiliations": [
+            {
+              "name": "Netherlands Institute of Ecology (NIOO-KNAW)",
+              "lab": "Department of Terrestrial Ecology"
+            }
+          ]
+        },
+        {
+          "name": "Tanja Slotte",
+          "affiliations": [
+            {
+              "name": "Stockholm University",
+              "lab": "Department for Ecology, Environment and Plant Sciences"
+            },
+            {
+              "name": "Science for Life Laboratory (SciLifeLab), Stockholm University"
+            }
+          ]
+        },
+        {
+          "name": "Patrick Meirmans",
+          "affiliations": [
+            {
+              "name": "University of Amsterdam",
+              "lab": "Institute for Biodiversity and Ecosystem Dynamics"
+            }
+          ]
+        },
+        {
+          "name": "Barbara Gravendeel",
+          "affiliations": [
+            {
+              "name": "Naturalis Biodiversity Center"
+            },
+            {
+              "name": "Radboud University",
+              "lab": "Radboud Institute for Biological and Environmental Sciences"
+            },
+            {
+              "name": "Leiden University",
+              "lab": "Hortus Botanicus"
+            }
+          ]
+        },
+        {
+          "name": "Koen J. F. Verhoeven",
+          "affiliations": [
+            {
+              "name": "Netherlands Institute of Ecology (NIOO-KNAW)",
+              "lab": "Department of Terrestrial Ecology"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/43102256/",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "A novel target capture probe set reveals widespread unknown hybridization in North American pondweeds (Potamogetonaceae)",
       "authors": "Zacc T. Ramm & Laura A. Frost",
       "group": "Department of Plant and Microbial Biology, University of Minnesota Twin Cities; Department of Biology, University of South Alabama",
@@ -38,6 +237,113 @@
         }
       ],
       "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761154/",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Becoming mega-diverse: integrative phylogenomics reveals heterogeneous diversification at high rate in Astragalus (Fabaceae)",
+      "authors": "Daniele Buono, Diego F. Morales-Briones, Aaron Liston, Shahin Zarre & Gudrun Kadereit",
+      "group": "Affiliations are listed on the public bioRxiv record but were not author-mapped in the accessible metadata",
+      "date": "2026-11-12",
+      "doi": "10.64898/2026.11.10.765594",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765594v1",
+      "status": "Preprint",
+      "summary": "New target-enrichment data are integrated with published capture, transcriptomic and genome-skimming resources to build a 407-accession framework spanning 379 Astragalus species. The study finds a stable deep backbone but extensive discordance in younger radiations and identifies a testable whole-genome-duplication hypothesis near the origin of Neo-Astragalus.",
+      "tags": [
+        "Phylogenomics",
+        "Reference datasets"
+      ],
+      "contributors": [
+        {
+          "name": "Daniele Buono",
+          "affiliations": []
+        },
+        {
+          "name": "Diego F. Morales-Briones",
+          "affiliations": []
+        },
+        {
+          "name": "Aaron Liston",
+          "affiliations": []
+        },
+        {
+          "name": "Shahin Zarre",
+          "affiliations": []
+        },
+        {
+          "name": "Gudrun Kadereit",
+          "affiliations": []
+        }
+      ],
+      "contributorSource": "https://www.biorxiv.org/content/10.64898/2026.11.10.765594v1",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "sorAI - a suite of machine learning models to predict plant polyploidy from target capture data",
+      "authors": "Fahimeh Rahimi, Jessie A. Pelosi, J. Gordon Burleigh & Juannan Zhou",
+      "group": "Department of Biology and Genetics Institute, University of Florida; Department of Ecology and Evolutionary Biology, University of Arizona; National Science Foundation",
+      "date": "2026-11-12",
+      "doi": "10.64898/2026.11.10.765735",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765735v1",
+      "status": "Preprint",
+      "summary": "sorAI trains locus-level convolutional networks and ensemble models on GoFlag fern target-capture data to classify samples as diploid or polyploid. Held-out tests show better performance than frequency-based alternatives, including at reduced sequencing depth.",
+      "tags": [
+        "Methods",
+        "Phylogenomics"
+      ],
+      "contributors": [
+        {
+          "name": "Fahimeh Rahimi",
+          "orcid": "0009-0003-5407-4849",
+          "affiliations": [
+            {
+              "name": "University of Florida",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Jessie A. Pelosi",
+          "orcid": "0000-0002-2861-3445",
+          "affiliations": [
+            {
+              "name": "University of Florida",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "University of Arizona",
+              "lab": "Department of Ecology and Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "J. Gordon Burleigh",
+          "orcid": "0000-0001-8120-5136",
+          "affiliations": [
+            {
+              "name": "University of Florida",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "National Science Foundation"
+            }
+          ]
+        },
+        {
+          "name": "Juannan Zhou",
+          "orcid": "0000-0002-1373-4746",
+          "affiliations": [
+            {
+              "name": "University of Florida",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "University of Florida",
+              "lab": "Genetics Institute"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/43059933/",
       "contributorCoverage": "complete"
     },
     {
