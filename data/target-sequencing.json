@@ -32,7 +32,7 @@
     },
     {
       "title": "Evolutionary history of Aspalathus (Fabaceae) revisited using phylogenomic data - origin, trait evolution and phylogenetic relationships",
-      "authors": "L. K. Madika et al.",
+      "authors": "L. K. Madika, C. H. Stirton, D. A. Zhigila, F. Forest, O. Maurin, R. J. Sebola, A. M. Muasya",
       "group": "Bolus Herbarium, University of Cape Town; National Museum, South Africa",
       "date": "2026-11-30",
       "doi": "10.1016/j.ympev.2026.108786",
@@ -42,7 +42,39 @@
       "tags": [
         "Angiosperms353",
         "Phylogenomics"
-      ]
+      ],
+      "contributors": [
+        {
+          "name": "L. K. Madika",
+          "affiliations": []
+        },
+        {
+          "name": "C. H. Stirton",
+          "affiliations": []
+        },
+        {
+          "name": "D. A. Zhigila",
+          "affiliations": []
+        },
+        {
+          "name": "F. Forest",
+          "affiliations": []
+        },
+        {
+          "name": "O. Maurin",
+          "affiliations": []
+        },
+        {
+          "name": "R. J. Sebola",
+          "affiliations": []
+        },
+        {
+          "name": "A. M. Muasya",
+          "affiliations": []
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1016/j.ympev.2026.108786",
+      "contributorCoverage": "complete"
     },
     {
       "title": "Phylogenomics and floral trait evolution in Mexican Lobelia (Campanulaceae)",
