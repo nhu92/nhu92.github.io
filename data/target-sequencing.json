@@ -77,6 +77,66 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "Phylogenomics and Systematics of the Neotropical Genus Stanhopea (Orchidaceae)",
+      "authors": "Max Mollenhauer, Günter Gerlach, Gudrun Kadereit & Diego F. Morales-Briones",
+      "group": "Ludwig-Maximilians-Universität München; Bavarian Natural History Collections",
+      "date": "2026-11-30",
+      "doi": "10.64898/2026.11.29.769946",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769946v1",
+      "status": "Preprint",
+      "summary": "Target enrichment of 755 nuclear orthologs across 51 accepted Stanhopea species and three natural hybrids recovers 11 well-supported clades. The results support three revised subgenera but reject the current sectional classification, while gene-tree discordance and network analyses point to incomplete lineage sorting and historical hybridization.",
+      "tags": [
+        "Phylogenomics"
+      ],
+      "contributors": [
+        {
+          "name": "Max Mollenhauer",
+          "affiliations": [
+            {
+              "name": "Ludwig-Maximilians-Universität München",
+              "ror": "https://ror.org/05591te55"
+            }
+          ]
+        },
+        {
+          "name": "Günter Gerlach",
+          "orcid": "0000-0002-2819-7218",
+          "affiliations": [
+            {
+              "name": "Bavarian Natural History Collections",
+              "ror": "https://ror.org/05th1v540"
+            }
+          ]
+        },
+        {
+          "name": "Gudrun Kadereit",
+          "orcid": "0000-0003-0094-8769",
+          "affiliations": [
+            {
+              "name": "Bavarian Natural History Collections",
+              "ror": "https://ror.org/05th1v540"
+            },
+            {
+              "name": "Ludwig-Maximilians-Universität München",
+              "ror": "https://ror.org/05591te55"
+            }
+          ]
+        },
+        {
+          "name": "Diego F. Morales-Briones",
+          "orcid": "0000-0003-1535-5739",
+          "affiliations": [
+            {
+              "name": "Ludwig-Maximilians-Universität München",
+              "ror": "https://ror.org/05591te55"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://www.biorxiv.org/content/10.64898/2026.11.29.769946v1",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Phylogenomics and floral trait evolution in Mexican Lobelia (Campanulaceae)",
       "authors": "Miguel A. Pérez-Pérez, Andrew A. Crowl, Laymon D. Ball, Arturo Castro-Castro, Richard G. J. Hodel, Laura P. Lagomarsino & Tina J. Ayers",
       "group": "Northern Arizona University; Florida Museum of Natural History, University of Florida; Louisiana State University; Instituto Politécnico Nacional",
@@ -510,6 +570,85 @@
         }
       ],
       "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/43059933/",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Speciation and biogeographical history in the European Alpine System: the radiation of Ranunculus sect. Euromontani (Ranunculaceae)",
+      "authors": "Eleonora Manzo, Ellen Sigourney Lorberg, Leana Bremer, Salvatore Tomasello, Peter Schönswetter & Elvira Hörandl",
+      "group": "Department of Systematics, Biodiversity and Evolution of Plants, University of Göttingen; Department of Botany, University of Innsbruck",
+      "date": "2026-11-10",
+      "doi": "10.1111/nph.71705",
+      "url": "https://doi.org/10.1111/nph.71705",
+      "status": "Journal article",
+      "summary": "Target enrichment of 1,249 nuclear loci across 81 samples resolves 12 core Euromontani species and supports revised delimitations in the Carpathians and Pyrenees. Biogeographic analyses indicate a Pleistocene radiation dominated by founder-event and peripatric speciation, with only one likely in-situ allopolyploid origin.",
+      "tags": [
+        "Phylogenomics",
+        "Population genomics",
+        "Herbarium"
+      ],
+      "contributors": [
+        {
+          "name": "Eleonora Manzo",
+          "orcid": "0009-0002-2517-4034",
+          "affiliations": [
+            {
+              "name": "University of Göttingen",
+              "ror": "https://ror.org/01y9bpm73"
+            }
+          ]
+        },
+        {
+          "name": "Ellen Sigourney Lorberg",
+          "orcid": "0009-0005-0815-405X",
+          "affiliations": [
+            {
+              "name": "University of Göttingen",
+              "ror": "https://ror.org/01y9bpm73"
+            }
+          ]
+        },
+        {
+          "name": "Leana Bremer",
+          "orcid": "0009-0000-4627-6959",
+          "affiliations": [
+            {
+              "name": "University of Göttingen",
+              "ror": "https://ror.org/01y9bpm73"
+            }
+          ]
+        },
+        {
+          "name": "Salvatore Tomasello",
+          "orcid": "0000-0001-5201-1156",
+          "affiliations": [
+            {
+              "name": "University of Göttingen",
+              "ror": "https://ror.org/01y9bpm73"
+            }
+          ]
+        },
+        {
+          "name": "Peter Schönswetter",
+          "orcid": "0000-0001-9225-4566",
+          "affiliations": [
+            {
+              "name": "University of Innsbruck",
+              "ror": "https://ror.org/054pv6659"
+            }
+          ]
+        },
+        {
+          "name": "Elvira Hörandl",
+          "orcid": "0000-0002-7600-1128",
+          "affiliations": [
+            {
+              "name": "University of Göttingen",
+              "ror": "https://ror.org/01y9bpm73"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71705",
       "contributorCoverage": "complete"
     },
     {
