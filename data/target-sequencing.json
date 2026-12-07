@@ -426,6 +426,95 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "Phylogenomics and gene tree discordance in Balanops (Balanopaceae) with implications for its taxonomic revision",
+      "authors": "Jérôme Munzinger, David Bruy, Alice Merrall, Félix Forest, Sven Buerki & Olivier Maurin",
+      "group": "AMAP (Université de Montpellier, IRD, CIRAD, CNRS, INRAE); Herbier de Nouvelle-Calédonie; Royal Botanic Gardens, Kew; University College London; Boise State University; Meise Botanic Garden",
+      "date": "2026-11-20",
+      "doi": "10.1002/tax.70309",
+      "url": "https://doi.org/10.1002/tax.70309",
+      "status": "Journal article",
+      "summary": "Angiosperms353 data from 50 specimens spanning all nine accepted Balanops species and two putative new species were analyzed with HybPiper and HybPhaser to distinguish incomplete lineage sorting from introgression. The study resolves interspecific relationships, confirms the rediscovery of B. microstachya from a recent collection and its 1869 type, and describes B. blaffartii and B. grandis.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics",
+        "Herbarium"
+      ],
+      "contributors": [
+        {
+          "name": "Jérôme Munzinger",
+          "orcid": "0000-0001-5300-2702",
+          "affiliations": [
+            {
+              "name": "AMAP, Université de Montpellier, IRD, CIRAD, CNRS, INRAE"
+            }
+          ]
+        },
+        {
+          "name": "David Bruy",
+          "orcid": "0000-0002-7339-0375",
+          "affiliations": [
+            {
+              "name": "AMAP, Université de Montpellier, IRD, CIRAD, CNRS, INRAE"
+            },
+            {
+              "name": "AMAP, IRD, Herbier de Nouvelle-Calédonie"
+            }
+          ]
+        },
+        {
+          "name": "Alice Merrall",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "University College London"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Sven Buerki",
+          "orcid": "0000-0002-8299-6539",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            },
+            {
+              "name": "Fédération Wallonie-Bruxelles Service Général de l'Enseignement supérieur et de la Recherche Scientifique"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://api.crossref.org/works/10.1002/tax.70309",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "A novel target capture probe set reveals widespread unknown hybridization in North American pondweeds (Potamogetonaceae)",
       "authors": "Zacc T. Ramm & Laura A. Frost",
       "group": "Department of Plant and Microbial Biology, University of Minnesota Twin Cities; Department of Biology, University of South Alabama",
