@@ -662,6 +662,128 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "CannSelect: A high-quality genotyping platform for Cannabis sativa",
+      "authors": "Dustin G. Wilkerson, George M. Stack, Craig H. Carlson, Michael A. Quade, Caroline A. Dowling, Jacob A. Toth, Maylin J. Murdock, Jean Jasinski, Zachary J. Stansell, John K. McKay & Lawrence B. Smart",
+      "group": "Horticulture Section, School of Integrative Plant Science, Cornell University; Agilent Technologies; Plant Genetic Resource Unit, USDA-ARS; College of Agricultural Science, Colorado State University",
+      "date": "2026-11-11",
+      "doi": "10.1371/journal.pone.0357319",
+      "url": "https://doi.org/10.1371/journal.pone.0357319",
+      "status": "Journal article",
+      "summary": "CannSelect is a Cannabis sativa target-enrichment platform designed from diversity-panel markers and curated genes for trait mapping and diversity analysis. Its first design mapped the Autoflower1 locus, and the refined v1.0 panel reached a mean 88.5% on-target selection with strong predicted specificity across diverse genome assemblies.",
+      "tags": [
+        "Probe design",
+        "Methods",
+        "Benchmark",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "Dustin G. Wilkerson",
+          "orcid": "0000-0003-3996-7430",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "George M. Stack",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "Craig H. Carlson",
+          "orcid": "0000-0003-2050-5455",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "Michael A. Quade",
+          "orcid": "0009-0002-8395-8400",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "Caroline A. Dowling",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "Jacob A. Toth",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "Maylin J. Murdock",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        },
+        {
+          "name": "Jean Jasinski",
+          "affiliations": [
+            {
+              "name": "Agilent Technologies"
+            }
+          ]
+        },
+        {
+          "name": "Zachary J. Stansell",
+          "affiliations": [
+            {
+              "name": "USDA Agricultural Research Service",
+              "lab": "Plant Genetic Resource Unit"
+            }
+          ]
+        },
+        {
+          "name": "John K. McKay",
+          "affiliations": [
+            {
+              "name": "Colorado State University",
+              "lab": "College of Agricultural Science"
+            }
+          ]
+        },
+        {
+          "name": "Lawrence B. Smart",
+          "orcid": "0000-0002-7812-7736",
+          "affiliations": [
+            {
+              "name": "Cornell University",
+              "lab": "Horticulture Section, School of Integrative Plant Science"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754132/",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Speciation and biogeographical history in the European Alpine System: the radiation of Ranunculus sect. Euromontani (Ranunculaceae)",
       "authors": "Eleonora Manzo, Ellen Sigourney Lorberg, Leana Bremer, Salvatore Tomasello, Peter Schönswetter & Elvira Hörandl",
       "group": "Department of Systematics, Biodiversity and Evolution of Plants, University of Göttingen; Department of Botany, University of Innsbruck",
@@ -1150,6 +1272,109 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "Historical rice seeds from the 1950s reveal pre-modern genetic structure in indica landraces of mainland Southeast Asia",
+      "authors": "Koji Numaguchi, Sathya Lim, Chhourn Orn, Yui Higashikubo, Hiroki Saito, Yutaka Sato, Ryo Ishikawa, Rafal Marek Gutaker & Takashige Ishii",
+      "group": "Graduate School of Agricultural Science, Kobe University; Cambodian Agricultural Research and Development Institute (CARDI); Japan International Research Center of Agricultural Science; National Institute of Genetics; Royal Botanic Gardens, Kew",
+      "date": "2026-08-20",
+      "doi": "10.1093/jxb/erag411",
+      "url": "https://doi.org/10.1093/jxb/erag411",
+      "status": "Journal article",
+      "summary": "Target-capture resequencing of coding regions recovered genome-wide data from 66 rice accessions collected across mainland Southeast Asia in 1957–1958. The historical samples show that major indica population structure predated modern cultivar replacement and identify northern Vietnam as a differentiated zone linked in part to a China-associated lineage.",
+      "tags": [
+        "Population genomics",
+        "Reference datasets"
+      ],
+      "contributors": [
+        {
+          "name": "Koji Numaguchi",
+          "orcid": "0000-0001-5679-352X",
+          "affiliations": [
+            {
+              "name": "Kobe University",
+              "lab": "Graduate School of Agricultural Science"
+            }
+          ]
+        },
+        {
+          "name": "Sathya Lim",
+          "affiliations": [
+            {
+              "name": "Kobe University",
+              "lab": "Graduate School of Agricultural Science"
+            }
+          ]
+        },
+        {
+          "name": "Chhourn Orn",
+          "affiliations": [
+            {
+              "name": "Cambodian Agricultural Research and Development Institute (CARDI)",
+              "lab": "Plant Breeding Division"
+            }
+          ]
+        },
+        {
+          "name": "Yui Higashikubo",
+          "affiliations": [
+            {
+              "name": "Kobe University",
+              "lab": "Graduate School of Agricultural Science"
+            }
+          ]
+        },
+        {
+          "name": "Hiroki Saito",
+          "affiliations": [
+            {
+              "name": "Japan International Research Center of Agricultural Science",
+              "lab": "Tropical Agriculture Research Front"
+            }
+          ]
+        },
+        {
+          "name": "Yutaka Sato",
+          "orcid": "0000-0002-0751-6611",
+          "affiliations": [
+            {
+              "name": "National Institute of Genetics",
+              "lab": "Department of Genomics and Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "Ryo Ishikawa",
+          "orcid": "0000-0003-1848-2493",
+          "affiliations": [
+            {
+              "name": "Kobe University",
+              "lab": "Graduate School of Agricultural Science"
+            }
+          ]
+        },
+        {
+          "name": "Rafal Marek Gutaker",
+          "orcid": "0000-0001-9226-879X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Takashige Ishii",
+          "affiliations": [
+            {
+              "name": "Kobe University",
+              "lab": "Graduate School of Agricultural Science"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://academic.oup.com/jxb/article/77/22/7692/8767377",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Enrichment Probe Sets Combining Universal and Lineage-Specific Targets Help Resolve Recalcitrant Lineages",
       "authors": "Irene Villa-Machío, Irene Masa-Iranzo, Nicolai M. Nürk, Lisa Pokorny & Andrea S. Meseguer",
       "group": "Real Jardín Botánico (RJB-CSIC); Plant Systematics / BayCEER, University of Bayreuth",
@@ -1411,6 +1636,107 @@
         }
       ],
       "contributorSource": "https://academic.oup.com/sysbio/advance-article/doi/10.1093/sysbio/syag046/8728356",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Adaptive introgression facilitates tropical plant evolution: Pandanus as a case study",
+      "authors": "John M.A. Wojahn, Félix Forest, Olivier Maurin, James Smith, Paige Skinner, Martin W. Callmander & Sven Buerki",
+      "group": "Department of Biological Sciences, Boise State University; Royal Botanic Gardens, Kew; Meise Botanic Garden; Fédération Wallonie-Bruxelles; Jardin Botanique de Genève",
+      "date": "2026-07-04",
+      "doi": "10.1016/j.ympev.2026.108677",
+      "url": "https://doi.org/10.1016/j.ympev.2026.108677",
+      "status": "Journal article",
+      "summary": "Angiosperms353 data from 331 Pandanus samples were combined with plastome, morphological and ecological analyses to test transoceanic gene flow and adaptive introgression. The results support bidirectional exchange through a bridge clade, while similar swamp forms are attributed to convergence and the bridge clade shows multiple lines of evidence for Miocene adaptive introgression.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics",
+        "Plastid DNA",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "John M.A. Wojahn",
+          "orcid": "0000-0002-5060-0798",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Olivier Maurin",
+          "orcid": "0000-0002-4151-6164",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            },
+            {
+              "name": "Fédération Wallonie-Bruxelles",
+              "ror": "https://ror.org/04q01pf08",
+              "lab": "Service Général de l'Enseignement supérieur et de la Recherche scientifique"
+            }
+          ]
+        },
+        {
+          "name": "James Smith",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Paige Skinner",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Martin W. Callmander",
+          "orcid": "0000-0003-3641-112X",
+          "affiliations": [
+            {
+              "name": "Jardin Botanique de Genève",
+              "ror": "https://ror.org/03j12z232"
+            }
+          ]
+        },
+        {
+          "name": "Sven Buerki",
+          "orcid": "0000-0002-8299-6539",
+          "affiliations": [
+            {
+              "name": "Boise State University",
+              "ror": "https://ror.org/02e3zdp86",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://openalex.org/W7167362559",
       "contributorCoverage": "complete"
     },
     {
