@@ -1272,6 +1272,78 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "Cytonuclear conflict and reticulate evolution in the Morelloid clade (Solanum, Solanaceae): Insights from genome skimming and network Phylogenomics",
+      "authors": "Sundre Winslow, Sandra Knapp, Tiina Särkinen & Péter Poczai",
+      "group": "University of Helsinki; Finnish Museum of Natural History; Natural History Museum, London; Royal Botanic Garden Edinburgh",
+      "date": "2026-08-21",
+      "doi": "10.1016/j.ympev.2026.108720",
+      "url": "https://doi.org/10.1016/j.ympev.2026.108720",
+      "status": "Journal article",
+      "summary": "Genome skimming and published Angiosperms353 data were combined for 26 Morelloid Solanum species to compare nuclear, plastid and network histories. The analyses find pervasive cytonuclear discordance and repeated chloroplast capture, especially among African polyploids and Pan-American diploids.",
+      "tags": [
+        "Angiosperms353",
+        "Phylogenomics",
+        "Plastid DNA",
+        "Herbarium"
+      ],
+      "preprintDoi": "10.64898/2026.02.26.708157",
+      "contributors": [
+        {
+          "name": "Sundre Winslow",
+          "orcid": "https://orcid.org/0009-0005-1296-2973",
+          "affiliations": [
+            {
+              "name": "Finnish Museum of Natural History",
+              "ror": "https://ror.org/03tcx6c30",
+              "lab": "Botany and Mycology Unit"
+            },
+            {
+              "name": "University of Helsinki",
+              "ror": "https://ror.org/040af2s02",
+              "lab": "Department of Organismal and Evolutionary Biology, Faculty of Biological and Environmental Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Sandra Knapp",
+          "orcid": "https://orcid.org/0000-0001-7698-3945",
+          "affiliations": [
+            {
+              "name": "Natural History Museum, London",
+              "ror": "https://ror.org/039zvsn29"
+            }
+          ]
+        },
+        {
+          "name": "Tiina Särkinen",
+          "orcid": "https://orcid.org/0000-0002-6956-3093",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Garden Edinburgh",
+              "ror": "https://ror.org/0349vqz63"
+            }
+          ]
+        },
+        {
+          "name": "Péter Poczai",
+          "affiliations": [
+            {
+              "name": "Finnish Museum of Natural History",
+              "ror": "https://ror.org/03tcx6c30",
+              "lab": "Botany and Mycology Unit"
+            },
+            {
+              "name": "University of Helsinki",
+              "ror": "https://ror.org/040af2s02",
+              "lab": "Department of Organismal and Evolutionary Biology, Faculty of Biological and Environmental Sciences"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/42628702/",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Historical rice seeds from the 1950s reveal pre-modern genetic structure in indica landraces of mainland Southeast Asia",
       "authors": "Koji Numaguchi, Sathya Lim, Chhourn Orn, Yui Higashikubo, Hiroki Saito, Yutaka Sato, Ryo Ishikawa, Rafal Marek Gutaker & Takashige Ishii",
       "group": "Graduate School of Agricultural Science, Kobe University; Cambodian Agricultural Research and Development Institute (CARDI); Japan International Research Center of Agricultural Science; National Institute of Genetics; Royal Botanic Gardens, Kew",
@@ -1372,6 +1444,237 @@
         }
       ],
       "contributorSource": "https://academic.oup.com/jxb/article/77/22/7692/8767377",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Beyond species trees: pervasive gene flow limits phylogenomic resolution in the diversification of Juniperus from the Qinghai–Tibet Plateau",
+      "authors": "Yujiao Zhang, Jialiang Li, Dayu Wu, Heng Yang, Zhitong Han & Kangshan Mao",
+      "group": "Sichuan University; Chengdu Botanical Garden",
+      "date": "2026-08-14",
+      "doi": "10.1016/j.ympev.2026.108717",
+      "url": "https://doi.org/10.1016/j.ympev.2026.108717",
+      "status": "Journal article",
+      "summary": "Target-capture and genome-wide data from 164 individuals across 13 Qinghai–Tibet Plateau Juniperus lineages were analyzed with nuclear genes, SNPs and plastomes. Extensive discordance is best explained by prolonged incomplete lineage sorting together with recurrent gene flow during diversification.",
+      "tags": [
+        "Phylogenomics",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "Yujiao Zhang",
+          "orcid": "https://orcid.org/0000-0002-3794-2697",
+          "affiliations": [
+            {
+              "name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "lab": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education; Laboratory for Ex Situ Conservation and Resource Utilization of Mountain Plants"
+            },
+            {
+              "name": "State Key Laboratory of Hydraulics and Mountain River Engineering",
+              "ror": "https://ror.org/02169wb20"
+            }
+          ]
+        },
+        {
+          "name": "Jialiang Li",
+          "orcid": "https://orcid.org/0000-0003-1700-131X",
+          "affiliations": [
+            {
+              "name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "lab": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education; Laboratory for Ex Situ Conservation and Resource Utilization of Mountain Plants"
+            },
+            {
+              "name": "State Key Laboratory of Hydraulics and Mountain River Engineering",
+              "ror": "https://ror.org/02169wb20"
+            },
+            {
+              "name": "Chengdu Botanical Garden"
+            }
+          ]
+        },
+        {
+          "name": "Dayu Wu",
+          "orcid": "https://orcid.org/0000-0002-3871-6114",
+          "affiliations": [
+            {
+              "name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "lab": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education; Laboratory for Ex Situ Conservation and Resource Utilization of Mountain Plants"
+            },
+            {
+              "name": "State Key Laboratory of Hydraulics and Mountain River Engineering",
+              "ror": "https://ror.org/02169wb20"
+            }
+          ]
+        },
+        {
+          "name": "Heng Yang",
+          "orcid": "https://orcid.org/0000-0001-7405-7403",
+          "affiliations": [
+            {
+              "name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "lab": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education; Laboratory for Ex Situ Conservation and Resource Utilization of Mountain Plants"
+            },
+            {
+              "name": "State Key Laboratory of Hydraulics and Mountain River Engineering",
+              "ror": "https://ror.org/02169wb20"
+            }
+          ]
+        },
+        {
+          "name": "Zhitong Han",
+          "orcid": "https://orcid.org/0000-0002-2825-3523",
+          "affiliations": [
+            {
+              "name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "lab": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education; Laboratory for Ex Situ Conservation and Resource Utilization of Mountain Plants"
+            },
+            {
+              "name": "State Key Laboratory of Hydraulics and Mountain River Engineering",
+              "ror": "https://ror.org/02169wb20"
+            }
+          ]
+        },
+        {
+          "name": "Kangshan Mao",
+          "orcid": "https://orcid.org/0000-0002-0071-1844",
+          "affiliations": [
+            {
+              "name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "lab": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education; Laboratory for Ex Situ Conservation and Resource Utilization of Mountain Plants"
+            },
+            {
+              "name": "State Key Laboratory of Hydraulics and Mountain River Engineering",
+              "ror": "https://ror.org/02169wb20"
+            },
+            {
+              "name": "Chengdu Botanical Garden"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/42600876/",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Comparison of paralog identification methods and their impact on species tree topologies in target capture phylogenomics within the Sindora clade (Detarioideae: Leguminosae)",
+      "authors": "Le Min Choo, Manuel de la Estrella, Rowan J. Schley, Richard K. Tennant, Félix Forest, Catherine A. Kidner & R. Toby Pennington",
+      "group": "University of Exeter; Singapore Botanic Gardens, National Parks Board; Royal Botanic Gardens, Kew; University of Córdoba; Royal Botanic Garden Edinburgh; University of Edinburgh; Washington University in St. Louis; Missouri Botanical Garden",
+      "date": "2026-08-05",
+      "doi": "10.1016/j.ympev.2026.108703",
+      "url": "https://doi.org/10.1016/j.ympev.2026.108703",
+      "status": "Journal article",
+      "summary": "A target-enrichment dataset for 88 Detarioideae species was used to compare HybPiper, Captus, Putative Paralog Detection and Yang–Smith orthology workflows against a Sindora glabra genome. Putative Paralog Detection most closely matched BLAST-based assignments, while tree differences were concentrated in clades affected by hybridization or introgression.",
+      "tags": [
+        "Methods",
+        "Benchmark",
+        "Phylogenomics"
+      ],
+      "contributors": [
+        {
+          "name": "Le Min Choo",
+          "orcid": "https://orcid.org/0000-0002-1609-8343",
+          "affiliations": [
+            {
+              "name": "University of Exeter",
+              "ror": "https://ror.org/03yghzc09",
+              "lab": "Department of Geography"
+            },
+            {
+              "name": "National Parks Board",
+              "ror": "https://ror.org/046qg1023",
+              "lab": "Singapore Botanic Gardens"
+            },
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Manuel de la Estrella",
+          "orcid": "https://orcid.org/0000-0002-4484-3566",
+          "affiliations": [
+            {
+              "name": "University of Córdoba",
+              "ror": "https://ror.org/05yc77b46",
+              "lab": "Departamento de Botánica, Ecología y Fisiología Vegetal, Facultad de Ciencias"
+            }
+          ]
+        },
+        {
+          "name": "Rowan J. Schley",
+          "orcid": "https://orcid.org/0000-0003-1532-5353",
+          "affiliations": [
+            {
+              "name": "University of Exeter",
+              "ror": "https://ror.org/03yghzc09",
+              "lab": "Department of Geography"
+            }
+          ]
+        },
+        {
+          "name": "Richard K. Tennant",
+          "orcid": "https://orcid.org/0000-0003-3033-1858",
+          "affiliations": [
+            {
+              "name": "University of Exeter",
+              "ror": "https://ror.org/03yghzc09",
+              "lab": "Department of Geography"
+            }
+          ]
+        },
+        {
+          "name": "Félix Forest",
+          "orcid": "https://orcid.org/0000-0002-2004-433X",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
+        },
+        {
+          "name": "Catherine A. Kidner",
+          "orcid": "https://orcid.org/0000-0001-6426-3000",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Garden Edinburgh",
+              "ror": "https://ror.org/0349vqz63"
+            },
+            {
+              "name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "lab": "Institute of Molecular Plant Sciences"
+            }
+          ]
+        },
+        {
+          "name": "R. Toby Pennington",
+          "orcid": "https://orcid.org/0000-0002-8196-288X",
+          "affiliations": [
+            {
+              "name": "University of Exeter",
+              "ror": "https://ror.org/03yghzc09",
+              "lab": "Department of Geography"
+            },
+            {
+              "name": "Washington University in St. Louis",
+              "ror": "https://ror.org/01yc7t268",
+              "lab": "Department of Biology"
+            },
+            {
+              "name": "Missouri Botanical Garden",
+              "ror": "https://ror.org/04tzy5g14"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/42556497/",
       "contributorCoverage": "complete"
     },
     {
