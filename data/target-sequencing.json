@@ -46,34 +46,93 @@
       "contributors": [
         {
           "name": "L. K. Madika",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "University of Cape Town",
+              "ror": "https://ror.org/03p74gp79",
+              "lab": "Department of Biological Sciences and Bolus Herbarium"
+            },
+            {
+              "name": "National Museum, South Africa",
+              "lab": "Division of Botany, Department of Animal and Plant Systematics"
+            }
+          ]
         },
         {
           "name": "C. H. Stirton",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "University of Cape Town",
+              "ror": "https://ror.org/03p74gp79",
+              "lab": "Department of Biological Sciences and Bolus Herbarium"
+            }
+          ]
         },
         {
           "name": "D. A. Zhigila",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "University of Cape Town",
+              "ror": "https://ror.org/03p74gp79",
+              "lab": "Department of Biological Sciences and Bolus Herbarium"
+            },
+            {
+              "name": "Gombe State University",
+              "lab": "Department of Plant Sciences"
+            }
+          ]
         },
         {
           "name": "F. Forest",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            }
+          ]
         },
         {
           "name": "O. Maurin",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens, Kew",
+              "ror": "https://ror.org/00ynnr806"
+            },
+            {
+              "name": "Meise Botanic Garden",
+              "ror": "https://ror.org/01h1jbk91"
+            },
+            {
+              "name": "Fédération Wallonie-Bruxelles",
+              "lab": "Service Général de l'Enseignement supérieur et de la Recherche scientifique"
+            }
+          ]
         },
         {
           "name": "R. J. Sebola",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "South African National Biodiversity Institute",
+              "ror": "https://ror.org/005r3tp02"
+            },
+            {
+              "name": "University of the Witwatersrand",
+              "lab": "School of Animal, Plant and Environmental Sciences"
+            }
+          ]
         },
         {
           "name": "A. M. Muasya",
-          "affiliations": []
+          "affiliations": [
+            {
+              "name": "University of Cape Town",
+              "ror": "https://ror.org/03p74gp79",
+              "lab": "Department of Biological Sciences and Bolus Herbarium"
+            }
+          ]
         }
       ],
-      "contributorSource": "https://api.crossref.org/works/10.1016/j.ympev.2026.108786",
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/43110371/",
       "contributorCoverage": "complete"
     },
     {
@@ -2430,6 +2489,58 @@
         }
       ],
       "contributorSource": "https://www.researchgate.net/publication/401112106_SPrOUT_A_computational_and_targeted_sequencing_approach_for_mixed_plant_DNA_identification_with_Angiosperms353",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "Unravelling Complex Hybrid and Polyploid Evolutionary Relationships Using Phylogenetic Placement of Homologous Gene Copies from Target Enrichment Data",
+      "authors": "Nora Walden, Christiane Kiefer & Marcus A. Koch",
+      "group": "Centre for Organismal Studies, Heidelberg University",
+      "date": "2026-01-27",
+      "doi": "10.1093/sysbio/syag007",
+      "url": "https://doi.org/10.1093/sysbio/syag007",
+      "status": "Journal article",
+      "summary": "Target enrichment of 1,081 genes across 452 Arabideae samples is combined with phylogenetic placement of homologous gene copies onto a diploid reference tree. The approach distinguishes ancient and recent hybrid and polyploid origins, detects nested polyploidization, and uses synonymous substitution rates to test allopolyploid, autopolyploid and ghost-lineage scenarios.",
+      "tags": [
+        "Angiosperms353",
+        "Methods",
+        "Phylogenomics"
+      ],
+      "preprintDoi": "10.1101/2024.06.28.601132",
+      "contributors": [
+        {
+          "name": "Nora Walden",
+          "orcid": "https://orcid.org/0000-0002-3078-6791",
+          "affiliations": [
+            {
+              "name": "Heidelberg University",
+              "ror": "https://ror.org/038t36y30",
+              "lab": "Centre for Organismal Studies"
+            }
+          ]
+        },
+        {
+          "name": "Christiane Kiefer",
+          "orcid": "https://orcid.org/0000-0002-9126-513X",
+          "affiliations": [
+            {
+              "name": "Heidelberg University",
+              "ror": "https://ror.org/038t36y30",
+              "lab": "Centre for Organismal Studies"
+            }
+          ]
+        },
+        {
+          "name": "Marcus A. Koch",
+          "affiliations": [
+            {
+              "name": "Heidelberg University",
+              "ror": "https://ror.org/038t36y30",
+              "lab": "Centre for Organismal Studies"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pubmed.ncbi.nlm.nih.gov/41591393/",
       "contributorCoverage": "complete"
     },
     {
