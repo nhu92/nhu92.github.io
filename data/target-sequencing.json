@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "title": "Achieving symbiont‐level evenness in nuclear gene recovery using parallel dual target capture",
+      "authors": "Zachary M. Muscavitch, Felix Grewe, Steven D. Leavitt, Nicolas Magain, Bernard Goffinet & Louise A. Lewis",
+      "group": "Department of Ecology and Evolutionary Biology, University of Connecticut; The Field Museum; Brigham Young University; University of Liège",
+      "date": "2026-12-03",
+      "doi": "10.1002/aps3.70095",
+      "url": "https://doi.org/10.1002/aps3.70095",
+      "status": "Journal article",
+      "summary": "Parallel dual target capture uses separate fungal and green-algal bait sets to recover nuclear loci from the same lichen metagenomic libraries across 47 specimens, including historical material. The workflow improves recovery of low-abundance Trebouxia photobionts while retaining comparable ortholog sets for both partners and supports reuse of low-input libraries for sequential capture.",
+      "tags": [
+        "Methods",
+        "Probe design",
+        "Phylogenomics",
+        "Herbarium"
+      ],
+      "preprintDoi": "10.64898/2026.07.29.741604",
+      "contributors": [
+        {
+          "name": "Zachary M. Muscavitch",
+          "orcid": "https://orcid.org/0000-0002-7209-7919",
+          "affiliations": [
+            {
+              "name": "University of Connecticut",
+              "ror": "https://ror.org/02der9h97",
+              "lab": "Department of Ecology and Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "Felix Grewe",
+          "orcid": "https://orcid.org/0000-0002-2805-5930",
+          "affiliations": [
+            {
+              "name": "Field Museum of Natural History",
+              "ror": "https://ror.org/00mh9zx15",
+              "lab": "Grainger Bioinformatics Center and Negaunee Integrative Research Center"
+            }
+          ]
+        },
+        {
+          "name": "Steven D. Leavitt",
+          "orcid": "https://orcid.org/0000-0002-5034-9724",
+          "affiliations": [
+            {
+              "name": "Brigham Young University",
+              "ror": "https://ror.org/047rhhm47",
+              "lab": "Department of Biology"
+            }
+          ]
+        },
+        {
+          "name": "Nicolas Magain",
+          "orcid": "https://orcid.org/0000-0001-5409-9518",
+          "affiliations": [
+            {
+              "name": "University of Liège",
+              "ror": "https://ror.org/00afp2z80",
+              "lab": "Evolution and Conservation Biology"
+            }
+          ]
+        },
+        {
+          "name": "Bernard Goffinet",
+          "orcid": "https://orcid.org/0000-0002-2754-3895",
+          "affiliations": [
+            {
+              "name": "University of Connecticut",
+              "ror": "https://ror.org/02der9h97",
+              "lab": "Department of Ecology and Evolutionary Biology"
+            }
+          ]
+        },
+        {
+          "name": "Louise A. Lewis",
+          "orcid": "https://orcid.org/0000-0003-0695-5134",
+          "affiliations": [
+            {
+              "name": "University of Connecticut",
+              "ror": "https://ror.org/02der9h97",
+              "lab": "Department of Ecology and Evolutionary Biology"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834588/",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "NextPyper: a novel Pipeline for Assembling Target Capture Data in Polyploids",
       "authors": "Simón Villanueva Corrales, Roswitha E. Schmickl & Yann J. K. Bertrand",
       "group": "Institute of Botany of the Czech Academy of Sciences",
