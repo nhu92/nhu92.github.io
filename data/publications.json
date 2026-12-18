@@ -2,14 +2,14 @@
   {
     "order": 1,
     "year": 2026,
-    "type": "preprint",
+    "type": "article",
     "selected": true,
-    "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification with Angiosperms353",
-    "authors": "Hu, N.; Bullock, M.; Jackson, C.; Miller, C.; Hunter, E.; Huff, C.; Handy, S.; Johnson, M.",
-    "venue": "Applications in Plant Sciences, in press",
-    "doi": "10.64898/2026.02.20.707031",
+    "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification using Angiosperms353",
+    "authors": "Hu, N.; Bullock, M.; Jackson, C.; Miller, C.; Hunter, E.; Huff, C.; Chen, Y.; Handy, S. M.; Johnson, M. G.",
+    "venue": "Applications in Plant Sciences",
+    "doi": "10.1002/aps3.70094",
     "keywords": ["SPrOUT", "Angiosperms353", "mixed DNA", "target sequencing", "plant identification"],
-    "note": "in press"
+    "note": "e70094"
   },
   {
     "order": 2,
