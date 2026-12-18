@@ -1,6 +1,226 @@
 {
   "entries": [
     {
+      "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification using Angiosperms353",
+      "authors": "Nan Hu, Madison Bullock, Chris Jackson, Courtney Miller, Elizabeth Sage Hunter, Charles Huff, Yanni Chen, Sara M. Handy & Matthew G. Johnson",
+      "group": "Joint Institute for Food Safety and Applied Nutrition, University of Maryland; Department of Biological Sciences, Texas Tech University; Royal Botanic Gardens Victoria; U.S. Food and Drug Administration; University of Notre Dame",
+      "date": "2026-12-17",
+      "doi": "10.1002/aps3.70094",
+      "url": "https://doi.org/10.1002/aps3.70094",
+      "status": "Journal article",
+      "summary": "SPrOUT combines Angiosperms353 assemblies with phylogenetic-distance signals from order- and family-level reference panels to identify taxa in single- and mixed-plant samples. Tests on simulated mixtures and mock supplements achieved high accuracy and precision while defining practical parameter ranges for different applications.",
+      "tags": [
+        "Angiosperms353",
+        "Species identification",
+        "Methods"
+      ],
+      "contributors": [
+        {
+          "name": "Nan Hu",
+          "orcid": "0000-0002-7032-0558",
+          "affiliations": [
+            {
+              "name": "University of Maryland, College Park",
+              "ror": "https://ror.org/047s2c258",
+              "lab": "Joint Institute for Food Safety and Applied Nutrition (JIFSAN)"
+            }
+          ]
+        },
+        {
+          "name": "Madison Bullock",
+          "orcid": "0000-0001-9511-0170",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Chris Jackson",
+          "affiliations": [
+            {
+              "name": "Royal Botanic Gardens Victoria",
+              "ror": "https://ror.org/04507gt97"
+            }
+          ]
+        },
+        {
+          "name": "Courtney Miller",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Elizabeth Sage Hunter",
+          "affiliations": [
+            {
+              "name": "U.S. Food and Drug Administration",
+              "lab": "Human Foods Program, Division of Food Safety Genomics"
+            }
+          ]
+        },
+        {
+          "name": "Charles Huff",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Yanni Chen",
+          "affiliations": [
+            {
+              "name": "University of Notre Dame",
+              "ror": "https://ror.org/00mkhxb43",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        },
+        {
+          "name": "Sara M. Handy",
+          "orcid": "0000-0003-3861-4609",
+          "affiliations": [
+            {
+              "name": "U.S. Food and Drug Administration",
+              "lab": "Human Foods Program, Division of Food Safety Genomics"
+            }
+          ]
+        },
+        {
+          "name": "Matthew G. Johnson",
+          "orcid": "0000-0002-1958-6334",
+          "affiliations": [
+            {
+              "name": "Texas Tech University",
+              "ror": "https://ror.org/0405mnx93",
+              "lab": "Department of Biological Sciences"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://doi.org/10.1002/aps3.70094",
+      "contributorCoverage": "complete",
+      "preprintDoi": "10.64898/2026.02.20.707031"
+    },
+    {
+      "title": "TargetFlow: A flexible bioinformatics pipeline for targeted-capture sequencing data",
+      "authors": "Stephan Cassin, Andre Ortiz, Mathieu Chouteau & Louise Brousseau",
+      "group": "LEEISA UAR3456, Université de Guyane, CNRS and IFREMER; AMAP, Université de Montpellier, IRD, CNRS and CIRAD; Centre IRD de Guyane",
+      "date": "2026-12-17",
+      "doi": "10.1093/bioadv/vbag379",
+      "url": "https://doi.org/10.1093/bioadv/vbag379",
+      "status": "Journal article",
+      "summary": "TargetFlow automates read cleaning, bait localization, reference mapping, variant calling, filtering and visualization for hybrid-capture datasets. Validation on custom 20,000-probe Arecaceae and Dendrobatidae datasets recovered more than 98% of targeted regions in both and produced SNP datasets across high- and low-coverage inputs.",
+      "tags": [
+        "Methods",
+        "Benchmark",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "Stephan Cassin",
+          "affiliations": [
+            {
+              "name": "University of French Guiana",
+              "ror": "https://ror.org/00nb39k71",
+              "lab": "LEEISA UAR3456"
+            },
+            {
+              "name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "lab": "LEEISA UAR3456"
+            },
+            {
+              "name": "Ifremer",
+              "ror": "https://ror.org/044jxhp58",
+              "lab": "LEEISA UAR3456"
+            }
+          ]
+        },
+        {
+          "name": "Andre Ortiz",
+          "affiliations": [
+            {
+              "name": "Université de Montpellier",
+              "ror": "https://ror.org/051escj72",
+              "lab": "AMAP"
+            },
+            {
+              "name": "Institut de Recherche pour le Développement",
+              "ror": "https://ror.org/01j4h9t83",
+              "lab": "AMAP; Centre IRD de Guyane"
+            },
+            {
+              "name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "lab": "AMAP"
+            },
+            {
+              "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+              "ror": "https://ror.org/05kpkpg04",
+              "lab": "AMAP"
+            }
+          ]
+        },
+        {
+          "name": "Mathieu Chouteau",
+          "affiliations": [
+            {
+              "name": "University of French Guiana",
+              "ror": "https://ror.org/00nb39k71",
+              "lab": "LEEISA UAR3456"
+            },
+            {
+              "name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "lab": "LEEISA UAR3456"
+            },
+            {
+              "name": "Ifremer",
+              "ror": "https://ror.org/044jxhp58",
+              "lab": "LEEISA UAR3456"
+            }
+          ]
+        },
+        {
+          "name": "Louise Brousseau",
+          "affiliations": [
+            {
+              "name": "Université de Montpellier",
+              "ror": "https://ror.org/051escj72",
+              "lab": "AMAP"
+            },
+            {
+              "name": "Institut de Recherche pour le Développement",
+              "ror": "https://ror.org/01j4h9t83",
+              "lab": "AMAP; Centre IRD de Guyane"
+            },
+            {
+              "name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "lab": "AMAP"
+            },
+            {
+              "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+              "ror": "https://ror.org/05kpkpg04",
+              "lab": "AMAP"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://academic.oup.com/bioinformaticsadvances/advance-article/doi/10.1093/bioadv/vbag379/9258623",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Achieving symbiont‐level evenness in nuclear gene recovery using parallel dual target capture",
       "authors": "Zachary M. Muscavitch, Felix Grewe, Steven D. Leavitt, Nicolas Magain, Bernard Goffinet & Louise A. Lewis",
       "group": "Department of Ecology and Evolutionary Biology, University of Connecticut; The Field Museum; Brigham Young University; University of Liège",
@@ -2467,115 +2687,6 @@
         }
       ],
       "contributorSource": "https://api.crossref.org/works/10.1002/aps3.70059",
-      "contributorCoverage": "complete"
-    },
-    {
-      "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification with Angiosperms353",
-      "authors": "Nan Hu, Madison Bullock, Chris Jackson, Courtney Miller, Elizabeth Sage Hunter, Charles Huff, Yanni Chen, Sara M. Handy & Matthew G. Johnson",
-      "group": "UMD/JIFSAN; Texas Tech University; Royal Botanic Gardens Victoria; U.S. FDA; University of Notre Dame",
-      "date": "2026-02-23",
-      "doi": "10.64898/2026.02.20.707031",
-      "url": "https://doi.org/10.64898/2026.02.20.707031",
-      "status": "Preprint",
-      "summary": "Uses phylogenetic signals across Angiosperms353 loci to identify plant taxa in simulated and laboratory mixtures.",
-      "tags": [
-        "Angiosperms353",
-        "Species identification",
-        "Methods"
-      ],
-      "contributors": [
-        {
-          "name": "Nan Hu",
-          "orcid": "0000-0002-7032-0558",
-          "affiliations": [
-            {
-              "name": "University of Maryland, College Park",
-              "ror": "https://ror.org/047s2c258",
-              "lab": "Joint Institute for Food Safety and Applied Nutrition (JIFSAN)"
-            }
-          ]
-        },
-        {
-          "name": "Madison Bullock",
-          "orcid": "0000-0001-9511-0170",
-          "affiliations": [
-            {
-              "name": "Texas Tech University",
-              "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences"
-            }
-          ]
-        },
-        {
-          "name": "Chris Jackson",
-          "affiliations": [
-            {
-              "name": "Royal Botanic Gardens Victoria",
-              "ror": "https://ror.org/04507gt97"
-            }
-          ]
-        },
-        {
-          "name": "Courtney Miller",
-          "affiliations": [
-            {
-              "name": "Texas Tech University",
-              "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences"
-            }
-          ]
-        },
-        {
-          "name": "Elizabeth Sage Hunter",
-          "affiliations": [
-            {
-              "name": "U.S. Food and Drug Administration",
-              "lab": "Division of Food Safety Genomics"
-            }
-          ]
-        },
-        {
-          "name": "Charles Huff",
-          "affiliations": [
-            {
-              "name": "Texas Tech University",
-              "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences"
-            }
-          ]
-        },
-        {
-          "name": "Yanni Chen",
-          "affiliations": [
-            {
-              "name": "University of Notre Dame",
-              "ror": "https://ror.org/00mkhxb43",
-              "lab": "Department of Biological Sciences"
-            }
-          ]
-        },
-        {
-          "name": "Sara M. Handy",
-          "affiliations": [
-            {
-              "name": "U.S. Food and Drug Administration",
-              "lab": "Division of Food Safety Genomics"
-            }
-          ]
-        },
-        {
-          "name": "Matthew G. Johnson",
-          "orcid": "0000-0002-1958-6334",
-          "affiliations": [
-            {
-              "name": "Texas Tech University",
-              "ror": "https://ror.org/0405mnx93",
-              "lab": "Department of Biological Sciences"
-            }
-          ]
-        }
-      ],
-      "contributorSource": "https://www.researchgate.net/publication/401112106_SPrOUT_A_computational_and_targeted_sequencing_approach_for_mixed_plant_DNA_identification_with_Angiosperms353",
       "contributorCoverage": "complete"
     },
     {
