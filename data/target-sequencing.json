@@ -1,6 +1,79 @@
 {
   "entries": [
     {
+      "title": "Leveraging the Angiosperms353 Probe Set for Biomonitoring: a Case Study in Apera spica-venti",
+      "authors": "Elza Kaktina, Jevgenija Necajeva, Nikole Krasnevska, Anete Boroduske, Natalie I. Reynolds & Brandon T. Sinn",
+      "group": "University of Latvia; University of Arizona; Otterbein University",
+      "date": "2026-12-18",
+      "doi": "10.64898/2026.12.17.774907",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774907v1",
+      "status": "Preprint",
+      "summary": "This study repurposes public Angiosperms353 data to design and validate two species-specific primer pairs for the arable weed Apera spica-venti. Both markers were highly species-specific, while BR2 was conserved at its priming sites and also revealed allelic variation across ten Latvian populations, supporting biomonitoring and population-genetic applications.",
+      "tags": [
+        "Angiosperms353",
+        "Methods",
+        "Species identification",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "Elza Kaktina",
+          "orcid": "0009-0008-5745-6160",
+          "affiliations": [
+            {
+              "name": "University of Latvia"
+            }
+          ]
+        },
+        {
+          "name": "Jevgenija Necajeva",
+          "orcid": "0000-0002-0828-9721",
+          "affiliations": [
+            {
+              "name": "University of Latvia"
+            }
+          ]
+        },
+        {
+          "name": "Nikole Krasnevska",
+          "orcid": "0009-0006-2481-4377",
+          "affiliations": [
+            {
+              "name": "University of Latvia"
+            }
+          ]
+        },
+        {
+          "name": "Anete Boroduske",
+          "orcid": "0000-0003-0077-9811",
+          "affiliations": [
+            {
+              "name": "University of Latvia"
+            }
+          ]
+        },
+        {
+          "name": "Natalie I. Reynolds",
+          "affiliations": [
+            {
+              "name": "University of Arizona"
+            }
+          ]
+        },
+        {
+          "name": "Brandon T. Sinn",
+          "orcid": "0000-0002-5596-6895",
+          "affiliations": [
+            {
+              "name": "Otterbein University"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://www.biorxiv.org/content/10.64898/2026.12.17.774907v1.article-info",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "SPrOUT: A computational and targeted sequencing approach for mixed plant DNA identification using Angiosperms353",
       "authors": "Nan Hu, Madison Bullock, Chris Jackson, Courtney Miller, Elizabeth Sage Hunter, Charles Huff, Yanni Chen, Sara M. Handy & Matthew G. Johnson",
       "group": "Joint Institute for Food Safety and Applied Nutrition, University of Maryland; Department of Biological Sciences, Texas Tech University; Royal Botanic Gardens Victoria; U.S. Food and Drug Administration; University of Notre Dame",
