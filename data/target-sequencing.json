@@ -294,6 +294,79 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "RADcap for population genomics with large genomes: a probe set for longleaf pine (Pinus palustris)",
+      "authors": "Kelly N. Petersen, Rachel A. Perez-Udell, Natalia J. Bayona-Vásquez, Todd W. Pierson, Travis C. Glenn, John P. Wares",
+      "group": "University of Georgia; University of North Georgia; Emory University; Kennesaw State University",
+      "date": "2026-12-16",
+      "doi": "10.1007/s11295-026-01772-7",
+      "url": "https://link.springer.com/article/10.1007/s11295-026-01772-7",
+      "status": "Journal article",
+      "summary": "The authors designed and tested RNA baits for 26,817 RAD loci in longleaf pine, a conifer with a 24-gigabase genome. In a pilot comparison, capture improved on-target read yield and coverage relative to unenriched libraries, and using one-eighth of the recommended bait volume gave similar results to the full-volume treatment.",
+      "tags": [
+        "Probe design",
+        "Population genomics",
+        "Benchmark"
+      ],
+      "contributors": [
+        {
+          "name": "Kelly N. Petersen",
+          "affiliations": [
+            {
+              "name": "University of Georgia",
+              "ror": "https://ror.org/00te3t702"
+            }
+          ]
+        },
+        {
+          "name": "Rachel A. Perez-Udell",
+          "affiliations": [
+            {
+              "name": "University of North Georgia",
+              "ror": "https://ror.org/001pe5g24"
+            }
+          ]
+        },
+        {
+          "name": "Natalia J. Bayona-Vásquez",
+          "affiliations": [
+            {
+              "name": "Emory University",
+              "ror": "https://ror.org/03czfpz43"
+            }
+          ]
+        },
+        {
+          "name": "Todd W. Pierson",
+          "affiliations": [
+            {
+              "name": "Kennesaw State University",
+              "ror": "https://ror.org/00jeqjx33"
+            }
+          ]
+        },
+        {
+          "name": "Travis C. Glenn",
+          "affiliations": [
+            {
+              "name": "University of Georgia",
+              "ror": "https://ror.org/00te3t702"
+            }
+          ]
+        },
+        {
+          "name": "John P. Wares",
+          "affiliations": [
+            {
+              "name": "University of Georgia",
+              "ror": "https://ror.org/00te3t702"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://link.springer.com/article/10.1007/s11295-026-01772-7#author-information",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Achieving symbiont‐level evenness in nuclear gene recovery using parallel dual target capture",
       "authors": "Zachary M. Muscavitch, Felix Grewe, Steven D. Leavitt, Nicolas Magain, Bernard Goffinet & Louise A. Lewis",
       "group": "Department of Ecology and Evolutionary Biology, University of Connecticut; The Field Museum; Brigham Young University; University of Liège",
