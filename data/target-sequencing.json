@@ -367,6 +367,127 @@
       "contributorCoverage": "complete"
     },
     {
+      "title": "Development of a 5K liquid-phase capture trait-associated SNP chip for multi-trait genomic selection in pear (Pyrus)",
+      "authors": "Dongle Zhang, Manyi Sun, Zhiqing Tao, Bobo Song, Yueyuan Liu, Yongqi Zhao, Runze Wang, Jiaming Li, Jun Wu",
+      "group": "Nanjing Agricultural University; Zhongshan Biological Breeding Laboratory; Anhui Agricultural University",
+      "date": "2026-12-16",
+      "doi": "10.1111/tpj.71259",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.71259",
+      "status": "Journal article",
+      "summary": "The authors built a hybrid-capture panel for 5,616 pear SNPs selected for their associations with fruit traits. Technical replicates agreed on more than 99.8% of genotypes, and a prediction model built from the panel was validated in commercial cultivars and hybrid offspring.",
+      "tags": [
+        "Probe design",
+        "Methods",
+        "Benchmark"
+      ],
+      "contributors": [
+        {
+          "name": "Dongle Zhang",
+          "orcid": "https://orcid.org/0009-0006-2748-1547",
+          "affiliations": [
+            {
+              "name": "Nanjing Agricultural University",
+              "ror": "https://ror.org/05td3s095",
+              "lab": "State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization"
+            },
+            {
+              "name": "Zhongshan Biological Breeding Laboratory"
+            }
+          ]
+        },
+        {
+          "name": "Manyi Sun",
+          "affiliations": [
+            {
+              "name": "Anhui Agricultural University",
+              "ror": "https://ror.org/0327f3359"
+            }
+          ]
+        },
+        {
+          "name": "Zhiqing Tao",
+          "orcid": "https://orcid.org/0009-0009-4409-4428",
+          "affiliations": [
+            {
+              "name": "Anhui Agricultural University",
+              "ror": "https://ror.org/0327f3359"
+            }
+          ]
+        },
+        {
+          "name": "Bobo Song",
+          "orcid": "https://orcid.org/0009-0008-2299-9827",
+          "affiliations": [
+            {
+              "name": "Nanjing Agricultural University",
+              "ror": "https://ror.org/05td3s095",
+              "lab": "State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization"
+            }
+          ]
+        },
+        {
+          "name": "Yueyuan Liu",
+          "affiliations": [
+            {
+              "name": "Anhui Agricultural University",
+              "ror": "https://ror.org/0327f3359"
+            }
+          ]
+        },
+        {
+          "name": "Yongqi Zhao",
+          "affiliations": [
+            {
+              "name": "Nanjing Agricultural University",
+              "ror": "https://ror.org/05td3s095",
+              "lab": "State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization"
+            }
+          ]
+        },
+        {
+          "name": "Runze Wang",
+          "affiliations": [
+            {
+              "name": "Anhui Agricultural University",
+              "ror": "https://ror.org/0327f3359"
+            }
+          ]
+        },
+        {
+          "name": "Jiaming Li",
+          "affiliations": [
+            {
+              "name": "Zhongshan Biological Breeding Laboratory"
+            },
+            {
+              "name": "Nanjing Agricultural University",
+              "ror": "https://ror.org/05td3s095"
+            }
+          ]
+        },
+        {
+          "name": "Jun Wu",
+          "orcid": "https://orcid.org/0000-0002-1566-5115",
+          "affiliations": [
+            {
+              "name": "Nanjing Agricultural University",
+              "ror": "https://ror.org/05td3s095",
+              "lab": "State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization"
+            },
+            {
+              "name": "Zhongshan Biological Breeding Laboratory"
+            },
+            {
+              "name": "Anhui Agricultural University",
+              "ror": "https://ror.org/0327f3359"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.71259",
+      "contributorCoverage": "complete"
+    },
+    {
       "title": "Achieving symbiont‐level evenness in nuclear gene recovery using parallel dual target capture",
       "authors": "Zachary M. Muscavitch, Felix Grewe, Steven D. Leavitt, Nicolas Magain, Bernard Goffinet & Louise A. Lewis",
       "group": "Department of Ecology and Evolutionary Biology, University of Connecticut; The Field Museum; Brigham Young University; University of Liège",
@@ -646,6 +767,176 @@
         }
       ],
       "contributorSource": "https://www.biorxiv.org/content/10.64898/2026.11.29.769946v1",
+      "contributorCoverage": "complete"
+    },
+    {
+      "title": "GenoBaits grape 3 K array: A versatile 3 K liquid-phase array with superior traits for breeding grapes",
+      "authors": "Lipeng Zhang, Yuanxu Teng, Yue Song, Xinrui Liu, Junpeng Li, Yuhuan Miao, Yicheng Lu, Yuanyuan Xu, Zhen Zhang, Dongying Fan, Mingzheng Han, Lujia Wang, Chenlu Du, Shiren Song, Juan He, Chao Ma",
+      "group": "Shanghai Collaborative Innovation Center of Agri-Seeds, Shanghai Jiao Tong University; Shihezi University",
+      "date": "2026-11-30",
+      "doi": "10.1016/j.jare.2026.11.038",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2090123226009288",
+      "status": "Journal article",
+      "publicationStage": "Online ahead of issue (corrected proof)",
+      "summary": "The authors designed a liquid-phase panel of 3,874 probes for grape genotyping. They used it to distinguish hybrid offspring from nonhybrids, map three regions associated with cold tolerance, and characterize population structure across 96 accessions.",
+      "tags": [
+        "Probe design",
+        "Methods",
+        "Population genomics"
+      ],
+      "contributors": [
+        {
+          "name": "Lipeng Zhang",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Yuanxu Teng",
+          "affiliations": [
+            {
+              "name": "Shihezi University",
+              "ror": "https://ror.org/04x0kvm78",
+              "lab": "Key Laboratory of Special Fruits and Vegetables Cultivation Physiology and Germplasm Resources Utilization of Xinjiang Production and Construction"
+            }
+          ]
+        },
+        {
+          "name": "Yue Song",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Xinrui Liu",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Junpeng Li",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Yuhuan Miao",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Yicheng Lu",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Yuanyuan Xu",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Zhen Zhang",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Dongying Fan",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Mingzheng Han",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Lujia Wang",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Chenlu Du",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Shiren Song",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Juan He",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            }
+          ]
+        },
+        {
+          "name": "Chao Ma",
+          "affiliations": [
+            {
+              "name": "Shanghai Jiao Tong University",
+              "ror": "https://ror.org/0220qvk04"
+            },
+            {
+              "name": "Shihezi University",
+              "ror": "https://ror.org/04x0kvm78",
+              "lab": "Key Laboratory of Special Fruits and Vegetables Cultivation Physiology and Germplasm Resources Utilization of Xinjiang Production and Construction"
+            }
+          ]
+        }
+      ],
+      "contributorSource": "https://www.sciencedirect.com/science/article/pii/S2090123226009288",
       "contributorCoverage": "complete"
     },
     {
