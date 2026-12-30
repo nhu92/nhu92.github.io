@@ -192,7 +192,7 @@
       "doi": "10.1093/bioadv/vbag379",
       "url": "https://doi.org/10.1093/bioadv/vbag379",
       "status": "Journal article",
-      "summary": "TargetFlow automates read cleaning, bait localization, reference mapping, variant calling, filtering and visualization for hybrid-capture datasets. Validation on custom 20,000-probe Arecaceae and Dendrobatidae datasets recovered more than 98% of targeted regions in both and produced SNP datasets across high- and low-coverage inputs.",
+      "summary": "TargetFlow automates read filtering, target localization, mapping, variant calling and summary visualization for hybrid-capture datasets. Tests on two evolutionarily distant taxa with contrasting sequencing coverage yielded SNP datasets suitable for downstream analyses, including population genomics.",
       "tags": [
         "Methods",
         "Benchmark",
